@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaia DR4 宽双星：四个预先登记的 MM 模型与牛顿基准的比较</title>
+<meta name="description" content="这是 MM 3.14 的页面（版本 3.14.1，DOI 10.5281/zenodo.24893709）。存档文本和两页摘要为英文，这里翻译其概要。">
+<meta name="author" content="Ugo Lanciano">
+<link rel="canonical" href="https://riverantares-cell.github.io/mm-3-14-zh.html">
+<link rel="alternate" hreflang="en" href="https://riverantares-cell.github.io/mm-3-14.html">
+<link rel="alternate" hreflang="it" href="https://riverantares-cell.github.io/mm-3-14-it.html">
+<link rel="alternate" hreflang="es" href="https://riverantares-cell.github.io/mm-3-14-es.html">
+<link rel="alternate" hreflang="fr" href="https://riverantares-cell.github.io/mm-3-14-fr.html">
+<link rel="alternate" hreflang="ja" href="https://riverantares-cell.github.io/mm-3-14-ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://riverantares-cell.github.io/mm-3-14-zh.html">
+<link rel="alternate" hreflang="pt-BR" href="https://riverantares-cell.github.io/mm-3-14-pt.html">
+<link rel="alternate" hreflang="de" href="https://riverantares-cell.github.io/mm-3-14-de.html">
+<link rel="alternate" hreflang="ru" href="https://riverantares-cell.github.io/mm-3-14-ru.html">
+<link rel="alternate" hreflang="x-default" href="https://riverantares-cell.github.io/mm-3-14.html">
+<style>
+:root{--testo:#1d1d1f;--tenue:#5a5a5f;--fondo:#ffffff;--riga:#e3e3e6;--link:#1a56a8}
+@media (prefers-color-scheme: dark){:root{--testo:#e8e8ea;--tenue:#a3a3a8;--fondo:#16171a;--riga:#2c2d31;--link:#8ab4f8}}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--testo);font:17px/1.6 Georgia,'Times New Roman',serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}a{color:var(--link)}h1{font-size:1.7em;line-height:1.25;margin:.2em 0 .4em}
+h2{font-size:1.15em;margin:2em 0 .5em;border-bottom:1px solid var(--riga);padding-bottom:.2em}.tenue{color:var(--tenue);font-size:.92em}
+ol.lavori li{margin:.5em 0}nav{font-size:.9em;margin-bottom:1.5em}nav a{text-decoration:none}.blocco{border-left:3px solid var(--riga);padding-left:12px}
+.testo{overflow-wrap:anywhere}.testo h3{font-size:1.08em;margin:1.8em 0 .4em}.testo h4{font-size:1em;margin:1.4em 0 .3em}.testo img{max-width:100%;height:auto;background:#fff}
+.testo table{border-collapse:collapse;font-size:.85em;margin:1em 0;display:block;overflow-x:auto}.testo td,.testo th{border:1px solid var(--riga);padding:4px 6px;vertical-align:top}
+.testo blockquote{margin:1em 0;padding:.2em 0 .2em 14px;border-left:3px solid var(--riga)}.testo pre{overflow-x:auto;font-size:.85em}.testo li{margin:.25em 0}
+.testo .formula{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:2px 0}mjx-container{max-width:100%}
+</style><script data-goatcounter="https://riverantares.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body><main>
+<nav><a href="shuxue-wuzhixing.html">← 数学物质性: 全部作品</a> · <a href="mm-3-14.html" hreflang="en">English version</a> · <a href="mm-3-14-it.html" hreflang="it">Versione italiana</a> · <a href="mm-3-14-es.html" hreflang="es">Español</a> · <a href="mm-3-14-fr.html" hreflang="fr">Français</a> · <a href="mm-3-14-ja.html" hreflang="ja">日本語</a> · <a href="mm-3-14-pt.html" hreflang="pt-BR">Português (Brasil)</a> · <a href="mm-3-14-de.html" hreflang="de">Deutsch</a> · <a href="mm-3-14-ru.html" hreflang="ru">Русский</a></nav>
+<h1>Gaia DR4 宽双星：四个预先登记的 MM 模型与牛顿基准的比较</h1>
+<p><strong>Ugo Lanciano（乌戈·兰恰诺）</strong> · 独立研究者，意大利洛克里 · ORCID <a href="https://orcid.org/0009-0008-7618-9635">0009-0008-7618-9635</a></p>
+<p class="tenue">版本 3.14.1, 2026-12-06 · 存档于 Zenodo: <a href="https://doi.org/10.5281/zenodo.24893709" data-goatcounter-click="zenodo/24893709">10.5281/zenodo.24893709</a> · 许可 CC BY 4.0 · 如记录所声明，在 AI 助手的帮助下完成。</p>
+<p class="tenue">两页摘要（PDF）为英文： <a href="mm-3-14.pdf" data-goatcounter-click="pdf/mm-3-14.pdf" hreflang="en">PDF，两页摘要</a>.</p>
+<p class="blocco">阅读路径: 星系与宇宙尺度 a₀ = cH₀/6 · 上一篇: <a href="mm-2-80-zh.html">MM 2.80</a> · 下一篇: <a href="mm-2-74-zh.html">MM 2.74</a></p>
+<p class="blocco">第一次来这里？<a href="shuxue-wuzhixing.html#mm-in-breve" data-goatcounter-click="mm-in-breve/zh">数学物质性概述</a>：8 分钟读完整个框架。已撤回或更正的内容：<a href="https://doi.org/10.5281/zenodo.24255062" data-goatcounter-click="zenodo/24255062">整个系列的勘误表</a>。</p>
+<div class="testo">
+<p><em>这是 MM 3.14 的页面（版本 3.14.1，DOI 10.5281/zenodo.24893709）。存档文本和两页摘要为英文，这里翻译其概要。</em></p>
+<p>我们将四个预先登记的 Mathematical Materiality（MM）模型与事先指定的牛顿基准（MM 2.54）进行了比较。分析将观测到的相对速度与正向模拟比较，使用低加速度带中的 1,739 对和对照带中的 20,005 对。这些规程在 Gaia DR4 发布之前已经存档。</p>
+<table>
+<tbody>
+<tr>
+<th>MM 模型</th>
+<th>DR4 中相对于基准的 Δ log L</th>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td>T_max (2.70)</td>
+<td>+18.16</td>
+</tr>
+<tr>
+<td>K5c (2.60)</td>
+<td>+14.44</td>
+</tr>
+<tr>
+<td>以 a₀ = cH₀/6 为依据的链 (2.56)</td>
+<td>+14.16</td>
+</tr>
+<tr>
+<td>局部模型 (2.60)，七个系列的平均</td>
+<td>+11.13</td>
+</tr>
+</tbody>
+</table>
+<p>Δ log L = log L(模型) − log L(基准)。四项比较全部达到登记的阈值：总体 +5，每项适用检查 +2。局部模型在其唯一的登记系列中得到 +8.25。</p>
+<p><strong>结果的范围。</strong>DR4 重新测量了 DR3 目录中的双星，并包含 DR3 的观测。T_max 相对于 MM 链得到 +4.00，相对于其比较中模拟的最佳 MOND 变体得到 +3.40，两者都低于 +5。宽带中的各向异性与零相容，与 DR3 一样。关键带中的方向检验没有定论。</p>
+<p><strong>验证。</strong>另行编写的代码根据存档的模拟重现了得分。README 指明了登记的规则、模拟输出以及重建输入数据的说明。</p>
+<p><strong>版本 3.14.1（2026年12月6日）。</strong>新增 MM_3.14_in_two_pages.pdf，这是含有 DR3 和 DR4 得分图的两页摘要；存档、程序和结果均未改变。</p>
+<p class="blocco">这里检验的规则登记于 <a href="mm-2-56-zh.html">MM 2.56</a>、<a href="mm-2-60-zh.html">MM 2.60</a> 和 <a href="mm-2-70-zh.html">MM 2.70</a>。</p>
+</div>
+</main></body></html>

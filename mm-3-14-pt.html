@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Binárias amplas do Gaia DR4: quatro modelos de MM pré-registrados comparados com uma referência newtoniana</title>
+<meta name="description" content="Página da MM 3.14 (versão 3.14.1, DOI 10.5281/zenodo.24893709). O texto arquivado e o resumo em duas páginas estão em inglês; aqui está a tradução do resumo.">
+<meta name="author" content="Ugo Lanciano">
+<link rel="canonical" href="https://riverantares-cell.github.io/mm-3-14-pt.html">
+<link rel="alternate" hreflang="en" href="https://riverantares-cell.github.io/mm-3-14.html">
+<link rel="alternate" hreflang="it" href="https://riverantares-cell.github.io/mm-3-14-it.html">
+<link rel="alternate" hreflang="es" href="https://riverantares-cell.github.io/mm-3-14-es.html">
+<link rel="alternate" hreflang="fr" href="https://riverantares-cell.github.io/mm-3-14-fr.html">
+<link rel="alternate" hreflang="ja" href="https://riverantares-cell.github.io/mm-3-14-ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://riverantares-cell.github.io/mm-3-14-zh.html">
+<link rel="alternate" hreflang="pt-BR" href="https://riverantares-cell.github.io/mm-3-14-pt.html">
+<link rel="alternate" hreflang="de" href="https://riverantares-cell.github.io/mm-3-14-de.html">
+<link rel="alternate" hreflang="ru" href="https://riverantares-cell.github.io/mm-3-14-ru.html">
+<link rel="alternate" hreflang="x-default" href="https://riverantares-cell.github.io/mm-3-14.html">
+<style>
+:root{--testo:#1d1d1f;--tenue:#5a5a5f;--fondo:#ffffff;--riga:#e3e3e6;--link:#1a56a8}
+@media (prefers-color-scheme: dark){:root{--testo:#e8e8ea;--tenue:#a3a3a8;--fondo:#16171a;--riga:#2c2d31;--link:#8ab4f8}}
+*{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--testo);font:17px/1.6 Georgia,'Times New Roman',serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}a{color:var(--link)}h1{font-size:1.7em;line-height:1.25;margin:.2em 0 .4em}
+h2{font-size:1.15em;margin:2em 0 .5em;border-bottom:1px solid var(--riga);padding-bottom:.2em}.tenue{color:var(--tenue);font-size:.92em}
+ol.lavori li{margin:.5em 0}nav{font-size:.9em;margin-bottom:1.5em}nav a{text-decoration:none}.blocco{border-left:3px solid var(--riga);padding-left:12px}
+.testo{overflow-wrap:anywhere}.testo h3{font-size:1.08em;margin:1.8em 0 .4em}.testo h4{font-size:1em;margin:1.4em 0 .3em}.testo img{max-width:100%;height:auto;background:#fff}
+.testo table{border-collapse:collapse;font-size:.85em;margin:1em 0;display:block;overflow-x:auto}.testo td,.testo th{border:1px solid var(--riga);padding:4px 6px;vertical-align:top}
+.testo blockquote{margin:1em 0;padding:.2em 0 .2em 14px;border-left:3px solid var(--riga)}.testo pre{overflow-x:auto;font-size:.85em}.testo li{margin:.25em 0}
+.testo .formula{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:2px 0}mjx-container{max-width:100%}
+</style><script data-goatcounter="https://riverantares.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
+<body><main>
+<nav><a href="materialidade-matematica.html">← Materialidade Matemática: todos os trabalhos</a> · <a href="mm-3-14.html" hreflang="en">English version</a> · <a href="mm-3-14-it.html" hreflang="it">Versione italiana</a> · <a href="mm-3-14-es.html" hreflang="es">Español</a> · <a href="mm-3-14-fr.html" hreflang="fr">Français</a> · <a href="mm-3-14-ja.html" hreflang="ja">日本語</a> · <a href="mm-3-14-zh.html" hreflang="zh-Hans">简体中文</a> · <a href="mm-3-14-de.html" hreflang="de">Deutsch</a> · <a href="mm-3-14-ru.html" hreflang="ru">Русский</a></nav>
+<h1>Binárias amplas do Gaia DR4: quatro modelos de MM pré-registrados comparados com uma referência newtoniana</h1>
+<p><strong>Ugo Lanciano</strong> · Pesquisador independente, Locri (Itália) · ORCID <a href="https://orcid.org/0009-0008-7618-9635">0009-0008-7618-9635</a></p>
+<p class="tenue">Versão 3.14.1, 2026-12-06 · Arquivado no Zenodo: <a href="https://doi.org/10.5281/zenodo.24893709" data-goatcounter-click="zenodo/24893709">10.5281/zenodo.24893709</a> · Licença CC BY 4.0 · Desenvolvido com a ajuda de assistentes de IA, como declarado no registro.</p>
+<p class="tenue">O resumo em duas páginas (PDF) está em inglês: <a href="mm-3-14.pdf" data-goatcounter-click="pdf/mm-3-14.pdf" hreflang="en">PDF, resumo em duas páginas</a>.</p>
+<p class="blocco">Percurso de leitura: Galáxias e a escala cósmica a₀ = cH₀/6 · anterior: <a href="mm-2-80-pt.html">MM 2.80</a> · seguinte: <a href="mm-2-74-pt.html">MM 2.74</a></p>
+<p class="blocco">Primeira vez aqui? <a href="materialidade-matematica.html#mm-in-breve" data-goatcounter-click="mm-in-breve/pt">A Materialidade Matemática em resumo</a>: todo o quadro teórico numa leitura de 8 minutos. O que foi retirado ou corrigido: <a href="https://doi.org/10.5281/zenodo.24255062" data-goatcounter-click="zenodo/24255062">a errata de toda a série</a>.</p>
+<div class="testo">
+<p><em>Página da MM 3.14 (versão 3.14.1, DOI 10.5281/zenodo.24893709). O texto arquivado e o resumo em duas páginas estão em inglês; aqui está a tradução do resumo.</em></p>
+<p>Comparamos quatro modelos da Mathematical Materiality (MM), registrados antes dos dados, com a referência newtoniana fixada de antemão (MM 2.54). A análise compara as velocidades relativas observadas com simulações diretas, usando 1 739 pares na faixa de baixa aceleração e 20 005 pares na faixa de controle. Os protocolos foram depositados antes da publicação do Gaia DR4.</p>
+<table>
+<tbody>
+<tr>
+<th>Modelo de MM</th>
+<th>Δ log L no DR4 em relação à referência</th>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td>T_max (2.70)</td>
+<td>+18,16</td>
+</tr>
+<tr>
+<td>K5c (2.60)</td>
+<td>+14,44</td>
+</tr>
+<tr>
+<td>Cadeia com a₀ = cH₀/6 (2.56)</td>
+<td>+14,16</td>
+</tr>
+<tr>
+<td>Modelo local (2.60), média de sete séries</td>
+<td>+11,13</td>
+</tr>
+</tbody>
+</table>
+<p>Δ log L = log L(modelo) − log L(referência). As quatro comparações superaram os limiares registrados: +5 no total e +2 em cada verificação prevista. O modelo local obteve +8,25 em sua única série registrada.</p>
+<p><strong>Alcance do resultado.</strong> O DR4 remede pares do catálogo DR3 e inclui observações do DR3. T_max obteve +4,00 em relação à cadeia de MM e +3,40 em relação à melhor variante MOND simulada em sua comparação, ambos abaixo de +5. A anisotropia nas faixas largas é compatível com zero, como já no DR3. O teste de direção na faixa principal não foi conclusivo.</p>
+<p><strong>Verificação.</strong> Um código escrito separadamente reproduziu as pontuações a partir das simulações arquivadas. O README indica as regras registradas, os resultados das simulações e as instruções para reconstruir os dados de entrada.</p>
+<p><strong>Versão 3.14.1 (6 de dezembro de 2026).</strong> Acrescenta MM_3.14_in_two_pages.pdf, um resumo em duas páginas com uma figura das pontuações do DR3 e do DR4; o arquivo, os programas e os resultados não mudam.</p>
+<p class="blocco">As regras testadas aqui foram registradas na <a href="mm-2-56-pt.html">MM 2.56</a>, na <a href="mm-2-60-pt.html">MM 2.60</a> e na <a href="mm-2-70-pt.html">MM 2.70</a>.</p>
+</div>
+</main></body></html>
