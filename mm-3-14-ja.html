@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gaia DR4 の広連星：事前登録された MM の4つのモデルとニュートン的基準との比較</title>
-<meta name="description" content="MM 3.14 のページです（バージョン 3.14.1、DOI 10.5281/zenodo.24893709）。保管された本文と2ページの要約は英語で、ここではその概要を翻訳しています。">
+<title>Gaia DR4 の広連星：二つの速度をともに使うと、連星と三重星はニュートンに従う。MM では暗黒物質は銀河に属する</title>
+<meta name="description" content="MM 3.14 のページです（バージョン 3.14.3、DOI 10.5281/zenodo.25613970）。保管された本文と2ページの要約は英語で、ここではその概要を翻訳しています。">
 <meta name="author" content="Ugo Lanciano">
 <link rel="canonical" href="https://riverantares-cell.github.io/mm-3-14-ja.html">
 <link rel="alternate" hreflang="en" href="https://riverantares-cell.github.io/mm-3-14.html">
@@ -28,15 +28,52 @@ ol.lavori li{margin:.5em 0}nav{font-size:.9em;margin-bottom:1.5em}nav a{text-dec
 </style><script data-goatcounter="https://riverantares.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
 <body><main>
 <nav><a href="sugakuteki-busshitsusei.html">← 数学的物質性: 研究一覧</a> · <a href="mm-3-14.html" hreflang="en">English version</a> · <a href="mm-3-14-it.html" hreflang="it">Versione italiana</a> · <a href="mm-3-14-es.html" hreflang="es">Español</a> · <a href="mm-3-14-fr.html" hreflang="fr">Français</a> · <a href="mm-3-14-zh.html" hreflang="zh-Hans">简体中文</a> · <a href="mm-3-14-pt.html" hreflang="pt-BR">Português (Brasil)</a> · <a href="mm-3-14-de.html" hreflang="de">Deutsch</a> · <a href="mm-3-14-ru.html" hreflang="ru">Русский</a></nav>
-<h1>Gaia DR4 の広連星：事前登録された MM の4つのモデルとニュートン的基準との比較</h1>
+<h1>Gaia DR4 の広連星：二つの速度をともに使うと、連星と三重星はニュートンに従う。MM では暗黒物質は銀河に属する</h1>
 <p><strong>Ugo Lanciano（ウーゴ・ランチャーノ）</strong> · 独立研究者、イタリア・ロクリ · ORCID <a href="https://orcid.org/0009-0008-7618-9635">0009-0008-7618-9635</a></p>
-<p class="tenue">バージョン 3.14.1, 2026-12-06 · Zenodo に保管: <a href="https://doi.org/10.5281/zenodo.24893709" data-goatcounter-click="zenodo/24893709">10.5281/zenodo.24893709</a> · ライセンス CC BY 4.0 · レコードに記載のとおり、AI アシスタントの助けを借りて作成されました。</p>
+<p class="tenue">バージョン 3.14.3, 2026-12-24 · Zenodo に保管: <a href="https://doi.org/10.5281/zenodo.25613970" data-goatcounter-click="zenodo/25613970">10.5281/zenodo.25613970</a> · ライセンス CC BY 4.0 · レコードに記載のとおり、AI アシスタントの助けを借りて作成されました。</p>
 <p class="tenue">2ページの要約（PDF）は英語です： <a href="mm-3-14.pdf" data-goatcounter-click="pdf/mm-3-14.pdf" hreflang="en">PDF（2ページの要約）</a>.</p>
 <p class="blocco">読む順番: 銀河と宇宙論的スケール a₀ = cH₀/6 · 前: <a href="mm-2-80-ja.html">MM 2.80</a> · 次: <a href="mm-2-74-ja.html">MM 2.74</a></p>
 <p class="blocco">初めてですか？ <a href="sugakuteki-busshitsusei.html#mm-in-breve" data-goatcounter-click="mm-in-breve/ja">数学的物質性の概要</a>：枠組み全体が 8 分で読めます。撤回・訂正した点：<a href="https://doi.org/10.5281/zenodo.24255062" data-goatcounter-click="zenodo/24255062">シリーズ全体の正誤表</a>。</p>
 <div class="testo">
-<p><em>MM 3.14 のページです（バージョン 3.14.1、DOI 10.5281/zenodo.24893709）。保管された本文と2ページの要約は英語で、ここではその概要を翻訳しています。</em></p>
-<p>事前に登録した Mathematical Materiality（MM）の4つのモデルを、あらかじめ定めたニュートン的基準（MM 2.54）と比較しました。解析では、観測された相対速度を順方向のシミュレーションと比べ、低加速度帯の 1,739 組と対照帯の 20,005 組を使いました。プロトコルは Gaia DR4 の公開前に保管されていました。</p>
+<p><em>MM 3.14 のページです（バージョン 3.14.3、DOI 10.5281/zenodo.25613970）。保管された本文と2ページの要約は英語で、ここではその概要を翻訳しています。</em></p>
+<p>互いに非常に遠く離れた二つの星は、その光から数えた質量のとおりに動きます。空に見える二つの速度をともに使うと、広い連星 2,725 組は数えた質量の 1.00 倍（0.92〜1.03）を、広い三重星 795 組は 1.05 ± 0.06 を求めます。Mathematical Materiality（MM）にはこの読みがすでにありました：MM 2.54（2026年10月16日）は広い連星がニュートン的であると述べ、<a href="mm-2-56-ja.html">MM 2.56</a> のプロトコル（2026年10月20日）はそれを宣言済みの代替案として挙げていました。MM では、スケール a₀ = cH₀/6 の暗黒物質は銀河に属し、個々の星に属するのではありません。</p>
+<table>
+<tbody>
+<tr>
+<th>a₀ 未満の広い連星と三重星、DR4</th>
+<th>結果</th>
+<th>4つの式が求める値</th>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td>二星を結ぶ方向に沿った速度の2乗、広い連星／近い連星</td>
+<td>0.99 ± 0.04</td>
+<td>1.3〜1.46</td>
+</tr>
+<tr>
+<td>二星を結ぶ方向に直交する速度の2乗、広い連星／近い連星</td>
+<td>1.26 ± 0.06</td>
+<td>1.3〜1.46</td>
+</tr>
+<tr>
+<td>二つの速度：求められる質量／数えた質量</td>
+<td>1.00（0.92〜1.03）</td>
+<td>1.3〜1.46</td>
+</tr>
+<tr>
+<td>同じ量、独立した第二のプログラム</td>
+<td>0.99 ± 0.03</td>
+<td>1.3〜1.46</td>
+</tr>
+<tr>
+<td>三重星 795 組、第三の星</td>
+<td>1.05 ± 0.06</td>
+<td>1.3〜1.46</td>
+</tr>
+</tbody>
+</table>
+<p><strong>登録された検定。</strong>事前に登録した Mathematical Materiality（MM）の4つのモデルを、あらかじめ定めたニュートン的基準（MM 2.54）と比較しました。解析では、観測された相対速度を順方向のシミュレーションと比べ、低加速度帯の 1,739 組と対照帯の 20,005 組を使いました。プロトコルは Gaia DR4 の公開前に保管されていました。</p>
 <table>
 <tbody>
 <tr>
@@ -63,10 +100,12 @@ ol.lavori li{margin:.5em 0}nav{font-size:.9em;margin-bottom:1.5em}nav a{text-dec
 </tr>
 </tbody>
 </table>
-<p>Δ log L = log L(モデル) − log L(基準)。4つの比較はすべて登録したしきい値（全体で +5、各チェックで +2）を満たしました。局所モデルは、ただ一つの登録系列で +8.25 でした。</p>
-<p><strong>結果の範囲。</strong>DR4 は DR3 カタログの連星を測り直したもので、DR3 の観測も含みます。T_max は MM の連鎖に対して +4.00 で、+5 未満です。データの前に書いたとおり「決定不能」です。その比較でシミュレーションした最良の MOND 変種に対しては +3.40 で、プロトコルでは順位を示す値であり、+5 の閾値はありません。広い帯域での異方性はゼロと矛盾せず、DR3 と同じでした。主要な帯域での方向の検定は決定的ではありませんでした。</p>
-<p><strong>検証。</strong>別に書かれたコードが、保管されたシミュレーションからスコアを再現しました。README には、登録した規則、シミュレーションの出力、入力データを再構築する手順が示されています。</p>
-<p><strong>バージョン 3.14.1（2026年12月6日）。</strong>DR3 と DR4 のスコアの図を含む2ページの要約 MM_3.14_in_two_pages.pdf を追加しました。アーカイブ、プログラム、結果は変わりません。</p>
+<p>Δ log L = log L(モデル) − log L(基準)。4つの比較はすべて登録したしきい値（全体で +5、各チェックで +2）を満たしました。局所モデルは、ただ一つの登録系列で +8.25 でした。これらのスコアはそのまま有効です。測っているのは一つの速度、すなわち二星を結ぶ方向に直交する速度だけで、軌道の形はあらかじめ固定されています。第二の速度は、直交方向の超過が、近い連星より少し丸い広い軌道から来ることを示します。</p>
+<p><strong>どの読みが成り立たなくなるか。</strong>「太陽の近くの広い連星は、それぞれ単独で a₀ の法則を感じる」という読みです。二つの速度をともに使うと、ニュートンが4つの式のすべてを明確に上回ります（式の側の対数尤度は −37.5 から −58.9）。これは私たちによる MM の読みの一つであり、MM そのものではありません。スケール a₀ = cH₀/6 は銀河で測られており、影響を受けません。</p>
+<p><strong>MM の中での位置。</strong><a href="mm-2-70-ja.html">MM 2.70</a> では、暗黒物質は各銀河のまわりに広がる重みです。一組の連星の内側では、およそ百万分の一を加えるだけです。</p>
+<p><strong>結果の範囲。</strong>二つの速度による測定は2026年12月24日に、データと登録済みスコアがすでに知られた状態で行われました。0.1 a₀ 未満では、連星の数がまだ少なすぎます。DR4 は DR3 カタログの連星を測り直したもので、DR3 の観測も含みます。T_max は MM の連鎖に対して +4.00 で、+5 未満です。データの前に書いたとおり「決定不能」です。その比較でシミュレーションした最良の MOND 変種に対しては +3.40 で、プロトコルでは順位を示す値であり、+5 の閾値はありません。広い帯域での異方性はゼロと矛盾せず、DR3 と同じでした。主要な帯域での方向の検定は決定的ではありませんでした。</p>
+<p><strong>検証。</strong>別に書かれたコードが、保管されたシミュレーションからスコアを再現しました。README には、登録した規則、シミュレーションの出力、入力データを再構築する手順が示されています。二つの速度を使う方法は、より強い重力があればそれを検出します：1.33〜1.46 で作った人工の連星は 1.33〜1.46 を与えます。</p>
+<p><strong>バージョン 3.14.3（2026年12月24日）。</strong>連星と三重星について、二つの速度による測定と、新しい2ページの要約を追加しました。登録された検定のアーカイブ、プログラム、結果は変わりません。</p>
 <p class="blocco">ここで検証した規則は <a href="mm-2-56-ja.html">MM 2.56</a>、<a href="mm-2-60-ja.html">MM 2.60</a>、<a href="mm-2-70-ja.html">MM 2.70</a> に登録されています。</p>
 </div>
 </main></body></html>
