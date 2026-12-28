@@ -1,0 +1,1073 @@
+[
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ADDENDUM_ETERE_INCLINATO_2.21.md",
+    "bytes": 10129,
+    "sha256": "74d752ade58690b043488eaafc30dab7c67628a3c55b5eec907b797c45d45120",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ADDENDUM_ETERE_INCLINATO_2.21.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ALGORITMO_ASTRA_P3_20260906.md",
+    "bytes": 10199,
+    "sha256": "a67eeb7dfab3a9c6e70ccffc1f1534bf39e2ccdc8b3e1ac2d29bc0cc7c68bf23",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ALGORITMO_ASTRA_P3_20260906.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ARCHITETTURA_SECONDO_ORDINE_20260906.md",
+    "bytes": 14348,
+    "sha256": "0fc6c95d17c688a9c64817a36eddfca3b909c440b3ea6639f834446ebefb06fd",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ARCHITETTURA_SECONDO_ORDINE_20260906.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/COMPLETAMENTO_UV_P3.json",
+    "bytes": 2440,
+    "sha256": "73a6a8353a88151118a5e0c5ce273726635475b9f282f3c317369b45be3cbd99",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\COMPLETAMENTO_UV_P3.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/COMPLETAMENTO_UV_P3.log",
+    "bytes": 1751,
+    "sha256": "c4df04a7c67a6300d45d4058405a52a631b138cacf2ce4ef5dbeb687a4a6e7d5",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\COMPLETAMENTO_UV_P3.log"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/CONDENSATO_SPARC_FIT_ES.json",
+    "bytes": 5998,
+    "sha256": "a40e838d3ac5175b672a241fbf3722e7f43e5326a1295e7fc84b48fa012382c6",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\CONDENSATO_SPARC_FIT_ES.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/CONSEGNA_ASTRA_SECONDO_ORDINE_20260906.md",
+    "bytes": 18709,
+    "sha256": "569febf011822d6caf71ea44be9db78193c2887ebddf0e95fc6708cf75dd4819",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\CONSEGNA_ASTRA_SECONDO_ORDINE_20260906.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/CURVA_ROTAZIONE_NGC5055.json",
+    "bytes": 5160,
+    "sha256": "4f4b95c3f4f58365063970a4c07369ea957789d52a8d9c5ff6fe775f353f97fc",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\CURVA_ROTAZIONE_NGC5055.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/CURVA_ROTAZIONE_NGC5055.png",
+    "bytes": 80685,
+    "sha256": "5490054963a6c16ac3a086f1f58c93d5d5bf4d5059a60f11a6778364eb216bb2",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\CURVA_ROTAZIONE_NGC5055.png"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/CURVA_ROTAZIONE_NGC5055_gauge11.json",
+    "bytes": 5161,
+    "sha256": "a6431f848ff0f570198d35efe0560dbeb27b3904ec5c80f7354b6335e5d9453a",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\CURVA_ROTAZIONE_NGC5055_gauge11.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/CURVA_ROTAZIONE_NGC5055_gauge11.png",
+    "bytes": 78393,
+    "sha256": "409b1ac0ce8179dcdf92d0cae43d4cbd55a4b2c4cbd96e133622cd021b6eb675",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\CURVA_ROTAZIONE_NGC5055_gauge11.png"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/CURVA_ROTAZIONE_NGC5055_run_20260907.log",
+    "bytes": 3296,
+    "sha256": "aa1ea70a775112d24a8f1a86cccf485a742bd136f21256b34f0c95bb0aca3e36",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\CURVA_ROTAZIONE_NGC5055_run_20260907.log"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/DERIVAZIONE_ZETA0_LIBERO_20260906.md",
+    "bytes": 12454,
+    "sha256": "f167c48e997bf0f094e47624e1ee90495029828f732faa0a3deaee3e464d5d5e",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\DERIVAZIONE_ZETA0_LIBERO_20260906.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/DRY_RUN_ASTRA.json",
+    "bytes": 589,
+    "sha256": "828df3d8e30e22797ffee7236af997937415ba03e86134da748d60da6444342a",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\DRY_RUN_ASTRA.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ESITO_COMPLETAMENTO_UV_20260907.md",
+    "bytes": 5447,
+    "sha256": "a4e5216411bf187ef16bb8d8253d94acd313e201c63b3b0d94d2e4dfab4f37b7",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ESITO_COMPLETAMENTO_UV_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ESITO_CONDENSATO_TRE_VIE_20260907.md",
+    "bytes": 8038,
+    "sha256": "2fa354d9fad82a9c6de482774d23fca758ce53556d4d01fe56a0f47eb1ff51df",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ESITO_CONDENSATO_TRE_VIE_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ESITO_CURVA_ROTAZIONE_NGC5055_20260907.md",
+    "bytes": 6745,
+    "sha256": "cd857c9ca68620334da7220b6a01fdbb4e2fe6b2699771218b3fb76dbf75312a",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ESITO_CURVA_ROTAZIONE_NGC5055_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ESITO_FONDO_MOND_P3_20260906.md",
+    "bytes": 5818,
+    "sha256": "7d323120c41f3f0c851ce4b5f23cda8310a3c58fedc1d26600f6a20f25c75923",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ESITO_FONDO_MOND_P3_20260906.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ESITO_OPERATORE_SU_FONDO_P3_20260906.md",
+    "bytes": 4322,
+    "sha256": "392df504cc7603bd7002631fde906489ef102e3a8d38f04329b185f6f9f3192e",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ESITO_OPERATORE_SU_FONDO_P3_20260906.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ESITO_SHIFT_INVERT_P3_20260906.md",
+    "bytes": 3883,
+    "sha256": "50274c7357000d489680eb6b2baed193e37bb15e503724ae2e7a949a913fba39",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ESITO_SHIFT_INVERT_P3_20260906.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/ESITO_STRESS_TEST_OLTRE_SPARC_20260907.md",
+    "bytes": 7156,
+    "sha256": "6347c5faf151905611ef1a1f2fb6e030d35a3d67dec08b46a62743dfb8ccf7e7",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\ESITO_STRESS_TEST_OLTRE_SPARC_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/FONDO_MOND_P3.json",
+    "bytes": 17418,
+    "sha256": "c2a5c4f4cce3133b1585d883095e5a522884a8bfb737aa10753857ccb8b51499",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\FONDO_MOND_P3.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/FONDO_MOND_P3_4500.json",
+    "bytes": 1935152,
+    "sha256": "bebbaeeb37290f3f3a9a0fb0352d99d48d27c9d1458c7f0beaacdc746e04cfec",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\FONDO_MOND_P3_4500.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/PROFILO_BARIONICO_P3.json",
+    "bytes": 2003,
+    "sha256": "b9edb5385c6c7d83bfee322aa06fb2b9d5b7eaf1fe462c6467c504687202476f",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\PROFILO_BARIONICO_P3.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/PROGRAMMA_ASTRA_ES_hubble.json",
+    "bytes": 1719,
+    "sha256": "5707c5e464c116eaf693e0275f56888dd90855fb1a3f0fdc0fc488344ad11a4f",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\PROGRAMMA_ASTRA_ES_hubble.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/PROGRAMMA_ASTRA_ES_hubble.npz",
+    "bytes": 540010,
+    "sha256": "456f72079aa1d22b09a95a6551523f8523225229ce89a79883bcc3ffd1a94d18",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\PROGRAMMA_ASTRA_ES_hubble.npz"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/RACCORDO_COSMOLOGICO_20260906.md",
+    "bytes": 12505,
+    "sha256": "853fe7b1cfc2668bd1ea31168508cd321c48cc0ceedd993a0975ec59361a2a07",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\RACCORDO_COSMOLOGICO_20260906.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/RESIDUO_OPERATORE_P3.json",
+    "bytes": 694,
+    "sha256": "fdc2c2d35cb9948666870812bc80b5286a8b5fb9e4179f1b7fa9a1d3915d9fde",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\RESIDUO_OPERATORE_P3.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/RESIDUO_RADIALE_P3.png",
+    "bytes": 122835,
+    "sha256": "060cd51ac06c4490a26612bff4a33e017471c413ce1b9dd45b6138a070b19a93",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\RESIDUO_RADIALE_P3.png"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/SCANSIONE_SPARC_K2_ES.json",
+    "bytes": 204516,
+    "sha256": "21cd989d93d0e83a85d449c283a9c774014abff2d0180c32dbbb8473b8caf06d",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\SCANSIONE_SPARC_K2_ES.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/SCANSIONE_SPARC_K2_ES.log",
+    "bytes": 35786,
+    "sha256": "639b896cbe4984892d9b6634cbd84950fe7705e2a404c8005a8a72cbb70e7cf3",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\SCANSIONE_SPARC_K2_ES.log"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/SPETTRO_SHIFT_INVERT_P3_48.json",
+    "bytes": 133850,
+    "sha256": "2f1b651fb53db8bd25bf04e00628e02b264354c0e81f5ea5882c955ecb495874",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\SPETTRO_SHIFT_INVERT_P3_48.json"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/completamento_uv_p3.py",
+    "bytes": 13382,
+    "sha256": "e4464449c1e037f3347a3ad9089343d200f51140653da9b402d0c53162ec8f78",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\completamento_uv_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/condensato_sparc_p3.py",
+    "bytes": 8687,
+    "sha256": "6956d6feb4640782b18c79c449730e178b73b98172b400544969fffb29b6bf20",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\condensato_sparc_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/curva_rotazione_p3.py",
+    "bytes": 7066,
+    "sha256": "f1df64892997057a1bfba1f7072249aceff117b3ded5fb6852ceafc4d4bff79c",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\curva_rotazione_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/delta_p_blocco.py",
+    "bytes": 2351,
+    "sha256": "9b0d1e8862001a54533232c71facebcf089ad2ec061216a093afa649f37f4d57",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\delta_p_blocco.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/diagnostica_residuo_p3.py",
+    "bytes": 3313,
+    "sha256": "fc5311f4b5a57add0856e6d06b165057422bc7fc855fb8185da4aea67e93a9aa",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\diagnostica_residuo_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/dry_run_astra_p3.py",
+    "bytes": 5266,
+    "sha256": "45a5f3a737c37057d1bc1ae1c85bd11f6eaea472ed8c883dd198787984645eb7",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\dry_run_astra_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/fondo_mond_p3.py",
+    "bytes": 12228,
+    "sha256": "a9978934fac7d1977781436e433a939f6a38b1f1c8c9e3b43fd0319beb9640a7",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\fondo_mond_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/nucleo_fondo_p3.py",
+    "bytes": 4205,
+    "sha256": "ce65afa8aaa9d92dbbb7afbd09b828f75a053aefb43fda558aa17ac0bd5c19dc",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\nucleo_fondo_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/operatore_su_fondo_p3.py",
+    "bytes": 10246,
+    "sha256": "bfa95c73832a55e67aa868ffd25f6d11683545acf40a6f015c093e2bdb4c7f7f",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\operatore_su_fondo_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/profilo_barionico_p3.py",
+    "bytes": 3220,
+    "sha256": "8c9ed262f2f7268bc757d525a3397db6e6fbe0ddde6c0dbbb235f1f86583ef1a",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\profilo_barionico_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/programma_astra_p3.py",
+    "bytes": 24082,
+    "sha256": "a6a2b67e5f7ede4d5432eeafbd317fbd776455f89c0189797dfe838bb36a8c13",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\programma_astra_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/quadrupolo_eps0.01.npy",
+    "bytes": 15488,
+    "sha256": "797b978a774fbf21afdc2a19e900f1ff460aafe7c9885fd96bc2d3efa680015c",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\quadrupolo_eps0.01.npy"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/quadrupolo_eps0.03.npy",
+    "bytes": 15488,
+    "sha256": "136b7dd07e2144719315d26f5a8c699635b871bf0a1404b379a05812dfff54f9",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\quadrupolo_eps0.03.npy"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/quadrupolo_eps0.1.npy",
+    "bytes": 15488,
+    "sha256": "73e08345dc0f8670da1d2fe55228e4ddfb6253e919ee90c0ae337ac2d846f362",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\quadrupolo_eps0.1.npy"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/residuo_operatore_p3.py",
+    "bytes": 1876,
+    "sha256": "5e62239e52a33bd69966deb01635d7c9bcb41730a9a7b95d56e96eca9441834b",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\residuo_operatore_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/scansione_sparc_k2_p3.py",
+    "bytes": 12260,
+    "sha256": "0e2af1bc467d4f2a63acf37944560f44a32160d7d6331194d2a445bf0edca6d9",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\scansione_sparc_k2_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/spettro_shift_invert_p3.py",
+    "bytes": 6629,
+    "sha256": "c13cb7f7af5b846842968676ab71ac6f48ac9470c3eacde39fee36e70e0e643b",
+    "source": "E:\\Claude Code\\P3_fondo_reale\\spettro_shift_invert_p3.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p3_fondo_reale/operatore_ABC_p3.pkl",
+    "bytes": 380027,
+    "sha256": "f405da555f78ab22a328faca4334d8663d66ac308c6f98277383edda28942dc2",
+    "source": "E:\\Claude Code\\P3_pulsazione_globale\\operatore_ABC_p3.pkl"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/ANATOMIA_EFE_MM_20260908.md",
+    "bytes": 5644,
+    "sha256": "63fb410dc0a41aaca93693a787c17168ad701190deb6912a8e2676db808c43c4",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\ANATOMIA_EFE_MM_20260908.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/ARCHITETTURA_DEI_CONFINI_20260907.md",
+    "bytes": 9159,
+    "sha256": "02f09cb790edfda0b3154f6d0c3551a9b30c3d041b03ef56e5dfee3cd3eb4050",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\ARCHITETTURA_DEI_CONFINI_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/DERIVAZIONE_GP_E_SOLUTORE_20260907.md",
+    "bytes": 8154,
+    "sha256": "ec8097782416380411ad24cfabf1151187865c80f609387131b0161287ae28c4",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\DERIVAZIONE_GP_E_SOLUTORE_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/MOLTEPLICITA_QUANTISTICA_20260907.md",
+    "bytes": 8058,
+    "sha256": "c8566be339dbabea26576c86f69afa8ef6d072636f403198de6b2a5917cd63c7",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\MOLTEPLICITA_QUANTISTICA_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/PRIMA_VALUTAZIONE_20260907.md",
+    "bytes": 6008,
+    "sha256": "f3cec141fc7cc8bd7afbbe419a28abb22b118f2545d136e499a695db1de09a14",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\PRIMA_VALUTAZIONE_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/TRIBUNALE_CELLA_RELAZIONALE_20260907.md",
+    "bytes": 6131,
+    "sha256": "fa682addd104de6eb3ee29b1b94e30562c17d453d56d48247c105aaae6e6facb",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\TRIBUNALE_CELLA_RELAZIONALE_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/VERIFICA_COSMOLOGICA_TAGLIO_UV_20260907.md",
+    "bytes": 6258,
+    "sha256": "eecad4cc39ee2364bd0d2edb349e1d1b85cb756e0d1cf92d4ddf37ecaca54db3",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\VERIFICA_COSMOLOGICA_TAGLIO_UV_20260907.md"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/coerenza_gp_p10.py",
+    "bytes": 8029,
+    "sha256": "7a6e652c43d680920a34f3d3ec25c9553e2a3ebe18ba5715f1c434b8953bb6aa",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\coerenza_gp_p10.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "p10_specchi_temporali/efe_mm_p10.py",
+    "bytes": 5786,
+    "sha256": "f5edaa20887b55909104e21b35b1146ff63e5524b2a8dc373c22a04d361f495d",
+    "source": "E:\\Claude Code\\P10_specchi_temporali\\efe_mm_p10.py"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "dati/sparc/table2.dat",
+    "bytes": 261107,
+    "sha256": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962",
+    "source": "E:\\Claude Code\\dati_rotazione\\sparc\\table2.dat"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "dati/sparc/sparc_table1.csv",
+    "bytes": 9322,
+    "sha256": "e972471cd5dfbf6bbf1163054c66ca1f422f21cde02c75eaa2486a5249a220df",
+    "source": "E:\\Claude Code\\dati_rotazione\\sparc\\sparc_table1.csv"
+  },
+  {
+    "archive": "MM_cella_relazionale_2.23_20260908.zip",
+    "path": "dati/sparc/ReadMe",
+    "bytes": 11501,
+    "sha256": "cbc3830f34c0379135f494719e254af0a76f75fee9ebbfe78d2e655caaaf92d5",
+    "source": "E:\\Claude Code\\dati_rotazione\\sparc\\ReadMe"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/ALGEBRA_DEL_LINK_ULTIMO_ATTO_FASE6_20260907.md",
+    "bytes": 8056,
+    "sha256": "68ab74346b667376fea04b35e7b6ebd8554a0cb459ccc98bcf5ebc08586a767a",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\ALGEBRA_DEL_LINK_ULTIMO_ATTO_FASE6_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/AZIONE_DISCRETA_PLACCHETTE_EPILOGO_FASE6_20260907.md",
+    "bytes": 9286,
+    "sha256": "e08f549ec8021e965ffa65efffcc2ba8f1612786b3ac2239b9b2985b99f5a991",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\AZIONE_DISCRETA_PLACCHETTE_EPILOGO_FASE6_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/AZIONE_UNIFICATA_FASE5_20260907.md",
+    "bytes": 12447,
+    "sha256": "9387a5c81145bebf451f1a241bc4873404c6cedb523dd5662e6a6aa194d513e4",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\AZIONE_UNIFICATA_FASE5_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/CINEMATICA_DEL_BORDO_E_CUCITURA_FASE3_20260907.md",
+    "bytes": 15440,
+    "sha256": "f7bc326bd491461045c2afd52da87046a267f900d856abf6f3d08a146688bc7b",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\CINEMATICA_DEL_BORDO_E_CUCITURA_FASE3_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/CUCITRICE_DINAMICA_FORZA_FORTE_FASE2_20260907.md",
+    "bytes": 15162,
+    "sha256": "1d40cff3b64e0def6e3987f14a85a0a63c84ebd3c1029895a4dfa9a7d3399547",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\CUCITRICE_DINAMICA_FORZA_FORTE_FASE2_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/DINAMICA_MATRICE_SPECCHIAMENTO_FASE6_20260907.md",
+    "bytes": 9760,
+    "sha256": "16790548cb15126a743e64758b92b84f8b1d42808acc8be3c14942d1c18215d6",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\DINAMICA_MATRICE_SPECCHIAMENTO_FASE6_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/GEOMETRIA_DEL_DESCRITTORE_FASE1_20260907.md",
+    "bytes": 22913,
+    "sha256": "6261426ea1dfc6f1f4bb11db5065cf865849bb6080c1370ecb45a1cbd2b09fc4",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\GEOMETRIA_DEL_DESCRITTORE_FASE1_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/PONTE_TEMPORALE_MASSA_TEMPO_CONGELATO_FASE6_20260907.md",
+    "bytes": 7635,
+    "sha256": "ec466e8a0387bc93505e44687e8d7d3e5093db71797a6c63753b303f5f675036",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\PONTE_TEMPORALE_MASSA_TEMPO_CONGELATO_FASE6_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/SPETTRO_MASSE_RISONANZA_FASE4_20260907.md",
+    "bytes": 11380,
+    "sha256": "4195610cf5a45a08cab91c648ac5ea38e07bf343c1f3727d131f6a3441727b55",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\SPETTRO_MASSE_RISONANZA_FASE4_20260907.md"
+  },
+  {
+    "archive": "MM_esplorazione_descrittore_2.25_20260907.zip",
+    "path": "p11_geometria_descrittore/verifica_descrittore_p11.py",
+    "bytes": 12434,
+    "sha256": "1a7042b7a6130332a1c1f96510f4eb98c31fbcf05b932b1b4977c42eb2b6f3b7",
+    "source": "E:\\Claude Code\\P11_geometria_descrittore\\verifica_descrittore_p11.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/ANALISI_ORFANOTROFIO_LUCE_2.27_20260908.md",
+    "bytes": 21218,
+    "sha256": "9f19d07ee09921564a81c6aeea6976b87b16c96b89b262adc93569b3e77f594e",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\ANALISI_ORFANOTROFIO_LUCE_2.27_20260908.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/BILANCIO_CONTROLLI_20260908.json",
+    "bytes": 8982,
+    "sha256": "e79bd2d11b27b2fc59738df9c2112ea7a82b0dded4c6fc97669707097d5c2885",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\BILANCIO_CONTROLLI_20260908.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/CHIUSURA_AZIONE_E_ANGOLO_2.27_20260908.md",
+    "bytes": 9097,
+    "sha256": "dce09894caca55accdcb91f097e4fcd8e681660143322ad3d5c9cae37c9b94b2",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\CHIUSURA_AZIONE_E_ANGOLO_2.27_20260908.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/DERIVAZIONE_ALFA_BETA_MASSA_NULLA_3PIU1_2.27_20260908.md",
+    "bytes": 13703,
+    "sha256": "d43c02ea52e1dd3db92446ec3cef357ef9b9ee4b985c9f048300162cc9db191e",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\DERIVAZIONE_ALFA_BETA_MASSA_NULLA_3PIU1_2.27_20260908.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/ESITO_IMPALCATURA_2.27_20260908.json",
+    "bytes": 56555,
+    "sha256": "cf6519db013f8a98d42d45ba16896b27f9bedb3c618fa403fb9b2fe5aa5b93cb",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\ESITO_IMPALCATURA_2.27_20260908.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/README_2.27.md",
+    "bytes": 9516,
+    "sha256": "354a219e91e3cc7c171ef7f1001af9806fb0d16f9c97140d46c5c64578f9eb90",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\README_2.27.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/verifica_programma.py",
+    "bytes": 6722,
+    "sha256": "38ac696fb0681aed7051e186934f584d53376eb2699c439a685ae7edbc3c97b7",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\verifica_programma.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/AZIONE_DISCRETA_E_LIMITI_DI_DERIVAZIONE_2.26.md",
+    "bytes": 8646,
+    "sha256": "d12784144ebda0fffda1d2cbeb8ca8c689c0a3562097fd6c8785e57ce489766b",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\AZIONE_DISCRETA_E_LIMITI_DI_DERIVAZIONE_2.26.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/ESITO_AZIONE_DISCRETA_2.26.json",
+    "bytes": 3886,
+    "sha256": "a39821f82e401059c9d99f23c4e8bd93e89fe346054f136702209c7461dcc5e1",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\ESITO_AZIONE_DISCRETA_2.26.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/ESITO_INTERFERENZA_CRONOLOGICA_2.26.json",
+    "bytes": 1818,
+    "sha256": "02bb2507517ae8fe149a176accc02c9030b63ce8dfc111fa2e5a3c5b6fe09144",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\ESITO_INTERFERENZA_CRONOLOGICA_2.26.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/ESITO_LIMITE_MACROSCOPICO_2.26.json",
+    "bytes": 10864,
+    "sha256": "2c87cf8dde6191802124e46678e1e47b00035caba6c5024881ff336b9c65660d",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\ESITO_LIMITE_MACROSCOPICO_2.26.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/INTERFERENZA_CRONOLOGICA_2.26.md",
+    "bytes": 4544,
+    "sha256": "c3035d3a3dfa816625aeae0b4eeda29c1a66217e060180dc1593cf6abd2ce939",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\INTERFERENZA_CRONOLOGICA_2.26.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/LIMITE_MACROSCOPICO_E_FILTRO_2.26.md",
+    "bytes": 8942,
+    "sha256": "ffde20cdb91684170ccd2477a45ec855f19a013858c1e364016e94f6c1ab75eb",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\LIMITE_MACROSCOPICO_E_FILTRO_2.26.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/README_2.26_CHIUSURA.md",
+    "bytes": 2329,
+    "sha256": "9c8c3a2ded278a27161b9bee7c022deb56d311b89c015ec89bef7f13f2f6725b",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\README_2.26_CHIUSURA.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/test_azione_discreta.py",
+    "bytes": 7580,
+    "sha256": "f1ebbd5ea90606b2dd611e7f5a34b20119859130116d250f789220a62d8ec7ef",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\test_azione_discreta.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/test_interferenza_cronologica.py",
+    "bytes": 3343,
+    "sha256": "81ad0c9c2abe80156c7341dfaacb3d38fab4c746cef701136b108f6d7d855ee0",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\test_interferenza_cronologica.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.26/test_limite_macroscopico.py",
+    "bytes": 6134,
+    "sha256": "08655b7893a9928cd1ed7285cfaddbb7fb200536b6c65962da4af6e1783bb407",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.26\\test_limite_macroscopico.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/ANCORAGGIO_INERZIALE_E_GUSCI_LOGICI_2.28.md",
+    "bytes": 9196,
+    "sha256": "c76b66186b3eb6f20ca8c2fe96389e877dbf26020f811675f6f32ac90efcb7d9",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\ANCORAGGIO_INERZIALE_E_GUSCI_LOGICI_2.28.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/APPLICAZIONE_ALLA_COSMOLOGIA_NOTA_2.28.md",
+    "bytes": 6767,
+    "sha256": "afe19afd22d1bd3bdbe5e1e14f22e9a5a39b873efd4ca04d9661b1b1842286ad",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\APPLICAZIONE_ALLA_COSMOLOGIA_NOTA_2.28.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/ESITO_ANCORAGGIO_INERZIALE_2.28.json",
+    "bytes": 5361,
+    "sha256": "7077616c318df4b0180a9fb76955da4e70890a37a3a451dac9239b340a3bb5af",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\ESITO_ANCORAGGIO_INERZIALE_2.28.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/ESITO_FRAZIONAMENTO_PROIETTIVO_2.28.json",
+    "bytes": 2817,
+    "sha256": "84ce5258abd7c5e0a37c9214ce57da95c1392f99864c944bd60d250596bccc4a",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\ESITO_FRAZIONAMENTO_PROIETTIVO_2.28.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/ESITO_SATURAZIONE_INFORMAZIONALE_2.28.json",
+    "bytes": 3439,
+    "sha256": "3e78f2dccd095ab12b89e5adad8cde063013ddd042a4406e339058ee7a85342a",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\ESITO_SATURAZIONE_INFORMAZIONALE_2.28.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/FRAZIONAMENTO_PROIETTIVO_2.28.md",
+    "bytes": 9971,
+    "sha256": "fd89ae0fc17b8599d8f36c9f3aae93337231c1bdc0d342f7f3e5aa655c11c6ac",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\FRAZIONAMENTO_PROIETTIVO_2.28.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/README_2.28_CHIUSURA.md",
+    "bytes": 6450,
+    "sha256": "a2f71f54133ee63b3b9cd15659c82ec7312105fb6806112282c9368ed0f62f53",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\README_2.28_CHIUSURA.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/test_ancoraggio_inerziale.py",
+    "bytes": 8300,
+    "sha256": "9a85d33a08ec2b05e3f0ee740ae032f067812d26220a4099e9b97dfc26773c85",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\test_ancoraggio_inerziale.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/test_frazionamento_proiettivo.py",
+    "bytes": 7114,
+    "sha256": "5fcba953c380c8eca307cc318438457bbc7caf202b02a4b8aa16ab1a9a5f808e",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\test_frazionamento_proiettivo.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.28/test_saturazione_informazionale.py",
+    "bytes": 7216,
+    "sha256": "244ed2d318b0d00374dbd4dc31d7d7c0a0047dd96d92c7cfac4b7b1cfa1a9f6b",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.28\\test_saturazione_informazionale.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/DIFETTO_SCALARE_E_OLONOMIA_2.29.md",
+    "bytes": 7026,
+    "sha256": "1048437580f6a72412761f091ee44ec4355f8da516628ce95645f87c38f8071d",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\DIFETTO_SCALARE_E_OLONOMIA_2.29.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/ESITO_2.29.json",
+    "bytes": 1033,
+    "sha256": "d2eb861fb9f25d314872294a5e44642814f960815c8479eb34ab16d5017e0c9d",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\ESITO_2.29.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/ESITO_DIFETTO_SCALARE_OLONOMIA_2.29.json",
+    "bytes": 1748,
+    "sha256": "6f04788cf7616620fc9bf52b90fcf460283ed46344f2590c4c9996569b66ba6e",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\ESITO_DIFETTO_SCALARE_OLONOMIA_2.29.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/ESITO_FRAME_OSSERVATORE_2.29.json",
+    "bytes": 2842,
+    "sha256": "ba04fc78a6165c4e8bc4327be10d00c6023509d09a22579ddbc41c58db56018a",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\ESITO_FRAME_OSSERVATORE_2.29.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/ESITO_INTERFERENZA_SUPERSELEZIONE_2.29.json",
+    "bytes": 2806,
+    "sha256": "a1fa2b491d86c64acd5c9cd3d10505e5d1dca2c10f6a25e07f12fde6e38e1539",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\ESITO_INTERFERENZA_SUPERSELEZIONE_2.29.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/ESITO_PRECEDENZA_VUOTO_2.29.json",
+    "bytes": 2401,
+    "sha256": "6af2f0752e7939a9913ee9b02c2fcbb6b3ca41ec740efc2d651a32d277680dde",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\ESITO_PRECEDENZA_VUOTO_2.29.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/ESITO_PROIEZIONE_RELAZIONALE_2.29.json",
+    "bytes": 2982,
+    "sha256": "caab9292398a0f934d0441ba90891c45678b2f3dc6101d7781bff493683a9906",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\ESITO_PROIEZIONE_RELAZIONALE_2.29.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/ESITO_SOTTO_NESSI_2.29.json",
+    "bytes": 5629,
+    "sha256": "893c5ab9747f846406a47159ae4ea7e65dd784ac4746584efb632b8e36b27d14",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\ESITO_SOTTO_NESSI_2.29.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/ESITO_TEMPO_E_SPIN_2.29.json",
+    "bytes": 2212,
+    "sha256": "a29f5c92661870b685f6dbe3bf8d1b590034120f16795cda833034db340b6f44",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\ESITO_TEMPO_E_SPIN_2.29.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/FRAME_OSSERVATORE_E_ENTANGLEMENT_2.29.md",
+    "bytes": 7376,
+    "sha256": "ac00bcbe3a994eef0e568612c501ab391c9c0aa1a25f72c7504b2bde57158876",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\FRAME_OSSERVATORE_E_ENTANGLEMENT_2.29.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/IMPALCATURA_SPIN_2.29.md",
+    "bytes": 4903,
+    "sha256": "9dd68a197fe85026e8993608378fdcae747830313098d8db56ead57a8ee41994",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\IMPALCATURA_SPIN_2.29.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/INTERFERENZA_SUPERSELEZIONE_E_GEOMETRIA_2.29.md",
+    "bytes": 8132,
+    "sha256": "e1bc06e3c0aee2b09712676cc4c0bdec95a3c4e583384e7804247a972b92768e",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\INTERFERENZA_SUPERSELEZIONE_E_GEOMETRIA_2.29.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/PRECEDENZA_VUOTO_E_SPIN_2.29.md",
+    "bytes": 4129,
+    "sha256": "057d10b7b8abaf8761c1a475227510d5f35f5d13e6ba9877940c594e375c41a5",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\PRECEDENZA_VUOTO_E_SPIN_2.29.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/PROIEZIONE_RELAZIONALE_E_SPIN_2.29.md",
+    "bytes": 6342,
+    "sha256": "9e526ea0f5f1926a79a33485a2d883278fb25eec3a1228686a4f79740a230650",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\PROIEZIONE_RELAZIONALE_E_SPIN_2.29.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/README_2.29_CHIUSURA.md",
+    "bytes": 4412,
+    "sha256": "6840c92159d77eff052ec51d9073e87b8d933735cac516f75dafcc2c6bfb764c",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\README_2.29_CHIUSURA.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/SOTTO_NESSI_E_RIVESTIMENTO_2.29.md",
+    "bytes": 7418,
+    "sha256": "115d9968dd5a1680e1abb89fc1f68466457518e50aba620a6c60dc7bd11a83fb",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\SOTTO_NESSI_E_RIVESTIMENTO_2.29.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/TEMPO_E_SELEZIONE_SPIN_2.29.md",
+    "bytes": 6099,
+    "sha256": "36574fe2702c4bb862be522f02526e63ec9c82c0747de82f9057db83ca237589",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\TEMPO_E_SELEZIONE_SPIN_2.29.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/test_clifford_grafo.py",
+    "bytes": 3392,
+    "sha256": "574bcd252dbfd95edf4ccc1acfcda9e47abc6f87b8fd5f1b8b57aead6bbc422b",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\test_clifford_grafo.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/test_difetto_scalare_olonomia.py",
+    "bytes": 4848,
+    "sha256": "ec079a28c661593470fa43141c4aef34060ad698ffeeea8d0f8aa712a0179acf",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\test_difetto_scalare_olonomia.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/test_frame_osservatore.py",
+    "bytes": 6575,
+    "sha256": "69d9563707e75846d453b54e3f51963977d0be3cb4674cf58d76c4896cfec2d5",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\test_frame_osservatore.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/test_interferenza_superselezione.py",
+    "bytes": 6443,
+    "sha256": "1752f2fdf0e5f7b3f29a14afdc3f5e036bcd70918da188931d9b2fe7014da85f",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\test_interferenza_superselezione.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/test_precedenza_vuoto.py",
+    "bytes": 4689,
+    "sha256": "5967eacba49141af3a7357a63dbbecbd35502771a551b14486b1e44a1b097e67",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\test_precedenza_vuoto.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/test_proiezione_relazionale.py",
+    "bytes": 6208,
+    "sha256": "337933edcedf0a8d90de5c5de94ee4cf66978e2e8bcb49d818271128164493a4",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\test_proiezione_relazionale.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/test_sotto_nessi_rivestimento.py",
+    "bytes": 7461,
+    "sha256": "1acd50e9a2668d8e13e10f71c709f03eec7a8735d50364b65a155945d7ba4bfb",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\test_sotto_nessi_rivestimento.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.29/test_tempo_e_spin.py",
+    "bytes": 4719,
+    "sha256": "fccd410e474fba15f1ba64bc0a323b05cf345ce4be2a14879d2f8a37ef856224",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.29\\test_tempo_e_spin.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.30/EPILOGO_2.30_UNIFICAZIONE.md",
+    "bytes": 13254,
+    "sha256": "9d0e5c78543cd5c99f965ae2df74c3b39855c837cbb1f2d451504ae61beff46c",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.30\\EPILOGO_2.30_UNIFICAZIONE.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.30/ESITO_NUCLEO_MODULARE_2.30.json",
+    "bytes": 4268,
+    "sha256": "0924ef7d0a14f8207fe90f9d598fe7452fd16430f1608824d9844e12a17101ff",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.30\\ESITO_NUCLEO_MODULARE_2.30.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.30/MASTER_EQUATION_MODULARE_2.30.md",
+    "bytes": 12213,
+    "sha256": "74d7e309f3e418c4a6cc8bd9c07ef8afa892617d60cf45126b6d31cb9a699eb9",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.30\\MASTER_EQUATION_MODULARE_2.30.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/FASE_2.30/test_nucleo_modulare.py",
+    "bytes": 6602,
+    "sha256": "03f5ef6aa8235e5fd85a77381ca3fd1ebb7d2639e58a86324fa8125fd385c1b3",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\FASE_2.30\\test_nucleo_modulare.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/ESITO_GAUGE_E_BILANCIO.json",
+    "bytes": 34594,
+    "sha256": "f2511584477e7d91476edc721600c5d5d7b68eaf91ebd01cc76f62adf805e310",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\ESITO_GAUGE_E_BILANCIO.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/ESITO_PONTE_FILTRO_A.json",
+    "bytes": 1065,
+    "sha256": "24d3f1844ed59cb7344a42332be7cf562493b3599d9aa9e50d00757591d43d4c",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\ESITO_PONTE_FILTRO_A.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/ESITO_SATURAZIONE_E_RESIDUI.json",
+    "bytes": 18167,
+    "sha256": "d6696b588a9cea6837a83fa2a927c9e8dc5efc8ecfa6993b2a5aaca063a6341e",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\ESITO_SATURAZIONE_E_RESIDUI.json"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/NECESSITA_FILTRO_A_ESPLORAZIONE.md",
+    "bytes": 18714,
+    "sha256": "d6f39f2b585bf4eb7931a55045296908e182f50777a9a599bf9ded1ae519665b",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\NECESSITA_FILTRO_A_ESPLORAZIONE.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/README.md",
+    "bytes": 1271,
+    "sha256": "3401e5bf47d7ba7b298b9f5a0ed5c87f0f5b6e0709fe905b5e9d95f39ecab000",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\README.md"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/strumenti_esatti.py",
+    "bytes": 3194,
+    "sha256": "f86f236834d5c24a91e65268ebd1f94765472dfc95880e90bad95e05df4e64f9",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\strumenti_esatti.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/test_gauge_e_bilancio.py",
+    "bytes": 9227,
+    "sha256": "92f21bb498e89e34f49fad476bca8987b2e99e181098586dedfebfe27f81139b",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\test_gauge_e_bilancio.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/test_saturazione_e_residui.py",
+    "bytes": 9372,
+    "sha256": "368f5d8bd65a9492d45502d6e2d49b260729ee73b0b322d58f594d977045cfcf",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\test_saturazione_e_residui.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/PONTE_2.26_2.30_FILTRO_A/verifica_ponte_filtro.py",
+    "bytes": 1884,
+    "sha256": "8129162908646ce48d32391052d283ae8656253db3b3ff66914a12f3eb54494b",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\PONTE_2.26_2.30_FILTRO_A\\verifica_ponte_filtro.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/A_hodge_flusso_reticolo.py",
+    "bytes": 8691,
+    "sha256": "45c52ad53b6d9c791f49ee339db5c9414133eadc0e4fc3b798ca5d7826853144",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\A_hodge_flusso_reticolo.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/B_onda_aggiornamento_ritardata.py",
+    "bytes": 12102,
+    "sha256": "231d412620a42cbde215df3665bc6b9015487a6b34a60a14417ef33d1a28a8cd",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\B_onda_aggiornamento_ritardata.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/C_lemma_elicita.py",
+    "bytes": 4392,
+    "sha256": "35b8e84e93c67fbb5fd429f21f4c8641b951994e7319a9dbb150134814be04c0",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\C_lemma_elicita.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/D_linea3_commutatore_difetto.py",
+    "bytes": 6605,
+    "sha256": "ea361204637af1ba45ea7f729b72cfcefee8c1cb3b37eeac7b7c14f552866049",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\D_linea3_commutatore_difetto.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/E_linea2_cella_orientata.py",
+    "bytes": 4598,
+    "sha256": "ff62001499dd9fc6a4612dd3ee0711c04a48f2acaaf7b2866a604917304073fa",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\E_linea2_cella_orientata.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/F_onda_aggiornamento_reticolo.py",
+    "bytes": 12803,
+    "sha256": "799e917bfe39f2ed57506d57c76516fb8c00680b5b6be8699116d939c9e86ff1",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\F_onda_aggiornamento_reticolo.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/F_placchetta_anello.png",
+    "bytes": 111144,
+    "sha256": "68bd4674bf8c67328d84f3351ccd39c966fb69571df0425561860ac3ad3d6c22",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\F_placchetta_anello.png"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/F_placchetta_carica.png",
+    "bytes": 229571,
+    "sha256": "44c337a8cb235058084138585164562b45cdde3b4d67bfcfe7940b6caf53e21f",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\F_placchetta_carica.png"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/G_covarianza_alfa_beta.py",
+    "bytes": 7297,
+    "sha256": "21ad94f55bb53be143e1010be0d225b569e5db511d222c905f47f86400cbfba8",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\G_covarianza_alfa_beta.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/H_massa_nulla_flusso.py",
+    "bytes": 13846,
+    "sha256": "37f7b75d71328f07c989a0d35960b41c1bf9a20eb489841e7ac5e9cb2f876877",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\H_massa_nulla_flusso.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/I_polarizzazioni_3d.png",
+    "bytes": 77480,
+    "sha256": "e3db4f6d3f905359ed3093bb76710a6b7fa5f13c7cddc1db523a8fdafd4dac62",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\I_polarizzazioni_3d.png"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/I_reticolo_3piu1_polarizzazioni.py",
+    "bytes": 16144,
+    "sha256": "246e63d64c0b1e69584b5c8101cbd4f1f6091f4b3ac4a03e40278046bd094afb",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\I_reticolo_3piu1_polarizzazioni.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/J_azione_placchetta_noether.py",
+    "bytes": 11430,
+    "sha256": "d96f51caae8b5dbe2c96a43d244f2af3447072fc65fa4db0f27e63690df54ab2",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\J_azione_placchetta_noether.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/K_vincolo_angolare.py",
+    "bytes": 15135,
+    "sha256": "22d5bbcef7655ce7c2b92e7563b1902ba257e9cf253730d884ace53a06c9bb73",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\K_vincolo_angolare.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/esegui_tutto.py",
+    "bytes": 18149,
+    "sha256": "445b0be58de89cfa0acdf0a17536ec9ed01efbc12630c8c1fb38c3986c65bca5",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\esegui_tutto.py"
+  },
+  {
+    "archive": "MM_programma_post_225_2.27_20260908.zip",
+    "path": "p12_programma_post_225/impalcatura/esegui_tutto_out.txt",
+    "bytes": 6434,
+    "sha256": "103c7cc0a8bb754f3b455adacdfe5e2f53c716cfbfea53b6a7f4a68ff4c5c1ac",
+    "source": "E:\\Claude Code\\P12_programma_post_225\\impalcatura\\esegui_tutto_out.txt"
+  }
+]

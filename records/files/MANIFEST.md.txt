@@ -1,0 +1,62 @@
+# Manifest del deposito Mathematical Materiality 2.27.1
+
+Contenuti: 8 settembre 2026; parole corrette in dieci testi il 25 dicembre 2026. `MM_controlli_2.21_20260906.zip` non è ripetuto: sta nella versione 2.27, DOI 10.5281/zenodo.22667516.
+
+35 file da caricare, di cui 1 archivio ZIP nuovo; sette degli otto archivi della 2.25 sono ereditati da questa versione (byte e SHA-256 pubblicati qui sotto e in `ARCHIVI_EREDITATI_2.25.json`).
+81 membri del nono archivio e 72 membri del settimo e dell'ottavo ereditati sono indicizzati in `INDICE_ARCHIVI_SHA256.json`.
+
+## File da caricare
+
+| File | Byte | SHA-256 |
+|---|---:|---|
+| `ARCHIVI_EREDITATI_2.25.json` | 1518 | `70c77e2015be4d5fadcd061ec537b81ed3e0552eff620e855498c3cb74229de3` |
+| `CITATION.cff` | 5794 | `00f135a7f10a60978820be40d0b6f86397c639f2e954de1512f6e927dba9fda3` |
+| `CONTROLLO_CONFEZIONE_2.27.json` | 603 | `cd088a0ac5873ececc7095bda182d55de2ffbdfd87e237f3d8cc036d117eadfe` |
+| `COSA_AGGIUNGE_2.27_RISPETTO_A_2.25.md` | 5216 | `9fa8623ef7ad568d5c0c28cab3e699b1cecbce6fa667094ac6dd07df540171bd` |
+| `EPISTEMOLOGICAL_PREFACE_v2.27.md` | 10414 | `84bb7fa78712450b2b9435715a9311204944238e61999554f964be38e7a73b30` |
+| `INDICE_ARCHIVI_ANNIDATI.json` | 118290 | `4a09f0f4b7fcea9f28cf8bfc8452619dcef61b3dce293f50cd302752ea2924ff` |
+| `INDICE_ARCHIVI_SHA256.json` | 51880 | `f959948fc86da722559a6184b2388ff5183c7d993b1aae9e04878c7733b3b856` |
+| `LICENZE_E_FONTI.md` | 2497 | `9c618daf2395f515e645c298025397a741c38ebf4427f0fc488ec70a3b6ae2b3` |
+| `MANIFESTO_2.27.md` | 7684 | `8e2fb5a56b52c1cf9ac28293c46b2cae72950a0af3a11fa76e9017058c51de1a` |
+| `MANIFESTO_EPISTEMOLOGICO_2.27.md` | 11114 | `f91f66ff6ba56cd7fc293fec5e3f1b1d39f442b084513383a132a497216349c5` |
+| `MM_programma_post_225_2.27_20260908.zip` | 661517 | `1a401031c884e9d20510870f856b9b247732140a851c14abf049f69a7a5a77ea` |
+| `MODELLO_E_LIMITI_2.27.md` | 7990 | `241ed95b3aca90bbb26c4db7a2c83fe1cf0c99476bd96a80c9ad43d8015f3f7b` |
+| `ORFANOTROFIO_LUCE_2.27.md` | 10454 | `215569128e61b060575a6ade7ad45c2a2b77445c821e83e65986889054c940b0` |
+| `PRESENTAZIONE_ZENODO_2.27_EN_6.pdf` | 93405 | `5ecd1365db1a5eeab6375fc5404bc0ad23c04326e2352646a27e905ecf2d67a7` |
+| `PROFILO_DELTA_F.png` | 118016 | `de2fdc92bebca167fe085f975f88088a8cfdc9aa601e994c42459f723c87cc96` |
+| `PROFILO_DELTA_F.svg` | 70376 | `b4a365e373733d239a5bdbbbebade123b14a6361b71bfd8ee65d4abc9a29f6c0` |
+| `PROVENIENZA_2.27.md` | 3640 | `c94ae51fa9f32e16d287acea35e2279b9d48756aad56ae4901f28a7359be0601` |
+| `PROVENIENZA_BASE_2.18.json` | 13705 | `b0f6ef546ddaffc147c303210a44f6cec75e7c42a347809e5c15e263fd66298b` |
+| `QUADRO_COMPLESSIVO_MM_2.27.md` | 12097 | `0c3ff41b44ef67c906cf062b968a47cb3425d1bd3aa76c8b76e38173170667f1` |
+| `RACCORDO_VERSIONI_2.25_2.27.md` | 3251 | `d88a3a4f1f9f586da7b112cc6663c7d10ab4bddb21b5ac1345788e682f81e2ac` |
+| `README.md` | 12862 | `a27decd2a525202e36929024afbf5ca550acb254f0000908fc07ae298e2c08c7` |
+| `README_ABSTRACT_v2.25.md` | 5710 | `1001f72710dd5df59f9d30a05df393cfc45fb830f3b3214ff62988b1914d029f` |
+| `README_ABSTRACT_v2.27.md` | 10148 | `1d4af5001309c96b5ee9253c430fd96879df59bda6880ecdebbecc85a538c9e1` |
+| `README_DIPENDENZE.txt` | 2958 | `b54cbd4f51b8e9126ba94e08d01eba2d24c62a3890b08d1b69683be00ff5e08a` |
+| `RISULTATI_2.27.md` | 12126 | `2bdd05dfaf595b97599875248ad5099d6ff83dd4a0dc26c590e16722fef525fe` |
+| `SCRIPTS.md` | 5495 | `8a3d43562a4436143d12fea3ef07638bfb7f14eb3ec8668ec977ead265ec7930` |
+| `SINTESI_DEFINITIVA_DESCRITTORE_2.25.md` | 7088 | `81e2071058552e822c41232337f973b6e7927227c27bf3ca75ad709c676e6fd2` |
+| `STATO_NOVE_PUNTI.md` | 14836 | `05cfba34f26e24f099eb49fc71c55a898b1b29a81768a25a9ac1bf30b50c5d65` |
+| `VERIFICA_BASE_PUBBLICA_ZENODO.json` | 48281 | `c9374b957abeb551dcd16dc5b2fa1ba792182dddafc275ff3bed6e60e7ea5920` |
+| `ZENODO_MANIFEST_v2.27.txt` | 8983 | `c1e7feaab3c2252cb57c3628b8e5dc72d7bfe5f138b77ae6150c5455166eb064` |
+| `audit_programma_220.py` | 4361 | `c9f102f3895d1d35339cded804cea7943d18a7fd4b2caee478e5e9ea5fa717b6` |
+| `requirements_replay.txt` | 211 | `15df61541b8d104ba7e59c43e7e9eaf7e85b9262775a5f0f18d9539546475723` |
+| `verifica_deposito_227.py` | 11389 | `89bf55f2663bcd0c8b09f606f8a5a425552cb0eaa285bd7c4064c465d08b0138` |
+| `SHA256SUMS.json` | 4697 | `8fee4b9ba2372f01db2b4db42dd592573eab5f6bca834f6c2c5c20d1ae961d32` |
+
+## Archivi ereditati dalla 2.25 (non ricaricare)
+
+| Archivio | Byte | SHA-256 |
+|---|---:|---|
+| `MM_base_pubblicata_2.18.zip` | 2234975 | `c4571b57149a81b6b00d0d5bd068f4ed82fb98d04458f84701e0983be86026ea` |
+| `MM_sviluppo_2.20_snapshot.zip` | 87443974 | `600bf2aa88ca15f11d77a1d13c434126543a16af443b789156e72211b5aec496` |
+| `MM_cosmologia_EFT_TDG_2.20.zip` | 1556676 | `2d7336d4f93212c4be0dc55fe470b71b569e0eb7566e2df71e3defbd4f3c607b` |
+| `MM_derivazioni_raccordo_20260904_05.zip` | 751139552 | `0a44143e2f1130d76e854cab3613833105b5bf23db8b1cc9ca437d0b285edba2` |
+| `MM_validazione_P2_P9_2.20.zip` | 637275194 | `ca1c5343ead3b6a2f3abb5c57be127eef5f3fb9a3c12d176dbc4b2097ac99b95` |
+| `MM_controlli_2.21_20260906.zip` (solo nella 2.27) | 118798417 | `5755c9ee07327414805cc5aa5559960f9cbba7f93ed4cfe12ba982393ac89355` |
+| `MM_cella_relazionale_2.23_20260908.zip` | 1706399 | `d2927671111c717bd499ac452d275ddc3b8d88b45bec18279d63e089175dee94` |
+| `MM_esplorazione_descrittore_2.25_20260907.zip` | 53094 | `ea7a6f5cd6adceb0872dd9f450cf545cd4cf6bf18cdd40ad03142c33b465167a` |
+
+Il manifest e' scritto per ultimo e non contiene il proprio hash; SHA256SUMS.json esclude se stesso e il manifest.
+
+Comando di sola lettura: `python -B verifica_deposito_227.py --archivi`; collaudo dell'ottavo archivio: `--descrittore`; collaudo del nono: `--programma`, che rilancia i 434 controlli dall'archivio estratto in copia temporanea. Il ponte 2.26-2.30 sul Filtro A ha una suite propria di 537 controlli: dalla cartella estratta, `python -B PONTE_2.26_2.30_FILTRO_A/verifica_ponte_filtro.py`. In tutto 971.

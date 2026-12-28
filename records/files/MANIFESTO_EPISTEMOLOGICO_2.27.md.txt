@@ -1,0 +1,157 @@
+# Manifesto epistemologico — come leggere questo deposito
+
+Ugo Lanciano · 8 settembre 2026 · Mathematical Materiality, versione 2.27
+
+Questo documento non chiede di credere a niente. Chiede di leggere il deposito con la chiave con
+cui è stato scritto, e mette a disposizione, prima di ogni altra cosa, il modo più rapido per
+trovarlo in fallo.
+
+---
+
+## 1. Il comando che vi fa risparmiare un pomeriggio
+
+Dalla cartella estratta dell'archivio del programma:
+
+```text
+python -B verifica_programma.py
+```
+
+Ricalcola i 434 controlli del programma originario — algebra simbolica, aritmetica razionale esatta e reticoli generati sul posto — senza rete, cataloghi o dati esterni. Scrive il bilancio in `BILANCIO_CONTROLLI_<data>.json` con gli SHA-256 degli script eseguiti. I 537 controlli aggiuntivi del ponte hanno un comando e un esito separati, riportati nella sezione sul limite classico. I risultati osservativi ereditati richiedono i rispettivi strumenti di riproduzione.
+
+Se un solo controllo cade, l'avete trovato in un quarto d'ora. È il servizio che questo deposito
+offre a chi lo esamina, ed è deliberato: la verifica viene prima dell'esposizione.
+
+## 2. La chiave di lettura: tre livelli, dichiarati riga per riga
+
+Ogni affermazione del deposito porta una marcatura, e la marcatura non è decorativa: separa cose
+di natura diversa che altrimenti si leggerebbero allo stesso modo.
+
+| Livello | Che cosa significa | Come si controlla |
+|---|---|---|
+| **1** | Algebra o identità verificata. Vale per costruzione. | Il verificatore la ricalcola. |
+| **2** | Argomento strutturale coerente, non ancora una misura. | Si giudica leggendo l'argomento. |
+| **3** | Postulato dichiarato, non derivato. | Si accetta o si rifiuta; è dichiarato per poterlo rifiutare. |
+
+Un lettore che non condivide un Livello 3 può scartarlo e vedere che cosa resta in piedi: è
+esattamente questo che la marcatura serve a rendere possibile. Non c'è nessun punto del deposito
+in cui un Livello 3 sia travestito da Livello 1.
+
+## 3. Che cosa va sospeso mentre si legge, e per quanto
+
+Il quadro tratta una grandezza fisica come una lettura presa a un'interfaccia fra una rete
+relazionale discreta e la metrica continua dell'osservatore. Spazio, tempo e massa non
+preesistono alla lettura: sono ciò che la lettura produce.
+
+Questa è un'ipotesi di lavoro, e la si può sospendere in due modi diversi.
+
+Chi vuole giudicare l'ontologia la trova argomentata nei documenti fondativi, e la giudichi.
+
+Chi non vuole entrarci può ignorarla del tutto. Il programma osservativo — curve di rotazione,
+vincolo SPARC sul condensato, ramo classico oltre SPARC, cella relazionale — è scritto nel
+linguaggio ordinario della gravità modificata, con AeST come veicolo relativistico, e si giudica
+con gli strumenti di quel campo. E il risultato nuovo della 2.27 si riscrive senza una parola di
+vocabolario relazionale: su un complesso cellulare, la decomposizione di Hodge di una variabile
+di collegamento separa l'orbita di gauge dalle circolazioni di placchetta; l'aggiornamento
+ritardato del flusso è l'equazione di Eulero-Lagrange di un'azione di placchetta; ne seguono le
+equazioni di Maxwell, due polarizzazioni, massa nulla del fronte. Calcolo esterno discreto e
+teoria di gauge su reticolo: due campi ordinari, con strumenti standard per giudicarli.
+
+**Il pezzo più nuovo di questo deposito è anche quello che richiede meno fiducia per essere
+letto.** Chi vuole cominciare dal punto in cui il quadro è più verificabile, cominci da lì.
+
+## 4. Che cosa è libero, per nome
+
+Un deposito che dichiara i propri parametri liberi si controlla meglio di uno che non ne parla.
+Questi sono liberi, e ciascuno per un argomento interno dichiarato nel punto in cui compare:
+
+- la costante di struttura fine;
+- il raggio che fissa la relazione di Koide;
+- il numero degli assi di colore interni;
+- la costante di accoppiamento fra flusso e conteggio, e la velocità del nucleo di aggiornamento;
+- **la cella relazionale di 30 parsec**, che è il solo parametro aggiunto dal modello
+  macroscopico, ed è calibrata, non prevista. La Fase 2.28 lo mette a verbale nel proprio esito:
+  `plateau_30_pc_derived_from_finiteness_alone: false`.
+
+## 5. Che cosa è dimostrato e che cosa è condizionato, fase per fase
+
+Il bilancio è questo, e non è arrotondato. Gli stati sono quelli scritti dagli script stessi.
+
+| Fase | Controlli | Stato registrato |
+|---|---|---|
+| **2.27** — il vettore trasverso | 61/61 | **Sigillata.** Maxwell, due polarizzazioni, massa nulla, azione di placchetta variazionale, legge angolare esatta. Un'unica ipotesi, la covarianza del nucleo, ridotta alla sola metrica importata (Livello 2). |
+| **2.26** — fondazione quantistica | 92/92 | **NON sigillata** per la derivazione completa. Validati l'azione come conteggio intero e il minimo sul grafo; l'interferenza ordinata; il limite macroscopico con frazione non appaiata ≤ 2⁻ᵐ. La selezione necessaria della minima azione resta non derivata. |
+| **2.28** — gerarchia delle scale | 80/80 | **Sigillata come modello calibrato** al plateau postulato di 30 pc. Le tre funzioni di saturazione hanno lo stesso asintoto, verificato simbolicamente; il valore del plateau è un ingresso, non una previsione. |
+| **2.29** — spin | 166/166 | **Architettura algebrica sigillata, condizionata ai postulati adottati.** Il sigillo copre Clifford, la rappresentazione di spin 1/2 e il segno a 2π. Non copre la selezione fisica dello spin: otto esiti registrano `NOT_SEALED`, `NO_FULL_SEAL`, `PHYSICAL_PHASE_NOT_SEALED`. |
+| **2.30** — assemblaggio | 35/35 | **MODULAR SEALED** per il solo nucleo combinatorio, con Filtro A e capacità dell'osservatore assegnati. Le interfacce trasversa, dinamica e metrologica restano esplicitamente aperte. |
+
+**Su questa tabella c'è una cosa da dire, e va detta qui.** Ogni riga dichiara il suo
+ambito. In tre su cinque la tesi richiesta va oltre quello che è stato costruito, e gli script lo
+registrano. In più di un caso un
+test ha falsificato la richiesta che gli era stata fatta — per esempio dichiarando falso
+l'entanglement inevitabile della Fase 2.29 — e il controesempio è rimasto nel deposito.
+
+Quando un mandato successivo ha cambiato le premesse per aggirare un controesempio, la nuova
+costruzione è stata registrata come nuova, e il controesempio non è stato rimosso. Cambiare le
+premesse permette una costruzione diversa; non cancella ciò che è stato dimostrato sotto le
+premesse precedenti.
+
+## Il Limite Classico: Un Postulato, Non un Teorema
+
+**Il ponte 2.26–2.30 aggiunge 537/537 verifiche esatte.** Il risultato delimita il contenuto deduttivo del modello: la covarianza di gauge, il bilancio energetico quadratico della 2.27 e il taglio a capacità finita della 2.28 non selezionano necessariamente il Filtro A. Sono costruiti filtri B che mescolano storie minime e devianti fra gli stessi estremi e rispettano queste condizioni. Il test riguarda tali operatori e identità; non costituisce una nuova validazione delle leggi cosmologiche o della meccanica quantistica completa.
+
+**Il ruolo dell'osservatore.** La separazione fra storie minime e devianti resta un **Postulato dell'Osservatore, di Livello 3**, assunto nella Master Equation modulare. Nel linguaggio NUMERI, l'autore attribuisce questa scelta al funzionamento biologico/informatico del Meccanismo Descrittivo, Mdc Sapiens. Tale attribuzione è l'interpretazione adottata del postulato; il calcolo non ne dimostra l'origine biologica. Il contenuto matematico stabilito è la non selezione di A dalle interfacce esaminate.
+
+**Il vincolo sulle olonomie.** Per due cammini appaiati con uguale conteggio e trasporti di spin opposti:
+
+\[
+\mathcal A_\gamma+\mathcal A_{\iota\gamma}
+=e^{iN}U_\gamma\bigl(W_\gamma-W_{\iota\gamma}\bigr).
+\]
+
+La cancellazione esatta della singola coppia richiede e, per trasporti invertibili, equivale a \(W_\gamma=W_{\iota\gamma}\). Per \(M_m\) cammini devianti, \(u_m\) non appaiati e \(\delta_m=\max_{\rm coppie}|W_\gamma-W_{\iota\gamma}|\), la media del Filtro A soddisfa:
+
+\[
+\|K_{D,m}^{(A)}\|\leq
+\frac{u_m}{M_m}+\frac{M_m-u_m}{2M_m}\delta_m.
+\]
+
+Se \(u_m/M_m\to0\), \(\delta_m\to0\) e il contributo minimo conserva modulo almeno \(c>0\), il rapporto deviante/minimo tende a zero. È una **condizione sufficiente dimostrata** per la soppressione macroscopica nel meccanismo studiato. La sua necessità per ogni possibile somma di cammini non è dimostrata: cancellazioni complessive possono dipendere da altri appaiamenti o da interferenza fra coppie.
+
+Nel lessico adottato, «decoerenza relazionale» designa questa soppressione dei contributi devianti; il risultato non deriva una teoria generale della decoerenza ambientale. Un campo con olonomia −1 per faccia fornisce il controesempio decisivo: compensa il segno di spin e impedisce la soppressione anche con A, pur rispettando le identità di gauge e un bilancio statico con sorgente conservata.
+
+**Stato:** postulato dell'osservatore esplicito; criterio sufficiente sulle olonomie dimostrato; necessità del Filtro A non derivata. Restano invariati gli stati delle Fasi 2.26 e 2.30.
+
+I 537 controlli del ponte sono distinti dai 434 del programma originario: **971 controlli registrati in due suite**. Nel nono archivio, la cartella `PONTE_2.26_2.30_FILTRO_A/` contiene rapporto, due script di test, runner ed esiti. Dalla radice estratta:
+
+```text
+python -B verifica_programma.py
+python -B PONTE_2.26_2.30_FILTRO_A/verifica_ponte_filtro.py
+```
+
+## 6. Come si mette alla prova
+
+Questi sono i modi, già scritti nel deposito prima che qualcuno li chiedesse:
+
+- un ammasso globulare **esterno** che risulti relazionale invece che newtoniano;
+- un sistema compatto a bassa accelerazione che non sia newtoniano;
+- una binaria larga con γ_g − 1 > 10⁻³;
+- l'ampiezza dell'effetto di campo esterno per le nane più diffuse, che oggi è corta di un
+  fattore 1,7–3,8 ed è **l'unico difetto aperto** del ramo classico, dichiarato tale;
+- per la parte teorica, un solo controllo dei 434 che cada su una macchina diversa.
+
+## 7. Che cosa questo deposito non è
+
+Non è sottoposto a revisione paritaria, e non lo dichiara altrimenti in nessun punto.
+
+Non è una teoria del Modello Standard: la 2.25 dimostra il disaccoppiamento esatto fra il settore
+di gauge e il termine gravitazionale, e la 2.27 non lo tocca.
+
+Non è un'unificazione compiuta: la Fase 2.30 sigilla un nucleo combinatorio e nomina tre
+interfacce aperte, e il suo epilogo distingue esplicitamente l'autonomia formale dalla metrica
+rispetto alla tesi, ancora da dimostrare, dell'emersione dei campi e della geometria.
+
+È un programma di ricerca con verifiche riproducibili per ciascun ambito: ogni parametro libero è
+elencato, ogni risultato nullo è conservato accanto a quelli positivi, e ogni sigillo dichiara la
+propria portata.
+
+Il resto è lavoro da fare, ed è nominato uno per uno nei documenti che seguono.

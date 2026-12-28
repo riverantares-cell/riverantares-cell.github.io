@@ -1,0 +1,100 @@
+cff-version: 1.2.0
+message: "Prepared version 2.27.1. Use its version DOI once assigned; the identifier below is the concept DOI, not a new version DOI."
+title: "Mathematical Materiality: a status report"
+type: dataset
+authors:
+  - family-names: Lanciano
+    given-names: Ugo
+    orcid: "https://orcid.org/0009-0008-7618-9635"
+    affiliation: "Independent researcher, Locri, Italy"
+version: "2.27.1"
+preferred-citation:
+  type: report
+  title: "Mathematical Materiality: a status report"
+  authors:
+    - family-names: Lanciano
+      given-names: Ugo
+      orcid: "https://orcid.org/0009-0008-7618-9635"
+  year: 2026
+  version: "2.27.1"
+# Content snapshot: 2026-09-08. No release date is asserted before publication.
+url: "https://doi.org/10.5281/zenodo.21802475"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21802475"
+    description: "Concept DOI of the version family; not the version-specific 2.27 DOI."
+  - type: doi
+    value: "10.5281/zenodo.22649040"
+    description: "Previous version, 2.25, whose eight archives are inherited unchanged."
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: >-
+  Mathematical Materiality develops a relational reading of physical quantities,
+  a clock-based acceleration-scale hypothesis and a proposed regional fossil
+  state, with AeST as the relativistic vehicle. Version 2.27 continues the public
+  2.25 report, inheriting its eight archives unchanged: the observational programme
+  of 2.18-2.23 (tilted-background rotation curves, the SPARC-wide condensate bound
+  K2 below 300, the classical branch beyond SPARC, the quantum structure, the
+  30-parsec relational cell with its tribunal) and the separate descriptor
+  exploration of 2.25, whose Phase 6 proved that no propagating antisymmetric
+  field-strength tensor can be built from a scalar count. Version 2.27 adds a
+  ninth, separate, non-observational archive that takes up exactly the object
+  Phase 6 named as missing: a link variable assigned to every edge, not the
+  difference of a node count, with a nonzero transverse part. That object is
+  shown to be the flux of the winding charge already defined in the 2.25 Phase 1:
+  a flux is edge data whose divergence is fixed by continuity and whose remaining
+  E - V + 1 components on a lattice are invisible to any node count (Hodge
+  decomposition, with the 2.25 obstruction as the gauge orbit). With the flux
+  updated by the same retarded kernel as the count, the retarded potential is a
+  four-vector, the field strength is the wedge product of the retarded-time
+  gradient with a transported one-form, obeys the Bianchi identity and Maxwell's
+  equations with residue exactly zero in rational arithmetic, and radiates a null
+  field with exactly two polarizations. The single assumption, covariance of the
+  update kernel, is then reduced to the metric imported from the translator:
+  Lorentz invariants of second order on a vector span a two-parameter family,
+  autonomy of the count kernel removes one parameter, and the Hodge Laplacian on
+  edges equals the componentwise lattice Laplacian, so the two lattice coefficients
+  coincide; the field strength is independent of the gauge-orbit coefficient,
+  which is fixed by Gauss's law, while the transverse cone fixes the other.
+  Masslessness of the front follows from relational indifference and periodicity:
+  every local gauge-invariant quadratic form on a periodic cubic lattice has zero
+  gap, and the only reflection-even cubic-invariant forms reduce to the Maxwell
+  term in the continuum. On the 3+1 cubic lattice the propagating plaquette modes
+  are exactly two per wave vector, and a loop current with zero charge density
+  radiates the two polarizations of magnetic-dipole radiation with the expected
+  angular law. The retarded update is variational: it is the Euler-Lagrange
+  equation of a lattice plaquette action, whose discrete time-translation charge
+  obeys an exact energy-balance identity, and the amplitude of the transverse part
+  obeys an exact sine law in the angle between the count gradient and the
+  translation velocity, vanishing exactly and only on the axis of motion.
+  The same archive carries the rest of the theoretical programme opened after
+  2.25: phase 2.26, the quantum foundation, where the action as an integer count
+  and the macroscopic pairing limit are validated but the necessary selection of
+  least action is not derived; phase 2.28, the hierarchy of scales, sealed as a
+  calibrated model in which the 30-parsec plateau is an input rather than a
+  prediction; phase 2.29, spin, where the Clifford architecture and the spin-half
+  representation are sealed conditionally on the adopted postulates while the
+  physical selection of spin is not, the counterexamples being kept in the record;
+  and phase 2.30, the assembly, whose combinatorial kernel is sealed modularly with
+  the observer filter and capacity supplied as model data and three interfaces left
+  explicitly open. Four hundred and thirty-four numerical and exact checks reproduce
+  every stated number without external data, under a single command. The coupling constant and the update speed remain
+  free, as in 2.25. The gauge dynamics derived here lives on the descriptor
+  lattice and couples to the metric alone; the exact decoupling of the gauge sector
+  from the gravitational term f(Y) established in 2.25 is unchanged. The work is
+  not peer-reviewed.
+keywords:
+  - modified gravity
+  - MOND
+  - aether scalar tensor
+  - galaxy rotation curves
+  - wide binaries
+  - globular clusters
+  - external field effect
+  - effective field theory
+  - gauge symmetry emergence
+  - decoupling theorem
+  - lattice gauge theory
+  - Hodge decomposition
+  - Maxwell equations

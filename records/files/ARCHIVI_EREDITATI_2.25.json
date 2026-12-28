@@ -1,0 +1,39 @@
+{
+  "record_2_25": 22649040,
+  "doi": "10.5281/zenodo.22649040",
+  "note": "Gli otto archivi restano nel record e vengono ereditati dalla nuova versione; qui i loro byte e SHA-256 pubblicati.",
+  "archives": {
+    "MM_base_pubblicata_2.18.zip": {
+      "bytes": 2234975,
+      "sha256": "c4571b57149a81b6b00d0d5bd068f4ed82fb98d04458f84701e0983be86026ea"
+    },
+    "MM_sviluppo_2.20_snapshot.zip": {
+      "bytes": 87443974,
+      "sha256": "600bf2aa88ca15f11d77a1d13c434126543a16af443b789156e72211b5aec496"
+    },
+    "MM_cosmologia_EFT_TDG_2.20.zip": {
+      "bytes": 1556676,
+      "sha256": "2d7336d4f93212c4be0dc55fe470b71b569e0eb7566e2df71e3defbd4f3c607b"
+    },
+    "MM_derivazioni_raccordo_20260904_05.zip": {
+      "bytes": 751139552,
+      "sha256": "0a44143e2f1130d76e854cab3613833105b5bf23db8b1cc9ca437d0b285edba2"
+    },
+    "MM_validazione_P2_P9_2.20.zip": {
+      "bytes": 637275194,
+      "sha256": "ca1c5343ead3b6a2f3abb5c57be127eef5f3fb9a3c12d176dbc4b2097ac99b95"
+    },
+    "MM_controlli_2.21_20260906.zip": {
+      "bytes": 118798417,
+      "sha256": "5755c9ee07327414805cc5aa5559960f9cbba7f93ed4cfe12ba982393ac89355"
+    },
+    "MM_cella_relazionale_2.23_20260908.zip": {
+      "bytes": 1706399,
+      "sha256": "d2927671111c717bd499ac452d275ddc3b8d88b45bec18279d63e089175dee94"
+    },
+    "MM_esplorazione_descrittore_2.25_20260907.zip": {
+      "bytes": 53094,
+      "sha256": "ea7a6f5cd6adceb0872dd9f450cf545cd4cf6bf18cdd40ad03142c33b465167a"
+    }
+  }
+}

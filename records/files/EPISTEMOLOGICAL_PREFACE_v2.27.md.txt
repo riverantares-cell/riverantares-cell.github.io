@@ -1,0 +1,154 @@
+# Epistemological preface — how to read this record
+
+Ugo Lanciano · 8 September 2026 · Mathematical Materiality, version 2.27
+
+This document asks you to believe nothing. It asks you to read the record with the key it was
+written with, and it gives you, before anything else, the fastest way to catch it out.
+
+---
+
+## 1. The command that saves you an afternoon
+
+From the extracted programme archive:
+
+```text
+python -B verifica_programma.py
+```
+
+This reruns the original programme's 434 checks using symbolic algebra, exact rational arithmetic and locally generated lattices, without network access or external data. It writes `BILANCIO_CONTROLLI_<date>.json` with script hashes. The additional bridge has a separate 537-check command and ledger, specified below. Inherited observational results require their respective replay tools.
+
+If one check falls, you have caught it in fifteen minutes. That service is deliberate: in this
+record verification comes before exposition.
+
+## 2. The reading key: three levels, declared line by line
+
+Every claim carries a mark, and the mark is not decoration. It separates things of different
+kinds that would otherwise read alike.
+
+| Level | Meaning | How to check it |
+|---|---|---|
+| **1** | Verified algebra or identity. True by construction. | The verifier recomputes it. |
+| **2** | Coherent structural argument, not yet a measurement. | Judge the argument. |
+| **3** | Declared postulate, not derived. | Accept or reject it; it is declared so that it *can* be rejected. |
+
+A reader who rejects a Level 3 can drop it and see what still stands. That is exactly what the
+marking is for. Nowhere in this record is a Level 3 dressed as a Level 1.
+
+## 3. What to suspend while reading, and for how long
+
+The framework treats a physical quantity as a reading taken at an interface between a discrete
+relational network and the observer's continuous metric. Space, time and mass do not pre-exist
+the reading: they are what the reading produces.
+
+This is a working hypothesis, and it can be suspended in two different ways.
+
+If you want to judge the ontology, it is argued in the foundational documents. Judge it there.
+
+If you would rather not enter it at all, you can ignore it entirely. The observational programme
+— rotation curves, the SPARC-wide condensate bound, the classical branch beyond SPARC, the
+relational cell — is written in the ordinary language of modified gravity, with the
+Aether-Scalar-Tensor framework as the relativistic vehicle, and is judged with that field's own
+tools. And the new result of 2.27 can be restated without a single word of relational vocabulary:
+on a cell complex, the Hodge decomposition of a link variable separates the gauge orbit from the
+plaquette circulations; the retarded update of the flux is the Euler-Lagrange equation of a
+plaquette action; Maxwell's equations, two polarizations and a massless front follow. Discrete
+exterior calculus and lattice gauge theory: two ordinary fields, with standard tools to judge them.
+
+**The newest part of this record is also the part that requires the least trust to read.** If you
+want to start where the framework is most checkable, start there.
+
+## 4. What is free, by name
+
+A record that names its free parameters is easier to check than one that does not mention them.
+These are free, each by an internal argument stated where it appears:
+
+- the fine-structure constant;
+- the radius fixing the Koide relation;
+- the number of internal colour axes;
+- the coupling of the flux to the count, and the speed of the update kernel;
+- **the relational cell of 30 parsec**, the one parameter the macroscopic model adds, which is
+  calibrated rather than predicted. Phase 2.28 records this in its own outcome file:
+  `plateau_30_pc_derived_from_finiteness_alone: false`.
+
+## 5. What is proved and what is conditional, phase by phase
+
+Here is the ledger, unrounded. The statuses are the ones the scripts themselves wrote.
+
+| Phase | Checks | Recorded status |
+|---|---|---|
+| **2.27** — the transverse vector | 61/61 | **Sealed.** Maxwell, two polarizations, masslessness, a variational plaquette action, the exact angular law. One assumption, the covariance of the update kernel, reduced to the imported metric alone (Level 2). |
+| **2.26** — quantum foundation | 92/92 | **NOT sealed** for the full derivation. Validated: the action as an integer count and the minimum on the graph; ordered interference; the macroscopic limit with unpaired fraction ≤ 2⁻ᵐ. The necessary selection of least action is not derived. |
+| **2.28** — hierarchy of scales | 80/80 | **Sealed as a calibrated model** at the postulated 30 pc plateau. The three saturation functions share one asymptote, verified symbolically; the plateau value is an input, not a prediction. |
+| **2.29** — spin | 166/166 | **Algebraic architecture sealed, conditional on the adopted postulates.** The seal covers Clifford, the spin-1/2 representation and the sign at 2π. It does not cover the physical selection of spin: eight outcomes record `NOT_SEALED`, `NO_FULL_SEAL`, `PHYSICAL_PHASE_NOT_SEALED`. |
+| **2.30** — assembly | 35/35 | **Modular seal** for the combinatorial kernel only, with Filter A and the observer's capacity supplied as data. The transverse, dynamical and metrological interfaces remain explicitly open. |
+
+**One thing about that table belongs here rather than in a footnote.** Each row states
+its scope. In three of the five, the thesis requested goes beyond what was built, and the scripts
+record it. In more than one case a
+test falsified the request made of it — declaring the inevitable entanglement of Phase 2.29 false,
+for one — and the counterexample stayed in the record.
+
+Where a later mandate changed the premises to get around a counterexample, the new construction is
+recorded as new and the counterexample was not removed. Changing the premises permits a different
+construction; it does not erase what was proved under the earlier ones.
+
+## The Classical Limit: A Postulate, Not a Theorem
+
+**The 2.26–2.30 bridge adds 537/537 exact checks.** The result defines the deductive scope of the model: gauge covariance, the quadratic energy balance of Phase 2.27, and the finite-capacity cutoff of Phase 2.28 do not necessarily select Filter A. Explicit Filter B constructions mix minimal and deviating histories with common endpoints while preserving these conditions. These tests concern the stated operators and identities; they are not a new validation of cosmological laws or of quantum mechanics as a whole.
+
+**The observer's role.** Separating minimal from deviating histories remains a **Level 3 Observer Postulate**, adopted in the modular Master Equation. In NUMERI terminology, the author attributes this choice to the biological/computational operation of the Descriptive Mechanism, Mdc Sapiens. That attribution is the adopted interpretation of the postulate; the calculation does not establish its biological origin. The mathematical result is that the examined interfaces do not select A.
+
+**The holonomy condition.** For paired paths with equal counts and opposite spin transports:
+
+\[
+\mathcal A_\gamma+\mathcal A_{\iota\gamma}
+=e^{iN}U_\gamma\bigl(W_\gamma-W_{\iota\gamma}\bigr).
+\]
+
+Exact cancellation of an individual pair requires and, for invertible transports, is equivalent to \(W_\gamma=W_{\iota\gamma}\). For \(M_m\) deviating paths, \(u_m\) unpaired paths, and \(\delta_m=\max_{\rm pairs}|W_\gamma-W_{\iota\gamma}|\), the Filter A average obeys:
+
+\[
+\|K_{D,m}^{(A)}\|\leq
+\frac{u_m}{M_m}+\frac{M_m-u_m}{2M_m}\delta_m.
+\]
+
+If \(u_m/M_m\to0\), \(\delta_m\to0\), and the minimal contribution retains magnitude at least \(c>0\), the deviation-to-minimum ratio tends to zero. This is a **proved sufficient condition** for macroscopic suppression through the mechanism studied. Its necessity for every possible path sum is not established: aggregate cancellation may depend on other pairings or interference between pairs.
+
+Here, “relational decoherence” names this suppression of deviating contributions; the result does not derive a general theory of environmental decoherence. A field with holonomy −1 per face supplies the decisive counterexample: it compensates the spin sign and prevents suppression even with A, while respecting gauge identities and a static energy balance with a conserved source.
+
+**Status:** explicit observer postulate; sufficient holonomy criterion proved; necessity of Filter A not derived. The statuses of Phases 2.26 and 2.30 remain unchanged.
+
+The bridge's 537 checks are separate from the original programme's 434: **971 recorded checks across two suites**. Inside the ninth archive, `PONTE_2.26_2.30_FILTRO_A/` contains the report, two test scripts, runner, and outcomes. From the extracted archive root:
+
+```text
+python -B verifica_programma.py
+python -B PONTE_2.26_2.30_FILTRO_A/verifica_ponte_filtro.py
+```
+
+## 6. How to test it
+
+These are the ways, written into the record before anyone asked for them:
+
+- an **outer** globular cluster that turns out relational rather than Newtonian;
+- a compact low-acceleration system that is not Newtonian;
+- a wide binary with γ_g − 1 > 10⁻³;
+- the external-field amplitude for the most diffuse dwarfs, currently short by a factor 1.7–3.8,
+  the **one open defect** of the classical branch, declared as such;
+- for the theoretical part, a single one of the 434 checks failing on a different machine.
+
+## 7. What this record is not
+
+It is not peer reviewed, and it does not claim otherwise anywhere.
+
+It is not a theory of the Standard Model: version 2.25 proves the exact decoupling of the gauge
+sector from the gravitational term, and 2.27 does not touch that result.
+
+It is not a completed unification: Phase 2.30 seals a combinatorial kernel and names three open
+interfaces, and its epilogue explicitly separates formal autonomy from the metric from the still
+undemonstrated thesis that fields and geometry emerge.
+
+It is a research programme with reproducible checks for each scope, in which every free
+parameter is listed, every null result is kept beside the positive ones, and every seal states its
+own scope.
+
+The rest is work to be done, and it is named one item at a time in the documents that follow.

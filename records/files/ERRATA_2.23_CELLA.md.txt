@@ -1,0 +1,248 @@
+# ERRATA — MM 2.23: la cella relazionale (ℓ_c = 30 pc) e la stima per la Chioma
+
+**Data:** 28 settembre 2026.
+**Riguarda:** MM 2.23 (DOI 10.5281/zenodo.22615725), archivio `MM_cella_relazionale_2.23_20260908.zip`
+(SHA-256 `d2927671111c717bd499ac452d275ddc3b8d88b45bec18279d63e089175dee94`). Lo stesso archivio è ereditato da
+MM 2.25 (DOI 10.5281/zenodo.22649040) e MM 2.27 (DOI 10.5281/zenodo.22667516).
+**I file pubblicati non sono modificati.** Per ogni uso futuro valgono i numeri di questa errata.
+**Origine:** sette rapporti di Astra del 28.9.2026 (`RAPPORTO_ALTRI_PONTI`, `RAPPORTO_CELLA`, `RAPPORTO_TENTATIVO`,
+`RAPPORTO_OSPITE_NANE`, il rapporto sulle nane compatte, `ESITO_COMPLETO` su Aquarius III e il rapporto sulla media di
+cella), il suo fascicolo serale sul condensato (`RISULTATO_UTILIZZABILE` e `APPROFONDIMENTO`) e i controlli
+indipendenti di questa cartella (`01_raccordo`, `02_globulari`, `03_nane`, `04_sistemi_compatti`, `05_media_cella`,
+`06_condensato_chioma`), con codice, registri e impronte.
+
+## In breve
+
+1. **Coefficiente.** Nella soluzione vicino alla stella il deposito usa 6,25 (quadrato del laplaciano); l'azione
+   dichiarata usa la norma dell'Hessiano, che dà **2,25**.
+2. **Regime, l'errore che conta.** La formula g_s ∝ √r vale solo molto vicino alla stella. Con il campo della Galassia
+   al Sole (0,93 a₀, il valore del deposito) la curvatura del campo pesa quanto il campo esterno già a **5 AU** dal Sole,
+   non a 1 pc come scritto. Più lontano (ma ben dentro i 30 pc) il campo scalare è una piccola perturbazione sul campo
+   della Galassia e la forza aggiuntiva è **costante**: GM/(2 μ_e ℓ²).
+3. **Sistema solare e binarie restano newtoniani**, con numeri nuovi: Saturno 1,09 × 10⁻¹² (lo stesso ordine del
+   pubblicato), binarie a 10 000 AU **1,4 × 10⁻⁶** (non 3 × 10⁻⁵: 21 volte più piccolo).
+4. **Ammassi globulari: il risultato è ritirato.** Le «bolle» attorno alle stelle erano calcolate con il campo senza
+   cella; con il campo coerente sono centinaia di volte più piccole e non si toccano. Palomar 14, Palomar 4 e NGC 2419
+   vanno ricalcolati con l'equazione completa.
+5. **Ammassi di galassie: ritirato l'«ordine giusto».** La stima ρ_eff/ρ_dyn = 1,2 per la Chioma usa una risposta
+   lineare dove il contrasto vale 1047: non stabilisce né il numero né l'ordine. La massa di condensato raccolta negli
+   ammassi non è calcolata.
+
+## 1. Valori pubblicati e valori corretti
+
+| Grandezza | Pubblicato (2.23) | Corretto | Stato |
+|---|---|---|---|
+| Saturno, δ = g_s/g_N | 10⁻¹² (1,03 × 10⁻¹²) | **1,09 × 10⁻¹²** | stesso ordine; derivazione nuova |
+| Saturno, precessione del perielio | 0,006 mas/secolo | **0,0053 mas/secolo** (retrograda, orbita quasi circolare) | stesso ordine; limite usato 1 mas/secolo |
+| Quadrupolo del campo esterno | «soppresso di 𝒩⁻¹ ≈ 10⁻⁶» | tutta la marea del campo scalare a Saturno ≤ **5 × 10⁻²⁹ s⁻²**, 60 volte sotto il limite Cassini usato (3 × 10⁻²⁷); parte anisotropa del termine lineare 1 × 10⁻³⁵ s⁻² | conclusione confermata, motivo diverso |
+| Binaria larga, 1,5 M☉ a 10 000 AU: γ_g − 1 | 3,0 × 10⁻⁵ | **1,40 × 10⁻⁶** (velocità +0,70 parti per milione, 0,26 mm/s) | newtoniana; non misurabile |
+| Dove finisce la «fase III» attorno al Sole | 1 pc | **5 AU** (curvatura uguale al campo esterno) | corretto |
+| «Bolla» per stella nei globulari | 1,15–1,45 pc, riempimento φ = 2–419 | 355–691 AU, φ ≤ 3 × 10⁻⁶ | meccanismo assente |
+| Palomar 14, Palomar 4, NGC 2419 | newtoniani come misurato (≤ 0,3 σ) | non sostenuto; da ricalcolare | **ritirato** |
+| NGC 5055, disco interno | −1,0 … −1,6 % sulla velocità | effetto delle bolle nullo (φ ≤ 2 × 10⁻¹⁴) | corretto |
+| NGC 5055, oltre 20 kpc | invariata | invariata | confermato |
+| Chioma, condensato raccolto: ρ_eff/ρ_dyn | 1,2, «ordine giusto, numero non stabilito» | stima fuori dal suo dominio (\|Φ\|/c_s² = 1047); con la funzione completa la risposta statica esplode | **ordine ritirato**; massa da calcolare |
+
+## 2. Dove sono le frasi da correggere
+
+- `p10_specchi_temporali/ARCHITETTURA_DEI_CONFINI_20260907.md`, sezione 3 (righe 66–82): la formula con 6,25, la
+  tabella con Saturno 1,0 × 10⁻¹², precessione 0,006 e binaria 3,0 × 10⁻⁵; righe 73–75: quadrupolo «soppresso di
+  𝒩⁻¹», raccordo a r_× = √(ℓ_c r_M/μ_e) = 1 pc; sezione 5 (righe 108–113): il paletto ℓ_c ≳ 20 pc dai globulari;
+  sezione 7 (righe 132–134): la regola di media di cella «equivalente al termine ℓ_c²f₁|∇∇χ|²» e «derivato: … la
+  soppressione 𝒩⁻¹ del quadrupolo»; sezione 1 (righe 17–35): la media di cella.
+- `p10_specchi_temporali/TRIBUNALE_CELLA_RELAZIONALE_20260907.md`: righe 3–6 (bolla r_× = (ℓ_c r_M²/μ_e²)^{1/3}),
+  tabelle delle righe 13–32, sezione 2 (righe 42–49, binaria), sezione 3 (righe 51–69, NGC 5055), verdetto
+  (righe 71–81).
+- Nel deposito: `MANIFESTO_2.23.md` righe 7–9 e 22; `RISULTATI_2.23.md` righe 120–136;
+  `COSA_AGGIUNGE_2.23_RISPETTO_A_2.21.md` righe 72–79; `RACCORDO_VERSIONI_2.21_2.23.md` righe 21 e 23;
+  `QUADRO_COMPLESSIVO_MM_2.23.md` riga 115; `README.md` riga 30; `STATO_NOVE_PUNTI.md` riga 18.
+- Nelle descrizioni Zenodo: 2.23 («Tribunal: Saturn δ = 10−12, EFE quadrupole suppressed by 𝒩−1, wide binaries
+  γg − 1 = 3×10−5; Palomar 14, Palomar 4 and NGC 2419 Newtonian as measured (≤ 0.3σ)»); 2.25 («compact globular
+  clusters, wide binaries and galaxies passed»).
+- Ammassi di galassie (Chioma): `p3_fondo_reale/ESITO_STRESS_TEST_OLTRE_SPARC_20260907.md` righe 51–53 («La stima
+  lineare ha l'ordine giusto») e 87 (quadro: «ordine giusto, numero non stabilito»); `RISULTATI_2.23.md` righe 71–75;
+  `COSA_AGGIUNGE_2.23_RISPETTO_A_2.21.md` righe 33–34; `RACCORDO_VERSIONI_2.21_2.23.md` riga 22 («ordine di grandezza
+  giusto»); `README.md` riga 28 («order of magnitude right»); descrizione Zenodo della 2.23 («right order of
+  magnitude, accumulated mass not computed»).
+
+## 3. Primo errore: il coefficiente
+
+L'azione dichiarata è Y_ℓ = Y + ℓ_c² |∇∇χ|², con la norma dell'Hessiano. Per la soluzione vicino alla stella,
+u = χ′ = A√r, la norma dell'Hessiano vale (9/4) A²/r, il quadrato del laplaciano (25/4) A²/r. La sezione 3
+dell'architettura usa il laplaciano (f₁ ∝ ℓ_c |∇²χ|, ∇²χ = (α + 2) u/r) e ottiene 6,25. Con l'azione dichiarata:
+
+  g_s = √( a₀ G M r / (2,25 ℓ_c³) ),
+
+cioè una forza 5/3 più grande nello stesso limite. Controllo simbolico in `01_raccordo` (9/4 contro 25/4).
+
+## 4. Secondo errore: il regime
+
+La formula precedente vale dove la curvatura del campo domina l'invariante. Ma al Sole c'è il gradiente della
+Galassia, a_e = 0,93 a₀. Scritto χ = a_e z + η, il problema vicino alla stella ha una scala sola,
+r₀ = G M a₀/(ℓ_c a_e²) = 9,23 AU per il Sole (13,85 AU per 1,5 M☉), e in unità di r₀ si riduce a
+
+  2 w v − d(x² w v′)/dx = 1,   w = √(1 + v′² + 2 v²/x²),   forza scalare = [G M/(μ_e ℓ_c²)] · v(x).
+
+- Per x ≪ 1 la curvatura domina: v = (2/3)√x, che è la formula di sopra con 2,25.
+- Per x ≫ 1 il campo è una piccola perturbazione sul fondo: v → 1/2, **forza costante** G M/(2 μ_e ℓ_c²), quindi
+  g_s/g_N = r²/(2 μ_e ℓ_c²) finché r è molto minore di ℓ_c. È il limite interno dell'operatore lineare μ_e (∇² + ∂_z² − ℓ_c² ∇⁴).
+- Il peso della curvatura rispetto al fondo è 98 a x = 0,01, 8,6 a x = 0,1, 0,37 a x = 1, 0,005 a x = 10: è uguale al
+  fondo a x = 0,54, cioè **5 AU** dal Sole (7 AU per 1,5 M☉). Saturno (x = 1,03) è nella transizione; la binaria a
+  10 000 AU (x = 722) è nel regime lineare.
+
+Il deposito metteva la fine della fase III a 1 pc dal Sole, a 0,39 pc dalla binaria e a 1,15–1,45 pc attorno alle
+stelle dei globulari. Quei raggi sono calcolati con la curvatura del campo **senza cella**: il campo MOND profondo
+√(G M a₀)/r nell'architettura (ℓ_c √(G M a₀)/r² = μ_e a₀ dà √(ℓ_c r_M/μ_e)), il campo classico schermato G m/(μ_e r)
+nel tribunale (ℓ_c G m/(μ_e r³) = μ_e a₀ dà (ℓ_c r_M²/μ_e²)^{1/3}). Dentro quei raggi il campo con la cella è molto
+più debole, e la sua curvatura raggiunge il campo esterno solo a circa mezzo r₀.
+
+**La «media di cella».** La 2.23 presenta il termine ℓ_c²|∇∇χ|² come equivalente alla media dell'invariante su una
+cella (architettura, sezioni 1 e 7). L'equivalenza vale solo su scale molto più grandi di ℓ_c (k ℓ_c ≪ 1), e solo se la
+materia si accoppia al campo medio. Dove agisce lo schermo (k ℓ_c ≥ 1: Sistema solare, binarie, sistemi compatti) la
+sola media non fissa la risposta. Tre medie con la stessa scala danno a 6 pc (k ℓ_c = 5) uno schermo di 0,038, 0,0055
+o 1,4 × 10⁻¹¹; con la materia accoppiata al campo microscopico lo schermo non c'è affatto (Astra, rapporto sulla media
+di cella; ricalcolato in `05_media_cella`). I valori corretti di questa errata valgono quindi per l'azione locale presa
+come postulato, come la 2.23 la scrive. Un bersaglio per la regola microscopica di MM: perché la media coincida con il
+filtro locale anche all'ordine successivo, gli spostamenti nella cella devono avere E[s⁴]/E[s²]² = 9.
+
+## 5. Come sono stati ottenuti i valori corretti
+
+- **Raccordo (Astra, `RAPPORTO_CELLA`):** soluzione numerica del problema interno di sopra, raccordata alla funzione
+  di Green esatta dell'operatore lineare sul fondo uniforme.
+- **Controllo indipendente (`01_raccordo`):** stesso problema risolto con un altro metodo (tiro dal centro con la serie
+  asintotica, esponenti dei modi liberi x^1,5562 e x^−2,0562 calcolati a parte) e correzione esterna da integrali
+  angolari in forma chiusa. Accordo con Astra: 6 × 10⁻¹¹ su Saturno, 4 × 10⁻⁸ sulla binaria.
+- **Solutore completo (Astra, `RAPPORTO_TENTATIVO`):** l'equazione assialsimmetrica non lineare completa dà per la
+  binaria 1,40217867 × 10⁻⁶ (parallelo) e 1,40243390 × 10⁻⁶ (perpendicolare), uguali al raccordo; però non supera, sui
+  domini più grandi, la soglia di residuo che Astra aveva fissato prima delle corse. È una conferma, non una
+  certificazione.
+
+Numeri: Saturno x = 1,0288, v = 0,43162, forza scalare 7,19 × 10⁻¹⁷ m/s², δ = 1,094 × 10⁻¹², precessione
+−0,0053 mas/secolo (con la pendenza calcolata della forza). Binaria x = 722, δ = 1,4022 × 10⁻⁶ lungo il campo
+esterno e 1,4024 × 10⁻⁶ di traverso; rapporto binaria/Saturno 1,28 × 10⁶ (non 2,9 × 10⁷).
+
+Il numero pubblicato per Saturno risulta vicino al corretto per compensazione: il coefficiente 6,25 abbassava la
+formula isolata di 5/3, e la formula isolata alzava la forza reale a Saturno (1,71 contro 1,09 × 10⁻¹²).
+
+**Quadrupolo.** Vicino alla stella il campo scalare è quasi sferico; la sua marea totale a Saturno (la più grande fra
+g_s/r e dg_s/dr) è ≤ 5,1 × 10⁻²⁹ s⁻², 60 volte sotto il limite Cassini usato nel deposito (Q₂ < 3 × 10⁻²⁷ s⁻²,
+`RISULTATI_2.23.md` riga 83). La parte anisotropa del termine lineare, allineata al campo esterno, vale
+Q₂ = +1,0 × 10⁻³⁵ s⁻² nella convenzione di Park et al. (2026), δΦ = −Q₂[(e·x)² − r²/3]/2 con e verso il centro
+galattico. Nel solutore completo di Astra, alla distanza di Saturno, la dipendenza dalla direzione è
+6 × 10⁻⁸ del campo scalare.
+
+**Binarie e misura.** Un effetto di 0,7 parti per milione sulla velocità a 10 000 AU richiederebbe circa 5 miliardi di
+sistemi con dispersione dell'1 % per un segnale a 5 σ (esercizio di Astra, aritmetica rifatta in `01_raccordo`): le
+binarie larghe non sono un banco utile per la cella. «Nessuna anomalia» resta la previsione.
+
+## 6. Ammassi globulari e galassia
+
+**Granularità.** Nel tribunale le stelle di un globulare sono «isole» di fase III di raggio 1,15 pc (Palomar 14),
+1,45 pc (Palomar 4) e 1,32 pc (NGC 2419), che riempiono l'ammasso (φ = 2,1, 33 e 419). Con il campo coerente il nucleo
+di una stella di 0,5 M☉ nel campo esterno dell'ammasso è 355, 691 e 528 AU (limite superiore: dentro l'ammasso il
+fondo è più forte), e φ scende a 7 × 10⁻⁹, 4 × 10⁻⁷ e 3 × 10⁻⁶. Le isole non si toccano: la fase III per granularità
+non c'è.
+
+**Taglia.** Resta l'effetto di taglia: ℓ_c/r_h = 1,2–1,7, cioè il termine di cella e quello di gradiente sono dello
+stesso ordine. La cella attenua, non annulla. Per Palomar 14, che è nel regime dominato dal campo esterno (campo
+interno 0,4–0,8 del fondo), nella stessa approssimazione lineare che il tribunale usa per il ramo classico, la cella
+conserva il **40 %** della spinta viriale del ramo classico (R = 0,398; due metodi indipendenti, Fourier e spazio
+reale, uguali in tutte le cifre, e uguali a 10⁻¹² alla formula del viriale tensoriale che Astra ha ricavato per le
+nane, `03_nane`). Ne viene σ ≈ 0,79–1,11 km/s contro 0,38 ± 0,12 misurati, cioè 3,4–6,1 deviazioni
+sopra. È un'indicazione, non una previsione: il termine non lineare, non incluso, riduce la forza scalare (per la
+sorgente puntiforme la riduce a ogni raggio). Per Palomar 4 e NGC 2419 il campo interno supera quello esterno di
+4,6–9,2 e 86–123 volte: né questa stima né la formula EFE lineare del tribunale si applicano, serve il calcolo non
+lineare.
+
+**Conseguenze.** Sono ritirati: «Palomar 14, Palomar 4 e NGC 2419 newtoniani come misurato (≤ 0,3 σ)»; il paletto
+ℓ_c ≳ 20 pc che ne derivava; la frase «ℓ_c = 30 pc non è contraddetto da nessuno dei quattro banchi». Per la cella i
+globulari tornano un problema aperto, come per il ramo classico; per Palomar 14 la stima lineare indica una tensione.
+
+**NGC 5055.** Il −1,0 … −1,6 % del disco interno veniva dalle stesse isole; con il nucleo coerente φ ≤ 2 × 10⁻¹⁴ e
+l'effetto sparisce. Oltre 20 kpc la curva resta invariata: il filtro lineare della cella vale 0,990–0,995 a 300 pc e
+0,99999 a 10 kpc.
+
+## 6b. Ammassi di galassie: la stima del condensato nella Chioma
+
+La 2.23 stima quanto condensato si raccoglie nella Chioma con la risposta idrostatica ρ_eff = ρ̄|Φ|/c_s²
+(forma quadratica K = K₂(Q − Q_c)²/2 con K₂ = 300, c_s = 30,9 km/s, |Φ| ≈ σ² = (1000 km/s)²) e ne ricava
+ρ_eff/ρ_dyn = 1,2 entro 2 Mpc, contro un fattore mancante di 2,0–4,1: «ordine giusto, numero non stabilito».
+
+Quella formula è la risposta al primo ordine: vale se δρ/ρ̄ = |Φ|/c_s² è molto minore di 1. Nella Chioma la 2.23
+stessa scrive |Φ|/c_s² = 1047. La stima è quindi fuori dal proprio dominio di tre ordini di grandezza e **non stabilisce
+neppure l'ordine**. Con la funzione completa adottata nella 2.21 (Cosh), nello stesso schema statico allineato
+(Q = q/N) la risposta a quel potenziale cresce di circa 483 ordini di grandezza, per K₂ = 150 come per K₂ = 300: la
+via statica non dà la massa (Astra, approfondimento del 28.9; rifatto in `06_condensato_chioma`, dove sono rifatti anche
+i numeri della 2.23: c_s = 30,91 km/s, L = 0,7071 Mpc, ρ_eff = 2,50 × 10⁻²⁴ kg/m³, ρ_eff/ρ_dyn = 1,24).
+
+Restano validi i fatti già scritti nella 2.23: il condensato con K₂ < 300 non ha equilibrio statico oltre 1,1 Mpc, e
+la massa raccolta richiede il calcolo dipendente dal tempo, che non è stato fatto.
+
+## 7. Che cosa non cambia
+
+- La cosmologia lineare (il termine di cella è cubico nelle perturbazioni del fondo omogeneo).
+- γ = 1 del settore metrico; nessuna rinormalizzazione di G: nelle due regioni vicine alla stella la forza scalare
+  cresce come √r o è costante, mai come 1/r².
+- Le nane diffuse: la cella ne cambia le dispersioni solo di −0,01 … −0,27 % (sei nane; Astra, `RAPPORTO_OSPITE_NANE`,
+  ricalcolato in `03_nane` dagli stessi file della Local Volume Database). Restano relazionali, e il difetto resta del
+  ramo classico. Con le misure aggiornate raccolte da Astra (per And XIX 7,8 km/s invece dei 4,7 usati nel verbale) le
+  dispersioni previste stanno sotto le misurate di un fattore 1,9–4,5 a M/L = 2. Maree, forme schiacciate e stimatori
+  diversi non sono modellati: è un punto aperto, non un'esclusione.
+- Il secondo meccanismo della 2.10 (la conservazione del mezzo), indipendente dalla cella.
+
+## 8. Che cosa resta da fare
+
+1. La soluzione non lineare completa con sorgenti estese nel campo esterno (il solutore di Astra esiste, ma non
+   supera ancora il proprio criterio di residuo sui domini grandi).
+2. I globulari ricalcolati con l'equazione completa, con ℓ_c = 30 pc fissato prima del confronto. Per informazione il
+   registro di `02_globulari` riporta il filtro viriale per altri rapporti ℓ_c/r_h; cambiare ℓ_c sarebbe un'ipotesi
+   nuova, da registrare prima di guardare i dati.
+3. Il problema a due corpi per le binarie (la sovrapposizione lineare giustifica solo il termine principale con la
+   massa totale).
+4. I sistemi compatti. Nelle nane compatte (raggio 10–150 pc) la cella abbassa la dispersione prevista del 12–32 %
+   (screening di 67 nane della Via Lattea, Astra; otto casi ricalcolati in `04_sistemi_compatti`), ma i dati attuali non
+   la vedono: una sola dispersione è degenere con il rapporto massa/luminosità, e il rapporto fra i moti lungo il campo
+   esterno e di traverso, che non dipende dalla massa, dipende dalla profondità del sistema lungo la linea di vista. In
+   Aquarius III il segnale nei moti propri è 247–829 volte sotto gli errori di Gaia DR3, e cinque forme con la stessa
+   immagine danno quel rapporto fra 0,56 e 2,05, contro una differenza di 0,08 fra cella e non cella. Nello stesso banco
+   lineare diverse nane ultra-deboli hanno dispersioni misurate da 6 a 26 volte sopra le previste (Willman 1 4,7 contro
+   0,30; Segue 1 3,97 contro 0,15; Carina III 5,6 contro 0,26 km/s); maree, stelle binarie e selezione dei membri non
+   sono modellate. Anche questi scarti restano aperti.
+5. La massa di condensato raccolta dagli ammassi di galassie: il collasso dipendente dal tempo, con le equazioni complete
+   del condensato accoppiate a materia e gas e con condizioni iniziali fissate prima del confronto con la Chioma.
+
+## 9. Frasi da non usare e da usare
+
+**Non usare:** «a Saturno δ = 10⁻¹²» come risultato della formula isolata; «binarie larghe γ_g − 1 = 3 × 10⁻⁵»;
+«quadrupolo soppresso di 𝒩⁻¹»; «Palomar 14, Palomar 4 e NGC 2419 newtoniani come misurato»; «la cella separa i sistemi
+per densità stellare»; «fase III fino a 1 pc»; «ℓ_c non è contraddetto da nessun banco»; «lo schermo deriva dalla
+media dell'invariante sulla cella»; «per la Chioma l'ordine è giusto (ρ_eff/ρ_dyn = 1,2)».
+
+**Usare:** «Con la cella, a Saturno la forza aggiuntiva è 1,1 × 10⁻¹² di quella newtoniana e a 10 000 AU 1,4 × 10⁻⁶:
+il Sistema solare e le binarie larghe restano newtoniani, e il quadrupolo resta sotto il limite di Cassini. Gli
+ammassi globulari sono da ricalcolare (errata del 28.9.2026).» E: «L'azione locale della cella è un postulato.»
+E: «Negli ammassi di galassie la massa di condensato raccolta non è calcolata.»
+
+## 10. File di questa cartella
+
+- `00_fonti/`: copie delle sette cartelle di Astra (112 file elencati nei loro manifesti, tutti uguali; i rapporti
+  consegnati su E: sono identici alle copie); per il punto 6b, dal fascicolo di Astra sul condensato, il rapporto
+  `RISULTATO_UTILIZZABILE.md`, i file del controllo della vecchia stima e la cartella dell'approfondimento (uguali ai
+  manifesti di Astra, copiati con loro); i passi pubblicati della 2.23 estratti dall'archivio e la descrizione Zenodo
+  della 2.23 preparata per il caricamento (`DESCRIZIONE_ZENODO_2.23.html`); `prepara_fonti.py`, `SHA256SUMS.txt`. Esclusi: tre file di Astra sulle stelle (materiale della MM 2.34, non ancora pubblicata) e la copia
+  completa della Local Volume Database v1.1.0, di cui restano gli otto file usati; le impronte degli esclusi stanno nei
+  manifesti di Astra, copiati integri.
+- `01_raccordo/`: `verifica_raccordo.py`, `verifica_raccordo.log`, `RISULTATI_RACCORDO.json`.
+- `02_globulari/`: `verifica_globulari.py`, `verifica_globulari.log`, `RISULTATI_GLOBULARI.json`.
+- `03_nane/`: `verifica_nane.py`, `verifica_nane.log`, `RISULTATI_NANE.json`.
+- `04_sistemi_compatti/`: `verifica_tensore.py`, `verifica_tensore.log`, `RISULTATI_TENSORE.json`.
+- `05_media_cella/`: `verifica_media_cella.py`, `verifica_media_cella.log`, `RISULTATI_MEDIA_CELLA.json`.
+- `06_condensato_chioma/`: `verifica_condensato.py`, `verifica_condensato.log`, `RISULTATI_CONDENSATO.json`.
+- `ERRATA_2.23_CELL_EN.md`: questa errata in inglese; `README.md`: guida al pacchetto, in inglese.
+- `riproduci.py`: rifà le sei verifiche in una copia e confronta i registri; `SHA256SUMS.txt`: impronte.
+
+Riproduzione: `python -X utf8 riproduci.py` dalla cartella principale (Python 3.13.13, numpy 2.4.6, scipy 1.18.0,
+sympy 1.14.0, mpmath 1.3.0, PyYAML 6.0.3, astropy 8.0.1).
+Non verificati da me: l'interno del solutore completo di Astra; gli articoli citati nei rapporti (Cookson et al. 2026;
+Park et al. 2026; le misure di velocità delle nane e l'aggiornamento S⁵ per Crater II; gli articoli citati nel
+fascicolo sul condensato), non usati come prova in questa errata.

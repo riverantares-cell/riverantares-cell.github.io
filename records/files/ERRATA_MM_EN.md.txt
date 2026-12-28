@@ -1,0 +1,113 @@
+# ERRATA — Mathematical Materiality
+
+**Withdrawn and corrected statements across the series.**
+Compiled 15 November 2026 · revised 22 November 2026 (errata-2) · Ugo Lanciano · CC BY 4.0
+
+Every entry below was withdrawn or corrected by the author, in the record where it
+stood. Nothing has been deleted: the withdrawn material is kept in place under a
+withdrawal notice, so that anyone who downloaded it earlier can see what changed.
+This sheet gathers in one place what is otherwise spread over the descriptions and
+the files of individual records. Corrections made in a later version of a record are
+also stated in that version.
+
+One entry goes the other way: in entry 9 a lensing figure first declared not to be a
+reproduction does reproduce the published value, within 0.12 σ. In entry 11 a working
+law is replaced by the reading that the newer data are compatible with.
+
+The live version of the status report is always at the concept DOI
+**10.5281/zenodo.21802475**. An individual version page carries a banner when a
+newer version exists.
+
+---
+
+## 1. a₀ calibrated on discs, measured 9.3 per cent low — WITHDRAWN
+
+First stated in version 2.5 (23 August 2026) and carried in versions 2.6 to 2.9;
+stated in version 2.10 as its second result; retracted by version 2.11.
+
+The account and the reproducible test are in _RETRACTION_geometria.md_ (files of
+versions 2.11 to 2.15) and _geometria_convergenza.py_ (versions 2.11 to 2.18),
+together with the sphere control that the earlier versions had run and that
+certifies nothing about a disc.
+
+Withdrawn with it: the confounder pin in _F13_SEPARATION.md_ and its script, which
+took their value from the retracted number. They are kept under a withdrawal notice
+rather than removed.
+
+Not affected, and checked line by line against the retraction: the primary detection
+in _F13_SECOND_CHANNEL.md_, μ = −0.636 at 5.7 σ on 92 galaxies, permutation
+p = 0.010.
+
+## 2. "The framework derives a₀ rather than borrowing it" — WITHDRAWN within hours
+
+An earlier draft of version 2.12 argued this. It rested on a superseded clock and
+was withdrawn the same day.
+
+What stands today is a different and weaker statement: a₀ is *read* as cH₀/6, the
+same scale that appears in Verlinde's emergent gravity, giving 1.09–1.18 × 10⁻¹⁰ m/s²
+against a measured 1.20 × 10⁻¹⁰ m/s² (record 2.46.1,
+https://doi.org/10.5281/zenodo.23506655). On rotation curves the empirical successes
+are MOND's, as _ORIGINALITA.md_ states inside the deposits.
+
+## 3. Cluster missing mass independent of the gas mass — WITHDRAWN as an artefact
+
+Retracted mid-course and documented where it stood, in the descriptions from version
+2.5 on. The apparent independence is an aperture artefact: ΔM correlates with r₀ at
+5.4 σ, so comparing missing masses across clusters measured within different
+apertures measures the aperture.
+
+## 4. A canonical bridge attempted in version 2.16 — WITHDRAWN after an external audit
+
+The stability that the mechanism needs, on the charged regional background, is not
+shown. The full chronology, superseded results included, is in _CHANGELOG.md_ inside
+_MM_revisione_2.16.zip_.
+
+## 5. Palomar 14, Palomar 4 and NGC 2419 "Newtonian as measured" — WITHDRAWN (2.23)
+
+## 6. Galaxy clusters, "right order of magnitude" — WITHDRAWN (2.23)
+
+The condensate mass gathered in Coma has not been computed.
+
+## 7. The relational cell ℓc = 30 pc and the Coma estimate — ERRATUM
+
+Published as its own record on 30 September 2026:
+**https://doi.org/10.5281/zenodo.23058946**, with the files
+_ERRATA_2.23_CELL_EN.md_ and _ERRATA_2.23_CELLA.md_. It corrects records 2.23, 2.25
+and 2.27.
+
+## 8. "Non-local in the sense of Bell's theorem" — WITHDRAWN (2.48)
+
+Five statements in versions 2.7 to 2.27 of the status report are corrected, including
+this claim and a conditional theorem on outcomes. In MM, *non-local* means **not yet
+placed in space and time**, not an influence at a distance in Bell's sense. This also
+corrects the texts on quantum placement inside _MM_base_pubblicata_2.18.zip_.
+
+## 9. "Not a reproduction" (lensing) — the declaration itself was withdrawn as too severe
+
+The figure reproduces as 0.9184 against a published 0.876: 0.12 σ on fifteen bins.
+The declaration stood in versions 2.5 to 2.11; version 2.12 withdrew it.
+
+## 10. _MANIFEST.md_ checksum and size for _README.md_ in version 2.9 — corrected
+
+A staging-copy artefact of the upload process: 15 KB and a non-matching checksum were
+listed for the 20 KB file actually deposited. Corrected in version 2.10, whose manifest
+is generated from the deposited files rather than typed.
+
+## 11. "The working law is a₀ ∝ H(z)" (status report 2.27) — CORRECTED (22 November 2026)
+
+In record 2.42.2, rotation curves at redshift 1–2 (RC100) show no significant residual
+change at fixed density: the coefficient of redshift is +0.002 ± 0.028, where a
+simulation of the same procedure gives about +0.084 for a₀ ∝ H(z). The description of
+2.27 now reads the scale a₀ = cH₀/6 as constant in time.
+
+The law a₀ ∝ H(z), chosen in record 2.44 from the four MUSE-DARK III bins and not
+uniquely selected, stays registered there for future data.
+
+The replaced sentence stood in the description of 2.27, which is edited in place; it
+is kept here.
+
+---
+
+*If you are reading this inside a downloaded archive, check the concept DOI above:
+the series continues, and later records may correct statements that still look
+current in the files you hold.*

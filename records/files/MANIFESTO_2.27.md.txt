@@ -1,0 +1,64 @@
+# Mathematical Materiality 2.27 — Manifesto osservativo e teorico
+
+Mathematical Materiality (MM) è una teoria di campo efficace del settore gravitazionale a bassa energia (azione AeST) completata da una transizione di fase geometrica. L'invariante relazionale non è il gradiente puntuale ma la sua media su una cella di scala ℓ_c: Y_ℓ = Y + ℓ_c²|∇∇χ|², con **ℓ_c = 30 pc** (unico parametro aggiunto, postulato e vincolato). ℓ_c è la grana dello spaziotempo relazionale: sotto di essa il campo non ha valore unico. Il parametro d'ordine 𝒩 = (ℓ_c/ℓ_rel)², ℓ_rel = |∇χ|/|∇∇χ|, decide il regime dalla scala di curvatura del sistema — taglia geometrica e densità stellare (n_* > n_crit ≈ 0,14 pc⁻³ a μ_e = 0,1), non massa né accelerazione. Cosmologia lineare invariata; floor quantistico irrilevante (Y_q ∝ ℓ_P²Λ³/ℓ_c).
+
+## Regime frammentato (Fase III, 𝒩 ≫ 1)
+
+- **Sistema solare**: la forza scalare si dissolve verso la sorgente, g_s ∝ √r; a Saturno δ = g_s/g_N = 10⁻¹², precessione 0,006 mas/secolo (limite 1); quadrupolo EFE soppresso di 𝒩⁻¹ ≈ 10⁻⁶ sotto il limite Cassini; γ = 1 per struttura; G non rinormalizzata (BBN intatta).
+- **Binarie larghe** (s = 10⁴ AU): γ_g − 1 = 3×10⁻⁵, compatibile con Gaia DR3 (Pittordis–Sutherland, Banik); la tensione classica (γ_g = 1,84) è rimossa.
+- **Ammassi globulari compatti**: Palomar 14, Palomar 4, NGC 2419 sono in Fase III per granularità (φ = 2–419) e taglia; dispersione newtoniana prevista 0,40–0,56 / 0,80–1,13 / 4,3–5,1 km/s contro le misure 0,38 ± 0,12 / 0,87 ± 0,18 / 4,14 ± 0,48 (≤ 0,3σ); la previsione classica con EFE (×3) è esclusa a 5–7σ.
+
+## Regime relazionale (Fase II, 𝒩 ≪ 1)
+
+- **Galassie (SPARC)**: il termine del condensato ρ_eff ∝ K₂q²(n₀+n₀^∞) è vincolato da NGC 5055 e NGC 3198 a K₂ < 300 (2σ); sulle 132 galassie marginalizzate Δχ² scende da 4021 a 1086 (24 residue oltre 9). La rottura a ℓ_c tocca solo il disco interno (−1,5 % su v per R < 10 kpc, 2 % del volume), nulla oltre 20 kpc.
+- **Nane ultra-diffuse**: Crater II, Antlia 2, And XIX (r_h ≥ 1 kpc, n_* ≤ 10⁻⁴ pc⁻³) restano in Fase II: 𝒩 ≤ 10⁻³, boost relazionale acceso.
+
+## Cantiere aperto: l'ampiezza dell'EFE
+
+L'ampiezza classica dell'effetto di campo esterno (ε = 0,79/μ_e) dà per le nane diffuse 1,3–1,6 / 1,2–1,5 / 1,0–1,3 km/s contro 2,7 ± 0,3 / 5,7 ± 1,1 / 4,7 ± 1,5 misurati: corta di un fattore 1,7–3,8 (2–4σ); senza EFE (3,0–3,9 km/s) sarebbero centrate. A 𝒩 ≪ 1 la cella non modifica questo numero (10⁻³). Interrogata l'azione senza formule ereditate, l'EFE emerge da sola: L = 1 esatto, ⟨ε⟩ = π/(4μ_e), confermato dalla soluzione non lineare completa all'1,4 %; è il MOND profondo più l'uno newtoniano, mai più debole. Il difetto è del ramo classico, separato da ℓ_c, e non ha leve interne: resta l'unico aperto.
+
+## Stato del parametro
+
+ℓ_c = 30 pc non è contraddetto da nessuno dei quattro banchi (sistema solare, binarie, globulari, galassie); finestra strutturale 3–50 pc. Falsificatori: un globulare esterno relazionale, un sistema compatto a bassa accelerazione non newtoniano, una binaria larga con γ_g − 1 > 10⁻³.
+
+## Come leggere il deposito
+
+La chiave di lettura, i parametri liberi per nome, lo stato di ogni fase e i modi per mettere alla prova il
+quadro stanno in [MANIFESTO_EPISTEMOLOGICO_2.27.md](MANIFESTO_EPISTEMOLOGICO_2.27.md).
+
+## Nota sugli archivi aggiunti in 2.25 e 2.27
+
+Due archivi, separati da quanto sopra e in continuità fra loro, esplorano il capitolo fondativo del libro con il suo stesso metodo di conteggio. L'ottavo (2.25) deriva la topologia di gauge U(1) e la quantizzazione della carica, dimostra che nessun tensore antisimmetrico propagante nasce da un conteggio scalare, e trova nella massa come frequenza l'unico ponte verso l'azione — vedi [SINTESI_DEFINITIVA_DESCRITTORE_2.25.md](SINTESI_DEFINITIVA_DESCRITTORE_2.25.md). Il nono (2.27) prende in carico proprio quell'ostruzione: la variabile di link con parte trasversa che essa chiede è il flusso della carica di avvolgimento già definito nella Fase 1; il suo aggiornamento ritardato dà le equazioni di Maxwell con due polarizzazioni e massa nulla, l'unica ipotesi è ridotta alla metrica importata, la costante di accoppiamento resta libera — vedi [ORFANOTROFIO_LUCE_2.27.md](ORFANOTROFIO_LUCE_2.27.md). Nessuno dei due è un test osservativo; il disaccoppiamento fra settore di gauge e termine gravitazionale f(Y) resta quello dimostrato nella 2.25.
+
+## Il Limite Classico: Un Postulato, Non un Teorema
+
+**Il ponte 2.26–2.30 aggiunge 537/537 verifiche esatte.** Il risultato delimita il contenuto deduttivo del modello: la covarianza di gauge, il bilancio energetico quadratico della 2.27 e il taglio a capacità finita della 2.28 non selezionano necessariamente il Filtro A. Sono costruiti filtri B che mescolano storie minime e devianti fra gli stessi estremi e rispettano queste condizioni. Il test riguarda tali operatori e identità; non costituisce una nuova validazione delle leggi cosmologiche o della meccanica quantistica completa.
+
+**Il ruolo dell'osservatore.** La separazione fra storie minime e devianti resta un **Postulato dell'Osservatore, di Livello 3**, assunto nella Master Equation modulare. Nel linguaggio NUMERI, l'autore attribuisce questa scelta al funzionamento biologico/informatico del Meccanismo Descrittivo, Mdc Sapiens. Tale attribuzione è l'interpretazione adottata del postulato; il calcolo non ne dimostra l'origine biologica. Il contenuto matematico stabilito è la non selezione di A dalle interfacce esaminate.
+
+**Il vincolo sulle olonomie.** Per due cammini appaiati con uguale conteggio e trasporti di spin opposti:
+
+\[
+\mathcal A_\gamma+\mathcal A_{\iota\gamma}
+=e^{iN}U_\gamma\bigl(W_\gamma-W_{\iota\gamma}\bigr).
+\]
+
+La cancellazione esatta della singola coppia richiede e, per trasporti invertibili, equivale a \(W_\gamma=W_{\iota\gamma}\). Per \(M_m\) cammini devianti, \(u_m\) non appaiati e \(\delta_m=\max_{\rm coppie}|W_\gamma-W_{\iota\gamma}|\), la media del Filtro A soddisfa:
+
+\[
+\|K_{D,m}^{(A)}\|\leq
+\frac{u_m}{M_m}+\frac{M_m-u_m}{2M_m}\delta_m.
+\]
+
+Se \(u_m/M_m\to0\), \(\delta_m\to0\) e il contributo minimo conserva modulo almeno \(c>0\), il rapporto deviante/minimo tende a zero. È una **condizione sufficiente dimostrata** per la soppressione macroscopica nel meccanismo studiato. La sua necessità per ogni possibile somma di cammini non è dimostrata: cancellazioni complessive possono dipendere da altri appaiamenti o da interferenza fra coppie.
+
+Nel lessico adottato, «decoerenza relazionale» designa questa soppressione dei contributi devianti; il risultato non deriva una teoria generale della decoerenza ambientale. Un campo con olonomia −1 per faccia fornisce il controesempio decisivo: compensa il segno di spin e impedisce la soppressione anche con A, pur rispettando le identità di gauge e un bilancio statico con sorgente conservata.
+
+**Stato:** postulato dell'osservatore esplicito; criterio sufficiente sulle olonomie dimostrato; necessità del Filtro A non derivata. Restano invariati gli stati delle Fasi 2.26 e 2.30.
+
+I 537 controlli del ponte sono distinti dai 434 del programma originario: **971 controlli registrati in due suite**. Nel nono archivio, la cartella `PONTE_2.26_2.30_FILTRO_A/` contiene rapporto, due script di test, runner ed esiti. Dalla radice estratta:
+
+```text
+python -B verifica_programma.py
+python -B PONTE_2.26_2.30_FILTRO_A/verifica_ponte_filtro.py
+```

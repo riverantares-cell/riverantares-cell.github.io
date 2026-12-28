@@ -1,0 +1,856 @@
+{
+  "kind": "release audit record of Mathematical Materiality 2.32",
+  "how_to_read": "The audit ran on the author’s machine before deposit. This file is its output, with the local working directory removed. It lists every check by name with its result, and the SHA-256 of the article and of the research-materials archive it tested; compare them with the files you downloaded. The audit script reads the author’s local history and environments and is not redistributed; the checks that can be rerun from the archive are the portable scripts inside it.",
+  "certified_files": [
+    {
+      "path": "MM_2.32_B17_R1_Robust_Distal_Growth_EN.pdf",
+      "sha256": "77e6efd987d5365d08d016ec277277367b5e204c72b81d4c2d4f1f5eb8fefff1",
+      "bytes": 1632357
+    },
+    {
+      "path": "MM_2.32_From_Relational_Links_to_Dark_Energy_EN.pdf",
+      "sha256": "4aec94bb91c44d44de385dc2372d0dd26f7ee131a796f11e0e32ccb6dbfff6e3",
+      "bytes": 2780877
+    },
+    {
+      "path": "MM_2.32_Observational_Transfer_Report_EN.pdf",
+      "sha256": "f8e236871bc33d64a3ecf931107abae0fa0e19f2afcec8658ae48d0a914ccbe4",
+      "bytes": 618178
+    },
+    {
+      "path": "MM_2.32_Press_and_Expert_Note_EN.pdf",
+      "sha256": "1b617b36968459453523654b970d19b9f5264fe687fe267bb6d8f14cfcb8840f",
+      "bytes": 103118
+    },
+    {
+      "path": "MM_2.32_Research_Materials_EN.zip",
+      "sha256": "460dfa773946989c50f2e6276747bb02a8da4e6aabafb9695143c4fb6a1a2670",
+      "bytes": 16097006
+    }
+  ],
+  "completed_utc": "2026-09-18T05:57:14.864271+00:00",
+  "revision": "Integrated English revision 05",
+  "passed": 137,
+  "total": 137,
+  "checks": [
+    {
+      "name": "all_40_revision04_equations_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four_added_equations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision04_source_unchanged_02_MATHEMATICS_EN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision04_source_unchanged_05_MICROSCOPIC_NARRATIVE_EN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision04_source_unchanged_06_MICROSCOPIC_APPENDICES_EN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision04_source_edited_deliberately_01_NARRATIVE_EN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision04_source_edited_deliberately_03_PROTOCOL_EN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision04_source_edited_deliberately_04_GLOSSARY_AND_REFERENCES_EN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision04_source_edited_deliberately_07_STATE_DEPENDENT_CLOSURE_EN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new_part_present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_I",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_J",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_K",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_L",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_M",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_N",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_O",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_P",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_R",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_S",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_T",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_U",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique_appendix_V",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "19_sequential_references",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_placeholder_left",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "reduced_closure_not_claimed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reading_runs_add_no_fit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "earlier_statements_point_to_the_new_comparison",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "validity_boundary_stated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "non_phantom_commitment_stated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preregistration_present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ai_assistance_declared_as_method",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frozen_value_verdict_stated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "geometric_compression_limits_stated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "companion_earlier_copy_is_revision04_MM_2.32_B17_R1_Robust_Distal_Growth_EN.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "companion_keeps_every_revision04_page_MM_2.32_B17_R1_Robust_Distal_Growth_EN.pdf",
+      "passed": true,
+      "detail": {
+        "delivered": 20,
+        "kept": 19
+      }
+    },
+    {
+      "name": "companion_cover_states_what_it_is_MM_2.32_B17_R1_Robust_Distal_Growth_EN.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "companion_delivered_copy_is_the_archived_one_MM_2.32_B17_R1_Robust_Distal_Growth_EN.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "companion_earlier_copy_is_revision04_MM_2.32_Observational_Transfer_Report_EN.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "companion_keeps_every_revision04_page_MM_2.32_Observational_Transfer_Report_EN.pdf",
+      "passed": true,
+      "detail": {
+        "delivered": 12,
+        "kept": 11
+      }
+    },
+    {
+      "name": "companion_cover_states_what_it_is_MM_2.32_Observational_Transfer_Report_EN.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "companion_delivered_copy_is_the_archived_one_MM_2.32_Observational_Transfer_Report_EN.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dated_observational_report_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "observational_cover_explains_the_different_numbers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three_identical_article_copies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pages_not_fewer_than_page_breaks",
+      "passed": true,
+      "detail": {
+        "pages": 56,
+        "breaks": 50
+      }
+    },
+    {
+      "name": "no_sparse_spill",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "first_page_leads_with_the_result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision05_metadata",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_fonts_embedded",
+      "passed": true,
+      "detail": {
+        "/AAAAAA+DejaVuSans": true,
+        "/AAAAAA+DejaVuSans-Bold": true,
+        "/AAAAAA+DejaVuSerif-Bold": true,
+        "/AAAAAA+DejaVuSerif": true,
+        "/AAAAAA+DejaVuSerif-Italic": true
+      }
+    },
+    {
+      "name": "no_revision04_sentence_lost_outside_the_declared_rewrites",
+      "passed": true,
+      "detail": {}
+    },
+    {
+      "name": "new_and_changed_pages_visually_reviewed_at_current_hash",
+      "passed": true,
+      "detail": {
+        "recorded": "4aec94bb91c44d44de385dc2372d0dd26f7ee131a796f11e0e32ccb6dbfff6e3",
+        "current": "4aec94bb91c44d44de385dc2372d0dd26f7ee131a796f11e0e32ccb6dbfff6e3"
+      }
+    },
+    {
+      "name": "cosmological_fit_file_README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_configuration_gp_global_design_config.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_configuration_SPECIFICATION_IT.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_scripts_profile_over_p.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_scripts_profile_over_vacuum_fraction.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_scripts_noise_reach_of_the_cell_count.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_profile_over_p.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_profile_over_vacuum_fraction.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "profile_numbers_match_the_text",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_lambda_reference.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_emulator_certification.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_chain_chain_summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_chain_chain_samples.npz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_chain_chain_run_plan.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_chain_corner.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cosmological_fit_file_results_chain_secondary_chains.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "chain_converged_on_its_declared_rule",
+      "passed": true,
+      "detail": {
+        "converged": true,
+        "steps_over_tau_max": 77.41577222250048,
+        "walkers": 32,
+        "steps": 8000,
+        "samples_after_burn_and_thin": 8896
+      }
+    },
+    {
+      "name": "chain_bound_matches_every_place_it_is_quoted",
+      "passed": true,
+      "detail": {
+        "q68": 0.04341195631761756,
+        "q95": 0.07241074800877043,
+        "q99": 0.09713403479196575
+      }
+    },
+    {
+      "name": "chain_minimum_matches_the_text",
+      "passed": true,
+      "detail": 1420.0173935002922
+    },
+    {
+      "name": "noise_reference_point_is_not_the_prior_edge",
+      "passed": true,
+      "detail": {
+        "prior_log10_N_seed": [
+          4.000001067481306,
+          25.0
+        ],
+        "fraction_below_1e20": 0.5340602517985612,
+        "smallest": 1676045091.678247
+      }
+    },
+    {
+      "name": "decision_rule_reads_the_posterior_against_a_reference",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decision_rule_checks_pass_when_executed",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "lambda_reference_matches_the_text",
+      "passed": true,
+      "detail": 1421.1910811998303
+    },
+    {
+      "name": "emulator_certification_has_no_false_accepts",
+      "passed": true,
+      "detail": {
+        "inside": {
+          "points": 127,
+          "max_sn_error_over_sigma": 7.050831671351663e-07,
+          "q95_sn_error_over_sigma": 1.5536840997766538e-07,
+          "max_bao_error_over_sigma": 0.0023463544036186066,
+          "q95_bao_error_over_sigma": 0.0023129747859105846,
+          "max_cmb_error_over_sigma": 4.8451693527562765e-05,
+          "q95_cmb_error_over_sigma": 3.5897381665095984e-05,
+          "max_abs_delta_minus2lnL_with_gp_covariance": {
+            "sn": 4.007951247331221e-06,
+            "bao": 0.25683621407318924,
+            "cmb": 0.010722165181505261
+          },
+          "max_abs_delta_minus2lnL_mean_only": {
+            "sn": 4.007951247331221e-06,
+            "bao": 0.25683622208174484,
+            "cmb": 0.010751928817626322
+          },
+          "decisions": 4572,
+          "exact_accepts": 1748,
+          "false_accepts": 0,
+          "false_rejects": 72,
+          "false_reject_rate": 0.041189931350114416
+        },
+        "outside": {
+          "points": 1,
+          "max_sn_error_over_sigma": 2.6945261788727905e-08,
+          "q95_sn_error_over_sigma": 2.6945261788727905e-08,
+          "max_bao_error_over_sigma": 0.0020439586927958678,
+          "q95_bao_error_over_sigma": 0.0020439586927958678,
+          "max_cmb_error_over_sigma": 1.8515730039198694e-05,
+          "q95_cmb_error_over_sigma": 1.8515730039198694e-05,
+          "max_abs_delta_minus2lnL_with_gp_covariance": {
+            "sn": 2.8819977160310373e-07,
+            "bao": 0.17976542712921173,
+            "cmb": 0.0022954366581871
+          },
+          "max_abs_delta_minus2lnL_mean_only": {
+            "sn": 2.8819977160310373e-07,
+            "bao": 0.17976542287345865,
+            "cmb": 0.002300359054515866
+          },
+          "decisions": 36,
+          "exact_accepts": 12,
+          "false_accepts": 0,
+          "false_rejects": 12,
+          "false_reject_rate": 1.0
+        }
+      }
+    },
+    {
+      "name": "certification_bounds_quoted_are_bounds_that_hold",
+      "passed": true,
+      "detail": {
+        "max_sn_error_over_sigma": 7.595617181676146e-07,
+        "max_bao_error_over_sigma": 0.002370005209121691,
+        "max_cmb_error_over_sigma": 4.752587364994181e-05
+      }
+    },
+    {
+      "name": "supernova_sample_stated_as_used",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "chain_refusals_named_with_their_counts",
+      "passed": true,
+      "detail": {
+        "emulator_design": 333,
+        "prior_box": 168273,
+        "noise_cmb_imprint": 12433,
+        "noise_omission": 791,
+        "gate_closure": 4
+      }
+    },
+    {
+      "name": "inherited_wording_declared_not_edited",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "secondary_chains_recorded_as_stated",
+      "passed": true,
+      "detail": {
+        "stretch": [
+          11500,
+          42.7,
+          0.0726,
+          0.0762
+        ],
+        "pilot": [
+          3000,
+          0.072
+        ]
+      }
+    },
+    {
+      "name": "fit_readme_states_the_certification_as_recorded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "manifest_names_RESEARCH_MATERIALS_EN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "manifest_hashes_RESEARCH_MATERIALS_EN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "manifest_names_B17_R1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "manifest_hashes_B17_R1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "upload_files_are_the_certified_five_and_at_most_the_audit_record",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deposited_audit_record_certifies_these_files",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "upload_hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "delivery_manifest_not_draft",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "press_note_is_one_page",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "press_note_fonts_embedded",
+      "passed": true,
+      "detail": {
+        "/AAAAAA+DejaVuSans": true,
+        "/AAAAAA+DejaVuSans-Bold": true,
+        "/AAAAAA+DejaVuSerif-Bold": true,
+        "/AAAAAA+DejaVuSerif": true,
+        "/AAAAAA+DejaVuSerif-Italic": true
+      }
+    },
+    {
+      "name": "press_note_built_from_its_deposited_source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "press_note_states_the_essential_cautions",
+      "passed": true,
+      "detail": {
+        "words": 448
+      }
+    },
+    {
+      "name": "press_note_leads_with_the_result",
+      "passed": true,
+      "detail": [
+        40,
+        491,
+        959,
+        1515,
+        1979,
+        2579
+      ]
+    },
+    {
+      "name": "changelog_page_count_is_current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_private_paths_in_payload",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no_runtime_caches",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no_placeholder_anywhere_in_the_archive",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "retired_sample_wording_nowhere_in_the_archive",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "bound_on_p_not_called_a_share_nor_the_reference_a_prior_edge",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "local_guide_does_not_call_p_the_relational_share",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archived_article_folders_mirror_the_work_folders",
+      "passed": true,
+      "detail": {}
+    },
+    {
+      "name": "reproduction_kit_announced_not_as_published",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "rights_status_stays_true_after_publication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "metadata_descriptions_match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "description_is_the_authors_text_with_a_true_reading_path",
+      "passed": true,
+      "detail": {
+        "words": 1519,
+        "signpost": [
+          25
+        ]
+      }
+    },
+    {
+      "name": "predictions_tied_to_declared_postulates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ai_systems_named_consistently",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "removed_description_content_lives_elsewhere",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "record_title_is_the_authors",
+      "passed": true,
+      "detail": "Mathematical Materiality 2.32: An AI-Assisted Cosmological Model Survives Its First Joint Test Across Three Cosmological Probes"
+    },
+    {
+      "name": "release_choices_recorded_as_author_decisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "metadata_revision_and_pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zip_crc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "safe_unique_archive_paths",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zip_equals_open_payload",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_assembly_identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_run_check_microscopic.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_checks_check_microscopic.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_source_identity_check_microscopic.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_microscopic_check_current_evidence_hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_run_check_bridge.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_checks_check_bridge.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_source_identity_check_bridge.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_run_test_structure.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_checks_test_structure.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_source_identity_test_structure.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_run_closure_checks.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_checks_closure_checks.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_source_identity_closure_checks.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_pdf_build",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_pdf_text_identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_pdf_content_stream_identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_eight_trajectory_replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cold_replay_report_8_of_8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Claude_frozen_original_inputs_unchanged",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "pages": 56,
+  "audit_script_sha256": "e17e7455244fea72a76cc6fe23e373e8fa81b3e5a4b791576f6854dee16280d6",
+  "packaging_script_sha256": "7f000056625a16917757bafc32820da945e1c1c64fdaffc6d39580eaba10bdbf",
+  "article_sha256": "4aec94bb91c44d44de385dc2372d0dd26f7ee131a796f11e0e32ccb6dbfff6e3",
+  "tested_zip_sha256": "460dfa773946989c50f2e6276747bb02a8da4e6aabafb9695143c4fb6a1a2670",
+  "scope": "Preservation of revision 04, presence and consistency of Appendices S-V and COSMOLOGICAL_FIT, cold same-implementation checks, PDF rebuild and full reading-network replay. The supernova sample, the secondary chains, the cosmological profiles, the chain, the cosmological-constant reference and the emulator certification are checked against the text, the description and the note; the one-sided limits are recomputed from the deposited samples. Nothing is rerun: no chain, no emulator training, no profile. No independent scientific review."
+}

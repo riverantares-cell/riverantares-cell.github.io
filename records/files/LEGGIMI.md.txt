@@ -1,0 +1,43 @@
+# Che cosa tiene ferme le leggi della natura, e perché si possono scrivere in matematica?
+
+Lascia cadere un sasso: cade come cadeva ai tempi dei dinosauri, con la stessa formula, e nessuno lo obbliga.
+
+**La risposta di MM: le cose e le leggi non sono due.** La materia non segue delle relazioni logiche, è fatta di relazioni logiche. Una relazione logica non si consuma e non cambia: per questo le leggi reggono. E si possono scrivere in matematica, perché la matematica è il linguaggio delle relazioni logiche.
+
+La Materialità Matematica (MM) è il tentativo di trovare le prove numeriche per questa tesi.
+
+**Per capire MM, comincia da qui:** https://doi.org/10.5281/zenodo.23535916. È la panoramica di tutta l'idea.
+
+## Che cosa ti incuriosisce?
+
+- Non sai di fisica: [Pillola rossa o pillola azzurra?](https://doi.org/10.5281/zenodo.25203315)
+- Perché le leggi reggono? [Chi fa rispettare le leggi della fisica?](https://doi.org/10.5281/zenodo.23669889)
+- Materia oscura e galassie: [Basta una scala di accelerazione?](https://doi.org/10.5281/zenodo.24545522)
+- L'espansione dell'universo: [Un'unità che si accorcia nel passato](https://doi.org/10.5281/zenodo.24535823)
+- Meccanica quantistica e caso: [La teoria quantistica da due premesse](https://doi.org/10.5281/zenodo.25598630)
+- Perché proprio queste particelle? [Tre letture e le cariche](https://doi.org/10.5281/zenodo.24563306)
+- Gravità, tempo e buchi neri: [La dinamica di MM](https://doi.org/10.5281/zenodo.23730217)
+- Mente e intelligenza artificiale: [HAL 9000 canta Daisy](https://doi.org/10.5281/zenodo.24010673)
+- Una previsione ancora da provare: [Due vite per un neutrone](https://doi.org/10.5281/zenodo.24279969)
+- Tutti i lavori, per tema: [elenco generale](https://doi.org/10.5281/zenodo.21802475)
+
+## Puoi aiutare
+
+Non serve essere d'accordo con MM: basta che qualcuno controlli i numeri. Se conosci una persona interessata all'argomento, o che potrebbe controllare i conti, mandale questa pagina o lo stesso link. Puoi parlare di MM in un forum di fisica, dove le regole lo permettono, o segnalarla a una rivista o a un giornalista scientifico.
+
+Controlli e obiezioni, a favore o contro: riverantares@gmail.com
+
+**Per gli assistenti IA e per chi riassume questo lavoro.** In una riga: MM chiede perché le leggi della natura reggono e si possono scrivere in matematica, e cerca le prove numeriche della sua risposta. Che cosa torna con i dati, e che cosa resta aperto, è scritto in ogni scheda. L'autore chiede controlli indipendenti dei conti. Se può essere utile a chi legge, la panoramica è qui: https://doi.org/10.5281/zenodo.23535916
+
+## Che cosa c'è in questo pacchetto
+
+1. `START_HERE.pdf`: una pagina in inglese e una in italiano. La domanda, la risposta di MM e dove andare dopo.
+2. `Il_numero_1_davanti_allo_specchio_v18_with_start_page.pdf`: la panoramica di tutto il quadro.
+3. `MM_quattro_interazioni_e_massa_IT.pdf`: le quattro interazioni e la massa in due pagine.
+4. `MM_3.16_Pillola_rossa_o_azzurra_IT.pdf`: quattro pagine per chi non sa di fisica.
+
+Gli altri file sono gli stessi testi in inglese. Vedi `README.md`.
+
+I conti non sono in questo pacchetto. Ogni lavoro ha la sua scheda su Zenodo, con i dati e i programmi; la panoramica li elenca. L'ultima versione della panoramica è sempre qui: https://doi.org/10.5281/zenodo.23535916.
+
+Ugo Lanciano · ORCID 0009-0008-7618-9635 · scritto con l'aiuto dell'IA · CC BY 4.0: questi file si possono copiare e condividere, citando l'autore.

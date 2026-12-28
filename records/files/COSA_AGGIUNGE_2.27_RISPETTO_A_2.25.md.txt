@@ -1,0 +1,64 @@
+# Cosa aggiunge la 2.27 rispetto alla 2.25
+
+Un solo archivio nuovo, separato dal programma osservativo e in continuita' con l'ottavo (vedi
+[RACCORDO_VERSIONI_2.25_2.27.md](RACCORDO_VERSIONI_2.25_2.27.md) per il perche'). Quattordici punti,
+ciascuno con il suo script:
+
+1. Identificazione dell'oggetto che la Fase 6 della 2.25 nominava come mancante — una variabile
+   di link non ricavata dai nodi, con parte trasversa non nulla — con il flusso della carica di
+   avvolgimento gia' definito nella Fase 1 §1.6 della 2.25 (analisi, §0).
+2. Decomposizione di Hodge della variabile di link su reticolo: differenze di conteggio (l'ostruzione,
+   che e' l'orbita di gauge) ⊕ circolazioni di placchetta ⊕ olonomie dei difetti; contabilita'
+   E = (V−1) + P + b₁, con la parte cieca ai nodi di un singolo salto al 49 % e la circolazione di
+   due cammini con la stessa storia ai nodi su 24 celle (script A).
+3. Lemma di elicita': nessun operatore locale, lineare e covariante porta l'elicita' 0 di uno
+   scalare in ±1; in Fourier l'identita' di Schwarz e' k∧k = 0; le sole uscite sono un vettore
+   della sorgente o forme bilineari fuori dal guscio di massa nulla (script C).
+4. Posizionamento della linea del difetto: gradiente di fase avvolta puramente trasverso, dualita'
+   esatta in 2+1 (Schwarz sul difetto = legge di Gauss, vortice = carica), un solo grado di liberta'
+   e monopolo statico in 3+1 (script D); e della linea della cella: orientazione delle celle
+   necessaria ma convenzionale, tensore di 't Hooft bilineare, riccio = monopolo (script E).
+5. Aggiornamento ritardato del flusso di una carica che trasla: A^μ = q u^μ/(u·R), F = dτ_ret∧ω,
+   Bianchi, Maxwell fuori linea, parte irradiata nulla e trasversa in 1/ρ, rango 2 con nucleo lungo
+   la linea di vista, B = ∇χ×β + χ∇τ×β̇ — con residuo esattamente zero in aritmetica razionale su
+   punti della superficie dei vincoli, e il moto uniforme in forma chiusa simbolica (script B).
+6. Onda di aggiornamento su reticolo 2+1 nel linguaggio della Fase 6: placchetta dei nodi a 10⁻¹⁹,
+   placchetta dei lati che propaga a 0,994 dal punto di partenza, una sorgente cieca ai nodi
+   (ρ ≡ 0) che irradia (script F).
+7. Derivazione di α = β = c₀²: invarianti di Lorentz su un vettore (nessuno al primo ordine, due
+   al secondo), b = 0 dall'autonomia del nucleo del conteggio, laplaciano di Hodge sui lati uguale
+   al laplaciano componente per componente (script G, lemmi 1–3).
+8. Separazione dei due contenuti di α = β su sette corse: F indipendente da β (10⁻¹⁴), legge di
+   Gauss conservata sse β = c₀², cono trasverso √α a qualunque β (script G, corollario).
+9. Massa nulla del fronte: tredici forme quadratiche locali AIR-invarianti su toro 5³, tutte a gap
+   nullo (M(k)κ(k) ≡ 0 ⇒ M(0) = 0); con O_h due forme pari con limite continuo di Maxwell, una
+   dispari di elicita' senza controparte covariante; Σ A² viola AIR (script H).
+10. Perimetro nominato per un termine di massa: l'unico A² locale AIR-invariante e'
+    −(q²/2)cos(θ_B − θ_A)A², dall'accoppiamento con la fase di lettura — Meissner dove esiste una
+    fase definita e allineata, assente nel vuoto di copie (script H, simbolico).
+11. Conteggio dei modi di placchetta propaganti in 3+1: esattamente due per vettore d'onda
+    (rango d1(k) = 2, un vincolo di Bianchi) su 511 vettori d'onda, autovalori e polarizzazioni a
+    10⁻¹⁵ (script I, spazio k).
+12. Misura delle due polarizzazioni su reticolo cubico 131³ con due anelli a densita' di carica
+    nulla: B ⊥ n̂, B ∥ m − (n̂·m)n̂, ampiezza ∝ |m_⊥|, campo elettrico nullo-coniugato, 1/r²
+    (script I, dinamica).
+
+## Le altre quattro fasi, nello stesso archivio
+
+15. Fase 2.26: azione come conteggio intero e minimo sul grafo; interferenza ordinata; limite
+    macroscopico con frazione non appaiata ≤ 2⁻ᵐ. 92 controlli. La selezione necessaria della
+    minima azione **non e' derivata**.
+16. Fase 2.28: operatore di risoluzione senza metrica spaziale; ancoraggio inerziale alla Compton
+    ridotta; saturazione a capacita' finita con asintoto comune alle tre funzioni. 80 controlli. Il
+    plateau di 30 pc e' **calibrato**, non previsto.
+17. Fase 2.29: Clifford sul grafo, spin 1/2, segno a 2π, fattorizzazione oggetto-riferimento,
+    superselezione. 166 controlli. Il sigillo copre l'algebra; la **selezione fisica dello spin
+    non e' coperta**, e otto esiti lo registrano.
+18. Fase 2.30: nucleo combinatorio con conteggio dei tic, trasporto spinoriale, media delle fibre e
+    taglio a capacita' finita, senza nuovi coefficienti continui. 35 controlli. **Sigillo modulare**:
+    Filtro A e capacita' sono dati del modello; tre interfacce restano aperte.
+
+Non aggiunge: nuovi dati osservativi, nuovi vincoli su K₂ o ℓ_c, nuove derivazioni della dinamica
+gravitazionale, una derivazione della costante di accoppiamento o della velocita' del nucleo, e
+nessuna delle quattro fasi produce un'azione fisica unificata gia' derivata. Il verificatore unico
+dell'archivio (`verifica_programma.py`) ricontrolla tutti i **434** numeri senza dati esterni.

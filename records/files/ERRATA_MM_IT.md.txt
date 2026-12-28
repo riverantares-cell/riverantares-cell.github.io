@@ -1,0 +1,118 @@
+# ERRATA — Materialità Matematica
+
+**Affermazioni ritirate o corrette nella serie.**
+Compilato il 15 novembre 2026 · rivisto il 22 novembre 2026 (errata-2) · Ugo Lanciano · CC BY 4.0
+
+Ogni voce qui sotto è stata ritirata o corretta dall'autore, nel record in cui
+stava. Niente è stato cancellato: il materiale ritirato resta al suo posto sotto un
+avviso di ritiro, così chi l'aveva scaricato prima può vedere che cosa è cambiato.
+Questo foglio raccoglie in un punto solo quello che altrimenti è sparso fra le
+descrizioni e i file dei singoli record. Le correzioni fatte in una versione
+successiva di un record sono dette anche in quella versione.
+
+Una voce va nell'altro senso: nella voce 9 un numero del lensing dichiarato all'inizio
+«non una riproduzione» riproduce invece il valore pubblicato, entro 0,12 σ. Nella voce
+11 una legge di lavoro è sostituita dalla lettura con cui i dati più recenti sono
+compatibili.
+
+La versione viva del rapporto sullo stato è sempre al DOI concettuale
+**10.5281/zenodo.21802475**. La pagina di una singola versione mostra una fascia
+quando ne esiste una più recente.
+
+---
+
+## 1. a₀ calibrata sui dischi, misurata il 9,3 per cento più bassa — RITIRATA
+
+Compare per la prima volta nella versione 2.5 (23 agosto 2026) e resta nelle versioni
+dalla 2.6 alla 2.9; nella versione 2.10 è il secondo risultato; ritirata dalla
+versione 2.11.
+
+Il resoconto e la prova rifacibile sono in _RETRACTION_geometria.md_ (fra i file
+delle versioni dalla 2.11 alla 2.15) e _geometria_convergenza.py_ (versioni dalla
+2.11 alla 2.18), insieme al controllo sulla sfera che le versioni precedenti avevano
+fatto e che non certifica nulla su un disco.
+
+Ritirati con essa: il perno del confondente in _F13_SEPARATION.md_ e il suo script,
+che prendevano il valore dal numero ritirato. Restano sotto avviso di ritiro, non
+sono stati tolti.
+
+Non toccata, e ricontrollata riga per riga contro il ritiro: la rilevazione primaria
+in _F13_SECOND_CHANNEL.md_, μ = −0,636 a 5,7 σ su 92 galassie, p di permutazione
+0,010.
+
+## 2. «Il quadro deriva a₀ invece di prenderla in prestito» — RITIRATA in poche ore
+
+Lo sosteneva una bozza anteriore della versione 2.12. Si appoggiava a un orologio
+poi superato ed è stata ritirata lo stesso giorno.
+
+Quello che regge oggi è un'affermazione diversa e più debole: a₀ è *letta* come
+cH₀/6, la stessa scala che compare nella gravità emergente di Verlinde, e dà
+1,09–1,18 × 10⁻¹⁰ m/s² contro 1,20 × 10⁻¹⁰ m/s² misurato (record 2.46.1,
+https://doi.org/10.5281/zenodo.23506655). Sulle curve di rotazione i successi
+empirici sono di MOND, come dice _ORIGINALITA.md_ dentro i depositi.
+
+## 3. Massa mancante degli ammassi indipendente dalla massa del gas — RITIRATA, è un artefatto
+
+Ritirata in corso d'opera e documentata dove stava, nelle descrizioni dalla versione
+2.5 in poi. L'indipendenza apparente è un artefatto di apertura: ΔM correla con r₀ a
+5,4 σ, quindi confrontare masse mancanti di ammassi misurati dentro aperture diverse
+misura l'apertura.
+
+## 4. Un ponte canonico tentato nella versione 2.16 — RITIRATO dopo un audit esterno
+
+La stabilità che il meccanismo richiede, sul fondo regionale carico, non è mostrata.
+La cronologia completa, risultati superati compresi, è in _CHANGELOG.md_ dentro
+_MM_revisione_2.16.zip_.
+
+## 5. Palomar 14, Palomar 4 e NGC 2419 «newtoniani come misurati» — RITIRATA (2.23)
+
+## 6. Ammassi di galassie, «ordine di grandezza giusto» — RITIRATA (2.23)
+
+La massa di condensato raccolta nella Chioma non è stata calcolata.
+
+## 7. La cella relazionale ℓc = 30 pc e la stima sulla Chioma — ERRATA CORRIGE
+
+Pubblicata come record a sé il 30 settembre 2026:
+**https://doi.org/10.5281/zenodo.23058946**, con i file _ERRATA_2.23_CELL_EN.md_ e
+_ERRATA_2.23_CELLA.md_. Corregge i record 2.23, 2.25 e 2.27.
+
+## 8. «Non locale nel senso del teorema di Bell» — RITIRATA (2.48)
+
+Cinque affermazioni nelle versioni dalla 2.7 alla 2.27 del rapporto sono corrette,
+fra cui questa e un teorema condizionato sugli esiti. In MM *non locale* significa
+**non ancora collocato nello spazio e nel tempo**, non un'influenza a distanza nel
+senso di Bell. Questo corregge anche i testi sulla collocazione quantistica dentro
+_MM_base_pubblicata_2.18.zip_.
+
+## 9. «Non è una riproduzione» (lensing) — è la dichiarazione a essere stata ritirata, troppo severa
+
+Il numero si riproduce come 0,9184 contro 0,876 pubblicato: 0,12 σ su quindici bin.
+La dichiarazione stava nelle versioni dalla 2.5 alla 2.11; la versione 2.12 l'ha
+ritirata.
+
+## 10. Checksum e dimensione di _README.md_ in _MANIFEST.md_, versione 2.9 — corretti
+
+Artefatto della copia di staging nel caricamento: erano indicati 15 KB e un checksum
+che non corrispondeva al file da 20 KB effettivamente depositato. Corretto nella
+versione 2.10, il cui manifesto è generato dai file depositati invece che scritto a
+mano.
+
+## 11. «La legge di lavoro è a₀ ∝ H(z)» (rapporto 2.27) — CORRETTA (22 novembre 2026)
+
+Nel record 2.42.2 le curve di rotazione a redshift 1–2 (RC100) non mostrano un
+cambiamento residuo significativo a densità fissata: il coefficiente del redshift è
++0,002 ± 0,028, mentre una simulazione della stessa procedura dà circa +0,084 per
+a₀ ∝ H(z). La descrizione della 2.27 ora legge la scala a₀ = cH₀/6 come costante nel
+tempo.
+
+La legge a₀ ∝ H(z), scelta nel record 2.44 dai quattro intervalli di MUSE-DARK III e
+non selezionata in modo unico, resta registrata lì per i dati futuri.
+
+La frase sostituita stava nella descrizione della 2.27, che si modifica sul posto;
+qui è conservata.
+
+---
+
+*Se stai leggendo questo dentro un archivio scaricato, controlla il DOI concettuale
+qui sopra: la serie continua, e record successivi possono correggere affermazioni
+che nei file che hai in mano sembrano ancora attuali.*

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "problems": [],
+  "notes": {
+    "membri": 81,
+    "membri_per_fase": {
+      "2.26": 10,
+      "2.28": 10,
+      "2.29": 25,
+      "2.30": 4
+    },
+    "bilancio_depositato": {
+      "verdetto": "PASS",
+      "superati": 434,
+      "totali": 434,
+      "per_fase": {
+        "2.27": 61,
+        "2.26": 92,
+        "2.28": 80,
+        "2.29": 166,
+        "2.30": 35
+      }
+    },
+    "ponte_2_26_2_30": {
+      "superati": 537,
+      "totali": 537
+    },
+    "totale_due_suite": 971,
+    "file_sopra_10MB": [],
+    "file_da_caricare": 34
+  }
+}

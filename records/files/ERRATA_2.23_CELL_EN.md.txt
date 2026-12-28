@@ -1,0 +1,248 @@
+# ERRATUM — MM 2.23: the relational cell (ℓ_c = 30 pc) and the Coma estimate
+
+**Date:** 28 September 2026.
+**Concerns:** MM 2.23 (DOI 10.5281/zenodo.22615725), archive `MM_cella_relazionale_2.23_20260908.zip`
+(SHA-256 `d2927671111c717bd499ac452d275ddc3b8d88b45bec18279d63e089175dee94`). The same archive is inherited by
+MM 2.25 (DOI 10.5281/zenodo.22649040) and MM 2.27 (DOI 10.5281/zenodo.22667516).
+**The published files are not modified.** For any future use, the numbers of this erratum apply.
+**Origin:** seven reports by Astra (an AI assistant) of 28.9.2026 (`RAPPORTO_ALTRI_PONTI`, `RAPPORTO_CELLA`,
+`RAPPORTO_TENTATIVO`, `RAPPORTO_OSPITE_NANE`, the report on compact dwarfs, `ESITO_COMPLETO` on Aquarius III and the
+report on the cell average), Astra's evening file on the condensate (`RISULTATO_UTILIZZABILE` and
+`APPROFONDIMENTO`) and the independent checks in this folder (`01_raccordo`, `02_globulari`, `03_nane`,
+`04_sistemi_compatti`, `05_media_cella`, `06_condensato_chioma`), with code, logs and SHA-256 fingerprints. The Italian version, `ERRATA_2.23_CELLA.md`, is the reference text.
+
+## Summary
+
+1. **Coefficient.** Near the star the deposit uses 6.25 (squared Laplacian); the declared action uses the Hessian
+   norm, which gives **2.25**.
+2. **Regime, the error that matters.** The law g_s ∝ √r holds only very close to the star. With the Galactic field at
+   the Sun (0.93 a₀, the deposit's value) the curvature of the field weighs as much as the external field already at
+   **5 AU** from the Sun, not at 1 pc as written. Farther out (but well inside 30 pc) the scalar field is a small
+   perturbation on the Galactic field and the extra force is **constant**: GM/(2 μ_e ℓ²).
+3. **The Solar System and wide binaries stay Newtonian**, with new numbers: Saturn 1.09 × 10⁻¹² (same order as
+   published), wide binaries at 10,000 AU **1.4 × 10⁻⁶** (not 3 × 10⁻⁵: 21 times smaller).
+4. **Globular clusters: the result is withdrawn.** The "bubbles" around stars were computed with the field without
+   the cell; with the self-consistent field they are hundreds of times smaller and do not touch. Palomar 14, Palomar 4
+   and NGC 2419 must be recomputed with the full equation.
+5. **Galaxy clusters: the "right order" is withdrawn.** The estimate ρ_eff/ρ_dyn = 1.2 for Coma uses a linear response
+   where the contrast is 1047: it establishes neither the number nor the order. The condensate mass gathered in
+   clusters has not been computed.
+
+## 1. Published and corrected values
+
+| Quantity | Published (2.23) | Corrected | Status |
+|---|---|---|---|
+| Saturn, δ = g_s/g_N | 10⁻¹² (1.03 × 10⁻¹²) | **1.09 × 10⁻¹²** | same order; new derivation |
+| Saturn, perihelion precession | 0.006 mas/century | **0.0053 mas/century** (retrograde, quasi-circular orbit) | same order; bound used 1 mas/century |
+| External-field quadrupole | "suppressed by 𝒩⁻¹ ≈ 10⁻⁶" | whole tidal field of the scalar at Saturn ≤ **5 × 10⁻²⁹ s⁻²**, 60 times below the Cassini bound used (3 × 10⁻²⁷); anisotropic part of the linear term 1 × 10⁻³⁵ s⁻² | conclusion confirmed, different reason |
+| Wide binary, 1.5 M☉ at 10,000 AU: γ_g − 1 | 3.0 × 10⁻⁵ | **1.40 × 10⁻⁶** (velocity +0.70 parts per million, 0.26 mm/s) | Newtonian; not measurable |
+| End of "phase III" around the Sun | 1 pc | **5 AU** (curvature equal to the external field) | corrected |
+| "Bubble" per star in globular clusters | 1.15–1.45 pc, filling φ = 2–419 | 355–691 AU, φ ≤ 3 × 10⁻⁶ | mechanism absent |
+| Palomar 14, Palomar 4, NGC 2419 | Newtonian as measured (≤ 0.3 σ) | not supported; to be recomputed | **withdrawn** |
+| NGC 5055, inner disc | −1.0 … −1.6 % in velocity | bubble effect nil (φ ≤ 2 × 10⁻¹⁴) | corrected |
+| NGC 5055, beyond 20 kpc | unchanged | unchanged | confirmed |
+| Coma, gathered condensate: ρ_eff/ρ_dyn | 1.2, "right order, number not established" | estimate outside its domain (\|Φ\|/c_s² = 1047); with the full function the static response blows up | **order withdrawn**; mass to be computed |
+
+## 2. Where the statements to be corrected are
+
+- `p10_specchi_temporali/ARCHITETTURA_DEI_CONFINI_20260907.md`, section 3 (lines 66–82): the formula with 6.25, the
+  table with Saturn 1.0 × 10⁻¹², precession 0.006 and binary 3.0 × 10⁻⁵; lines 73–75: quadrupole "suppressed by 𝒩⁻¹",
+  matching at r_× = √(ℓ_c r_M/μ_e) = 1 pc; section 5 (lines 108–113): the bound ℓ_c ≳ 20 pc from globular clusters;
+  section 7 (lines 132–134): the cell-average rule "equivalent to the term ℓ_c²f₁|∇∇χ|²" and "derived: … the 𝒩⁻¹
+  suppression of the quadrupole"; section 1 (lines 17–35): the cell average.
+- `p10_specchi_temporali/TRIBUNALE_CELLA_RELAZIONALE_20260907.md`: lines 3–6 (bubble r_× = (ℓ_c r_M²/μ_e²)^{1/3}),
+  tables at lines 13–32, section 2 (lines 42–49, binary), section 3 (lines 51–69, NGC 5055), verdict (lines 71–81).
+- In the deposit: `MANIFESTO_2.23.md` lines 7–9 and 22; `RISULTATI_2.23.md` lines 120–136;
+  `COSA_AGGIUNGE_2.23_RISPETTO_A_2.21.md` lines 72–79; `RACCORDO_VERSIONI_2.21_2.23.md` lines 21 and 23;
+  `QUADRO_COMPLESSIVO_MM_2.23.md` line 115; `README.md` line 30; `STATO_NOVE_PUNTI.md` line 18.
+- In the Zenodo descriptions: 2.23 ("Tribunal: Saturn δ = 10−12, EFE quadrupole suppressed by 𝒩−1, wide binaries
+  γg − 1 = 3×10−5; Palomar 14, Palomar 4 and NGC 2419 Newtonian as measured (≤ 0.3σ)"); 2.25 ("compact globular
+  clusters, wide binaries and galaxies passed").
+- Galaxy clusters (Coma): `p3_fondo_reale/ESITO_STRESS_TEST_OLTRE_SPARC_20260907.md` lines 51–53 ("La stima lineare ha
+  l'ordine giusto") and 87 (summary table: "ordine giusto, numero non stabilito"); `RISULTATI_2.23.md` lines 71–75;
+  `COSA_AGGIUNGE_2.23_RISPETTO_A_2.21.md` lines 33–34; `RACCORDO_VERSIONI_2.21_2.23.md` line 22 ("ordine di grandezza
+  giusto"); `README.md` line 28 ("order of magnitude right"); the Zenodo description of 2.23 ("right order of
+  magnitude, accumulated mass not computed").
+
+## 3. First error: the coefficient
+
+The declared action is Y_ℓ = Y + ℓ_c² |∇∇χ|², with the Hessian norm. For the solution near the star, u = χ′ = A√r,
+the Hessian norm is (9/4) A²/r and the squared Laplacian (25/4) A²/r. Section 3 of the architecture uses the Laplacian
+(f₁ ∝ ℓ_c |∇²χ|, ∇²χ = (α + 2) u/r) and obtains 6.25. With the declared action:
+
+  g_s = √( a₀ G M r / (2.25 ℓ_c³) ),
+
+a force 5/3 larger in the same limit. Symbolic check in `01_raccordo` (9/4 against 25/4).
+
+## 4. Second error: the regime
+
+The formula above holds where the curvature of the field dominates the invariant. But at the Sun there is the
+Galactic gradient, a_e = 0.93 a₀. Writing χ = a_e z + η, the problem near the star has a single scale,
+r₀ = G M a₀/(ℓ_c a_e²) = 9.23 AU for the Sun (13.85 AU for 1.5 M☉), and in units of r₀ it reduces to
+
+  2 w v − d(x² w v′)/dx = 1,   w = √(1 + v′² + 2 v²/x²),   scalar force = [G M/(μ_e ℓ_c²)] · v(x).
+
+- For x ≪ 1 curvature dominates: v = (2/3)√x, which is the formula above with 2.25.
+- For x ≫ 1 the field is a small perturbation on the background: v → 1/2, a **constant force** G M/(2 μ_e ℓ_c²), hence
+  g_s/g_N = r²/(2 μ_e ℓ_c²) as long as r is much smaller than ℓ_c. This is the inner limit of the linear operator
+  μ_e (∇² + ∂_z² − ℓ_c² ∇⁴).
+- The weight of curvature relative to the background is 98 at x = 0.01, 8.6 at x = 0.1, 0.37 at x = 1, 0.005 at
+  x = 10: it equals the background at x = 0.54, i.e. **5 AU** from the Sun (7 AU for 1.5 M☉). Saturn (x = 1.03) is in
+  the transition; the binary at 10,000 AU (x = 722) is in the linear regime.
+
+The deposit placed the end of phase III at 1 pc from the Sun, at 0.39 pc from the binary and at 1.15–1.45 pc around
+the stars of globular clusters. Those radii are computed with the curvature of the field **without the cell**: the
+deep-MOND field √(G M a₀)/r in the architecture (ℓ_c √(G M a₀)/r² = μ_e a₀ gives √(ℓ_c r_M/μ_e)), the classical
+screened field G m/(μ_e r) in the tribunal (ℓ_c G m/(μ_e r³) = μ_e a₀ gives (ℓ_c r_M²/μ_e²)^{1/3}). Inside those radii
+the field with the cell is much weaker, and its curvature reaches the external field only at about half of r₀.
+
+**The "cell average".** MM 2.23 presents the term ℓ_c²|∇∇χ|² as equivalent to the average of the invariant over a cell
+(architecture, sections 1 and 7). The equivalence holds only on scales much larger than ℓ_c (k ℓ_c ≪ 1), and only if
+matter couples to the mean field. Where the screening acts (k ℓ_c ≥ 1: Solar System, binaries, compact systems) the
+average alone does not fix the response. Three averages with the same scale give at 6 pc (k ℓ_c = 5) a screening factor
+of 0.038, 0.0055 or 1.4 × 10⁻¹¹; with matter coupled to the microscopic field there is no screening at all (Astra,
+report on the cell average; recomputed in `05_media_cella`). The corrected values of this erratum therefore hold for
+the local action taken as a postulate, as 2.23 writes it. A target for the microscopic rule of MM: for the average to
+agree with the local filter also at the next order, the displacements in the cell must have E[s⁴]/E[s²]² = 9.
+
+## 5. How the corrected values were obtained
+
+- **Matching (Astra, `RAPPORTO_CELLA`):** numerical solution of the inner problem above, matched to the exact Green
+  function of the linear operator on the uniform background.
+- **Independent check (`01_raccordo`):** the same problem solved with another method (shooting from the centre with
+  the asymptotic series; exponents of the free modes x^1.5562 and x^−2.0562 computed separately) and an outer
+  correction from closed-form angular integrals. Agreement with Astra: 6 × 10⁻¹¹ on Saturn, 4 × 10⁻⁸ on the binary.
+- **Full solver (Astra, `RAPPORTO_TENTATIVO`):** the complete non-linear axisymmetric equation gives for the binary
+  1.40217867 × 10⁻⁶ (parallel) and 1.40243390 × 10⁻⁶ (perpendicular), equal to the matching; however, on the larger
+  domains it does not pass the residual threshold Astra had fixed before the runs. It is a confirmation, not a
+  certification.
+
+Numbers: Saturn x = 1.0288, v = 0.43162, scalar force 7.19 × 10⁻¹⁷ m/s², δ = 1.094 × 10⁻¹², precession
+−0.0053 mas/century (with the computed slope of the force). Binary x = 722, δ = 1.4022 × 10⁻⁶ along the external field
+and 1.4024 × 10⁻⁶ across it; binary/Saturn ratio 1.28 × 10⁶ (not 2.9 × 10⁷).
+
+The published number for Saturn turns out close to the correct one by compensation: the coefficient 6.25 lowered the
+isolated formula by 5/3, and the isolated formula overstated the actual force at Saturn (1.71 against 1.09 × 10⁻¹²).
+
+**Quadrupole.** Near the star the scalar field is almost spherical; its whole tidal field at Saturn (the larger of
+g_s/r and dg_s/dr) is ≤ 5.1 × 10⁻²⁹ s⁻², 60 times below the Cassini bound used in the deposit (Q₂ < 3 × 10⁻²⁷ s⁻²,
+`RISULTATI_2.23.md` line 83). The anisotropic part of the linear term, aligned with the external field, is
+Q₂ = +1.0 × 10⁻³⁵ s⁻² in the convention of Park et al. (2026), δΦ = −Q₂[(e·x)² − r²/3]/2 with e pointing to the
+Galactic centre. In Astra's full solver, at Saturn's distance, the dependence on direction is 6 × 10⁻⁸ of the
+scalar field.
+
+**Binaries and measurement.** An effect of 0.7 parts per million on the velocity at 10,000 AU would require about
+5 billion systems with 1 % dispersion for a 5 σ signal (Astra's exercise, arithmetic redone in `01_raccordo`): wide
+binaries are not a useful test bench for the cell. "No anomaly" remains the prediction.
+
+## 6. Globular clusters and the galaxy
+
+**Granularity.** In the tribunal the stars of a globular cluster are phase-III "islands" of radius 1.15 pc
+(Palomar 14), 1.45 pc (Palomar 4) and 1.32 pc (NGC 2419), which fill the cluster (φ = 2.1, 33 and 419). With the
+self-consistent field the core of a 0.5 M☉ star in the cluster's external field is 355, 691 and 528 AU (an upper
+limit: inside the cluster the background is stronger), and φ drops to 7 × 10⁻⁹, 4 × 10⁻⁷ and 3 × 10⁻⁶. The islands do
+not touch: there is no phase III by granularity.
+
+**Size.** What remains is the size effect: ℓ_c/r_h = 1.2–1.7, i.e. the cell term and the gradient term are of the
+same order. The cell attenuates, it does not cancel. For Palomar 14, which is in the regime dominated by the external
+field (internal field 0.4–0.8 of the background), in the same linear approximation the tribunal uses for the classical
+branch, the cell keeps **40 %** of the virial boost of the classical branch (R = 0.398; two independent methods,
+Fourier and real space, equal in all digits, and equal to 10⁻¹² to the tensor-virial formula Astra derived for the
+dwarfs, `03_nane`). This gives σ ≈ 0.79–1.11 km/s against 0.38 ± 0.12 measured, i.e.
+3.4–6.1 standard deviations above. It is an indication, not a prediction: the non-linear term, not included, reduces
+the scalar force (for the point source it reduces it at every radius). For Palomar 4 and NGC 2419 the internal field
+exceeds the external one by 4.6–9.2 and 86–123 times: neither this estimate nor the tribunal's linear EFE formula
+applies; a non-linear calculation is needed.
+
+**Consequences.** Withdrawn: "Palomar 14, Palomar 4 and NGC 2419 Newtonian as measured (≤ 0.3 σ)"; the bound
+ℓ_c ≳ 20 pc derived from it; the sentence "ℓ_c = 30 pc is not contradicted by any of the four benches". For the cell,
+globular clusters are again an open problem, as for the classical branch; for Palomar 14 the linear estimate points to
+a tension.
+
+**NGC 5055.** The −1.0 … −1.6 % of the inner disc came from the same islands; with the self-consistent core
+φ ≤ 2 × 10⁻¹⁴ and the effect disappears. Beyond 20 kpc the curve is unchanged: the linear filter of the cell is
+0.990–0.995 at 300 pc and 0.99999 at 10 kpc.
+
+## 6b. Galaxy clusters: the condensate estimate for Coma
+
+MM 2.23 estimates how much condensate gathers in the Coma cluster with the hydrostatic response ρ_eff = ρ̄|Φ|/c_s²
+(quadratic form K = K₂(Q − Q_c)²/2 with K₂ = 300, c_s = 30.9 km/s, |Φ| ≈ σ² = (1000 km/s)²) and obtains
+ρ_eff/ρ_dyn = 1.2 within 2 Mpc, against a missing factor of 2.0–4.1: "right order, number not established".
+
+That formula is the first-order response: it holds when δρ/ρ̄ = |Φ|/c_s² is much smaller than 1. For Coma, MM 2.23
+itself writes |Φ|/c_s² = 1047. The estimate is therefore outside its own domain by three orders of magnitude and
+**does not establish even the order**. With the full function adopted in MM 2.21 (Cosh), in the same aligned static
+scheme (Q = q/N) the response to that potential grows by about 483 orders of magnitude, for K₂ = 150 as for K₂ = 300:
+the static route does not give the mass (Astra, in-depth note of 28.9; recomputed in `06_condensato_chioma`, where the
+numbers of 2.23 are also recomputed: c_s = 30.91 km/s, L = 0.7071 Mpc, ρ_eff = 2.50 × 10⁻²⁴ kg/m³, ρ_eff/ρ_dyn = 1.24).
+
+The facts already written in 2.23 remain valid: the condensate with K₂ < 300 has no static equilibrium beyond 1.1 Mpc,
+and the gathered mass requires the time-dependent calculation, which has not been done.
+
+## 7. What does not change
+
+- Linear cosmology (the cell term is cubic in the perturbations of the homogeneous background).
+- γ = 1 of the metric sector; no renormalisation of G: in the two regions near the star the scalar force grows as √r
+  or is constant, never 1/r².
+- Diffuse dwarfs: the cell changes their dispersions by only −0.01 … −0.27 % (six dwarfs; Astra, `RAPPORTO_OSPITE_NANE`,
+  recomputed in `03_nane` from the same Local Volume Database files). They stay relational, and the shortfall remains
+  one of the classical branch. With the updated measurements collected by Astra (for And XIX 7.8 km/s instead of the
+  4.7 used in the tribunal) the predicted dispersions lie below the measured ones by a factor 1.9–4.5 at M/L = 2.
+  Tides, flattened shapes and different estimators are not modelled: it is an open point, not an exclusion.
+- The second mechanism of 2.10 (conservation of the medium), independent of the cell.
+
+## 8. What remains to be done
+
+1. The complete non-linear solution with extended sources in the external field (Astra's solver exists, but does not
+   yet pass its own residual criterion on large domains).
+2. Globular clusters recomputed with the full equation, with ℓ_c = 30 pc fixed before the comparison. For
+   information, the log of `02_globulari` gives the virial filter for other ratios ℓ_c/r_h; changing ℓ_c would be a new
+   hypothesis, to be registered before looking at the data.
+3. The two-body problem for binaries (linear superposition justifies only the leading term with the total mass).
+4. Compact systems. In compact dwarfs (radius 10–150 pc) the cell lowers the predicted dispersion by 12–32 % (screening
+   of 67 Milky Way dwarfs by Astra; eight cases recomputed in `04_sistemi_compatti`), but current data cannot see it: a
+   single dispersion is degenerate with the mass-to-light ratio, and the ratio between motions along and across the
+   external field, which does not depend on the mass, depends on the depth of the system along the line of sight. In
+   Aquarius III the proper-motion signal is 247–829 times below the Gaia DR3 errors, and five shapes with the same image
+   give that ratio between 0.56 and 2.05, against a difference of 0.08 between cell and no cell. In the same linear
+   bench several ultra-faint dwarfs have measured dispersions 6 to 26 times above the predicted ones (Willman 1 4.7
+   against 0.30; Segue 1 3.97 against 0.15; Carina III 5.6 against 0.26 km/s); tides, binary stars and member
+   selection are not modelled. These discrepancies also remain open.
+5. The condensate mass gathered by galaxy clusters: the time-dependent collapse, with the full condensate equations
+   coupled to matter and gas and with initial conditions fixed before the comparison with Coma.
+
+## 9. Statements not to use, and to use
+
+**Do not use:** "at Saturn δ = 10⁻¹²" as a result of the isolated formula; "wide binaries γ_g − 1 = 3 × 10⁻⁵";
+"quadrupole suppressed by 𝒩⁻¹"; "Palomar 14, Palomar 4 and NGC 2419 Newtonian as measured"; "the cell separates
+systems by stellar density"; "phase III out to 1 pc"; "ℓ_c is not contradicted by any bench"; "the screening follows
+from averaging the invariant over the cell"; "for Coma the order is right (ρ_eff/ρ_dyn = 1.2)".
+
+**Use:** "With the cell, the extra force is 1.1 × 10⁻¹² of the Newtonian one at Saturn and 1.4 × 10⁻⁶ at 10,000 AU:
+the Solar System and wide binaries stay Newtonian, and the quadrupole stays below the Cassini bound. Globular clusters
+are to be recomputed (erratum of 28.9.2026)." And: "The local action of the cell is a postulate." And: "In galaxy
+clusters the gathered condensate mass has not been computed."
+
+## 10. Files in this folder
+
+- `00_fonti/`: copies of Astra's seven folders (112 files listed in their manifests, all equal; the reports delivered on
+  the author's drive are identical to the copies); for point 6b, from Astra's condensate file, the report
+  `RISULTATO_UTILIZZABILE.md`, the files of the check of the old estimate and the in-depth folder (equal to Astra's
+  manifests, copied with them); the published 2.23 passages extracted from the archive and the Zenodo description of
+  2.23 prepared for upload (`DESCRIZIONE_ZENODO_2.23.html`); `prepara_fonti.py`, `SHA256SUMS.txt`. Excluded: three files by Astra on stars (material of MM 2.34, not yet published)
+  and the full copy of the Local Volume Database v1.1.0, of which the eight files used are kept; the fingerprints of the
+  excluded files are in Astra's manifests, copied unchanged.
+- `01_raccordo/`: `verifica_raccordo.py`, `verifica_raccordo.log`, `RISULTATI_RACCORDO.json`.
+- `02_globulari/`: `verifica_globulari.py`, `verifica_globulari.log`, `RISULTATI_GLOBULARI.json`.
+- `03_nane/`: `verifica_nane.py`, `verifica_nane.log`, `RISULTATI_NANE.json`.
+- `04_sistemi_compatti/`: `verifica_tensore.py`, `verifica_tensore.log`, `RISULTATI_TENSORE.json`.
+- `05_media_cella/`: `verifica_media_cella.py`, `verifica_media_cella.log`, `RISULTATI_MEDIA_CELLA.json`.
+- `06_condensato_chioma/`: `verifica_condensato.py`, `verifica_condensato.log`, `RISULTATI_CONDENSATO.json`.
+- `ERRATA_2.23_CELLA.md`: this erratum in Italian (reference text); `README.md`: guide to the package.
+- `riproduci.py`: reruns the six checks in a copy and compares the logs; `SHA256SUMS.txt`: fingerprints.
+
+Reproduction: `python -X utf8 riproduci.py` from the main folder (Python 3.13.13, numpy 2.4.6, scipy 1.18.0,
+sympy 1.14.0, mpmath 1.3.0, PyYAML 6.0.3, astropy 8.0.1).
+Not verified by me: the internals of Astra's full solver; the papers cited in the reports (Cookson et al. 2026;
+Park et al. 2026; the dwarf velocity measurements and the S⁵ update for Crater II; the papers cited in the condensate
+file), not used as evidence in this erratum.
