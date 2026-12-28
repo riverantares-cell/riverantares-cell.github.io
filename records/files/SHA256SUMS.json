@@ -1,0 +1,134 @@
+{
+  "ARCHIVI_EREDITATI_2.25.json": {
+    "bytes": 1518,
+    "sha256": "70c77e2015be4d5fadcd061ec537b81ed3e0552eff620e855498c3cb74229de3"
+  },
+  "audit_programma_220.py": {
+    "bytes": 4361,
+    "sha256": "c9f102f3895d1d35339cded804cea7943d18a7fd4b2caee478e5e9ea5fa717b6"
+  },
+  "CITATION.cff": {
+    "bytes": 5794,
+    "sha256": "00f135a7f10a60978820be40d0b6f86397c639f2e954de1512f6e927dba9fda3"
+  },
+  "CONTROLLO_CONFEZIONE_2.27.json": {
+    "bytes": 603,
+    "sha256": "cd088a0ac5873ececc7095bda182d55de2ffbdfd87e237f3d8cc036d117eadfe"
+  },
+  "COSA_AGGIUNGE_2.27_RISPETTO_A_2.25.md": {
+    "bytes": 5216,
+    "sha256": "9fa8623ef7ad568d5c0c28cab3e699b1cecbce6fa667094ac6dd07df540171bd"
+  },
+  "EPISTEMOLOGICAL_PREFACE_v2.27.md": {
+    "bytes": 10414,
+    "sha256": "84bb7fa78712450b2b9435715a9311204944238e61999554f964be38e7a73b30"
+  },
+  "INDICE_ARCHIVI_ANNIDATI.json": {
+    "bytes": 118290,
+    "sha256": "4a09f0f4b7fcea9f28cf8bfc8452619dcef61b3dce293f50cd302752ea2924ff"
+  },
+  "INDICE_ARCHIVI_SHA256.json": {
+    "bytes": 51880,
+    "sha256": "f959948fc86da722559a6184b2388ff5183c7d993b1aae9e04878c7733b3b856"
+  },
+  "LICENZE_E_FONTI.md": {
+    "bytes": 2497,
+    "sha256": "9c618daf2395f515e645c298025397a741c38ebf4427f0fc488ec70a3b6ae2b3"
+  },
+  "MANIFESTO_2.27.md": {
+    "bytes": 7684,
+    "sha256": "8e2fb5a56b52c1cf9ac28293c46b2cae72950a0af3a11fa76e9017058c51de1a"
+  },
+  "MANIFESTO_EPISTEMOLOGICO_2.27.md": {
+    "bytes": 11114,
+    "sha256": "f91f66ff6ba56cd7fc293fec5e3f1b1d39f442b084513383a132a497216349c5"
+  },
+  "MM_programma_post_225_2.27_20260908.zip": {
+    "bytes": 661517,
+    "sha256": "1a401031c884e9d20510870f856b9b247732140a851c14abf049f69a7a5a77ea"
+  },
+  "MODELLO_E_LIMITI_2.27.md": {
+    "bytes": 7990,
+    "sha256": "241ed95b3aca90bbb26c4db7a2c83fe1cf0c99476bd96a80c9ad43d8015f3f7b"
+  },
+  "ORFANOTROFIO_LUCE_2.27.md": {
+    "bytes": 10454,
+    "sha256": "215569128e61b060575a6ade7ad45c2a2b77445c821e83e65986889054c940b0"
+  },
+  "PRESENTAZIONE_ZENODO_2.27_EN_6.pdf": {
+    "bytes": 93405,
+    "sha256": "5ecd1365db1a5eeab6375fc5404bc0ad23c04326e2352646a27e905ecf2d67a7"
+  },
+  "PROFILO_DELTA_F.png": {
+    "bytes": 118016,
+    "sha256": "de2fdc92bebca167fe085f975f88088a8cfdc9aa601e994c42459f723c87cc96"
+  },
+  "PROFILO_DELTA_F.svg": {
+    "bytes": 70376,
+    "sha256": "b4a365e373733d239a5bdbbbebade123b14a6361b71bfd8ee65d4abc9a29f6c0"
+  },
+  "PROVENIENZA_2.27.md": {
+    "bytes": 3640,
+    "sha256": "c94ae51fa9f32e16d287acea35e2279b9d48756aad56ae4901f28a7359be0601"
+  },
+  "PROVENIENZA_BASE_2.18.json": {
+    "bytes": 13705,
+    "sha256": "b0f6ef546ddaffc147c303210a44f6cec75e7c42a347809e5c15e263fd66298b"
+  },
+  "QUADRO_COMPLESSIVO_MM_2.27.md": {
+    "bytes": 12097,
+    "sha256": "0c3ff41b44ef67c906cf062b968a47cb3425d1bd3aa76c8b76e38173170667f1"
+  },
+  "RACCORDO_VERSIONI_2.25_2.27.md": {
+    "bytes": 3251,
+    "sha256": "d88a3a4f1f9f586da7b112cc6663c7d10ab4bddb21b5ac1345788e682f81e2ac"
+  },
+  "README.md": {
+    "bytes": 12862,
+    "sha256": "a27decd2a525202e36929024afbf5ca550acb254f0000908fc07ae298e2c08c7"
+  },
+  "README_ABSTRACT_v2.25.md": {
+    "bytes": 5710,
+    "sha256": "1001f72710dd5df59f9d30a05df393cfc45fb830f3b3214ff62988b1914d029f"
+  },
+  "README_ABSTRACT_v2.27.md": {
+    "bytes": 10148,
+    "sha256": "1d4af5001309c96b5ee9253c430fd96879df59bda6880ecdebbecc85a538c9e1"
+  },
+  "README_DIPENDENZE.txt": {
+    "bytes": 2958,
+    "sha256": "b54cbd4f51b8e9126ba94e08d01eba2d24c62a3890b08d1b69683be00ff5e08a"
+  },
+  "requirements_replay.txt": {
+    "bytes": 211,
+    "sha256": "15df61541b8d104ba7e59c43e7e9eaf7e85b9262775a5f0f18d9539546475723"
+  },
+  "RISULTATI_2.27.md": {
+    "bytes": 12126,
+    "sha256": "2bdd05dfaf595b97599875248ad5099d6ff83dd4a0dc26c590e16722fef525fe"
+  },
+  "SCRIPTS.md": {
+    "bytes": 5495,
+    "sha256": "8a3d43562a4436143d12fea3ef07638bfb7f14eb3ec8668ec977ead265ec7930"
+  },
+  "SINTESI_DEFINITIVA_DESCRITTORE_2.25.md": {
+    "bytes": 7088,
+    "sha256": "81e2071058552e822c41232337f973b6e7927227c27bf3ca75ad709c676e6fd2"
+  },
+  "STATO_NOVE_PUNTI.md": {
+    "bytes": 14836,
+    "sha256": "05cfba34f26e24f099eb49fc71c55a898b1b29a81768a25a9ac1bf30b50c5d65"
+  },
+  "VERIFICA_BASE_PUBBLICA_ZENODO.json": {
+    "bytes": 48281,
+    "sha256": "c9374b957abeb551dcd16dc5b2fa1ba792182dddafc275ff3bed6e60e7ea5920"
+  },
+  "verifica_deposito_227.py": {
+    "bytes": 11389,
+    "sha256": "89bf55f2663bcd0c8b09f606f8a5a425552cb0eaa285bd7c4064c465d08b0138"
+  },
+  "ZENODO_MANIFEST_v2.27.txt": {
+    "bytes": 8983,
+    "sha256": "c1e7feaab3c2252cb57c3628b8e5dc72d7bfe5f138b77ae6150c5455166eb064"
+  }
+}

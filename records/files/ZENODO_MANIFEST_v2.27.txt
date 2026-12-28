@@ -1,0 +1,131 @@
+ZENODO MANIFEST — MATHEMATICAL MATERIALITY, RELEASE 2.27
+==========================================================
+
+TITLE
+-----
+Mathematical Materiality (NUMERI) - Relational Matrix and Gauge Dynamics: Release 2.27
+
+Note on title scope: this string names the theoretical front matter of this release. The
+record-level Zenodo title remains "Mathematical Materiality: a status report" (CITATION.cff,
+METADATI_ZENODO.json), continuous across all prior versions; this manifest does not alter that
+field.
+
+P12 ARCHIVE
+-----------
+Archive: MM_programma_post_225_2.27_20260908.zip
+Folder:  p12_programma_post_225/
+
+Scope: the whole theoretical programme opened after release 2.25, i.e. phases 2.26 to 2.30 of the
+research programme document. Note on numbering: 2.26, 2.28, 2.29 and 2.30 are PHASES of that
+programme, not deposit versions; the deposit version is 2.27.
+
+Inventory after the authorized bridge integration: 81 files, laid out as the 2.27 material at the
+archive root (3 markdown documents, 1 README, 1 recorded outcome, 11 scripts under impalcatura/,
+3 PNG figures, 1 run log), the unified runner verifica_programma.py with its ledger
+BILANCIO_CONTROLLI_20260908.json, and four phase subfolders FASE_2.26/, FASE_2.28/, FASE_2.29/,
+FASE_2.30/, each with its documents, verification scripts and recorded outcomes.
+
+  ANALISI_ORFANOTROFIO_LUCE_2.27_20260908.md
+        Role: first pass — the three lines of inquiry of the post-2.25 programme (update wave,
+        cell polarization, boundary of a topological charge) evaluated with computation; line 1
+        chosen; the Hodge decomposition of the link variable, the helicity lemma, the retarded
+        update of a translating charge, the 2+1 lattice update wave; 27 checks.
+
+  DERIVAZIONE_ALFA_BETA_MASSA_NULLA_3PIU1_2.27_20260908.md
+        Role: second pass — the covariance of the update kernel reduced to the imported metric
+        (alpha = beta = c0^2, with the two contents of that equality separated: Gauss's law
+        fixes the gauge-orbit coefficient, the transverse light cone fixes the other);
+        masslessness of the front from relational indifference and periodicity; the 3+1 cubic
+        lattice (two propagating plaquette modes per wave vector, two polarizations measured);
+        20 further checks.
+
+  CHIUSURA_AZIONE_E_ANGOLO_2.27_20260908.md
+        Role: third pass, closure — the lattice plaquette action whose Euler-Lagrange equation
+        is the retarded update (symbolic residue 0), the discrete Noether charge of time
+        translation with an exact energy-balance identity (residue 0 symbolic, 1e-16 numerical,
+        against O(dt^2) drift of the naive energy), and the exact angular law of the transverse
+        part: |B| = |grad chi| beta sin(theta) for the velocity field, with its closed forms and
+        its exact zero on the axis, and |E_rad| = q |a| sin(theta_a)/rho for the compensation
+        wave; 14 further checks.
+
+  impalcatura/ (A-K, esegui_tutto.py)
+        Role: eleven independent scripts and a runner reproducing the 61 checks of phase 2.27;
+        ESITO_IMPALCATURA_2.27_20260908.json records outcomes and script SHA-256.
+
+  FASE_2.26/  quantum foundation. 92 checks. NOT SEALED for the full derivation: the necessary
+        selection of least action is not derived; the action unit remains empirical.
+  FASE_2.28/  hierarchy of scales. 80 checks. SEALED AS A CALIBRATED MODEL at the postulated 30 pc
+        plateau; the three saturation functions share one asymptote, verified symbolically, and the
+        plateau value is an input (plateau_30_pc_derived_from_finiteness_alone: false).
+  FASE_2.29/  spin. 166 checks. ALGEBRAIC ARCHITECTURE SEALED, CONDITIONAL ON THE ADOPTED
+        POSTULATES; the physical selection of spin is not covered, and eight outcomes record
+        NOT_SEALED, NO_FULL_SEAL, PHYSICAL_PHASE_NOT_SEALED. The counterexamples are kept.
+  FASE_2.30/  assembly. 35 checks. MODULAR SEALED for the combinatorial kernel only, with Filter A
+        and the observer's capacity supplied as model data; transverse, dynamical and metrological
+        interfaces explicitly open.
+
+  verifica_programma.py
+        Role: the unified runner. Executes the 2.27 scaffolding and every phase script, rereads the
+        outcome files and writes BILANCIO_CONTROLLI_<date>.json with 434 checks,
+        the status each phase declared, and the SHA-256 of every script it ran. No external data.
+
+Relation to the eighth archive (2.25, inherited): Phase 6 of 2.25 proved that no propagating
+antisymmetric tensor is constructible from a scalar count and named the missing object — an
+independent link variable with nonzero transverse part. This archive identifies that object with
+the winding-charge flux of the 2.25 Phase 1 (§1.6) and derives its dynamics. The obstruction is
+not removed: it is identified as the gauge orbit of the link variable. The exact decoupling of the
+gauge sector from f(Y) (2.25 Phase 5) is unchanged.
+
+Free, stated as such: the coupling constant (normalisation of the flux against the count), the
+speed of the update kernel, and the 30-parsec relational cell, which is calibrated rather than
+predicted. Declared at Level 2: the covariance of the update kernel (the metric imported from the
+translator as its only structure). Supplied as model data in phase 2.30: Filter A and the
+observer's capacity.
+
+Front matter for a first reader: MANIFESTO_EPISTEMOLOGICO_2.27.md (Italian) and
+EPISTEMOLOGICAL_PREFACE_v2.27.md (English) give the reading key, the free parameters by name, the
+per-phase ledger and the falsifiers, before any result is stated.
+
+Verifier: esegui_tutto.py runs A-K and writes a dated outcome file; verifica_deposito_227.py
+--programma runs it from a temporary extraction and compares the verdict with the deposited
+one. Rerun to reproduce the original 434 checks independently. The additional bridge runner reproduces 537 checks; total across the two suites: 971.
+
+THE CLASSICAL LIMIT: A POSTULATE, NOT A THEOREM
+------------------------------------------------
+PONTE_2.26_2.30_FILTRO_A/: nine files, 537/537 exact checks (387 gauge/energy,
+150 saturation/holonomy). Gauge covariance, the quadratic energy balance and the finite-shell
+cutoff admit Filter B; they do not imply the necessity of Filter A. Its biological/computational
+interpretation remains an Observer Postulate. Vanishing paired holonomy differences, vanishing
+unpaired fraction and a surviving minimal contribution are a proved sufficient condition for
+relative suppression, not a demonstrated necessity for every possible path sum. Holonomy -1
+can prevent suppression even with A. No new cosmological or biological validation is claimed.
+Run from the extracted programme root:
+python -B PONTE_2.26_2.30_FILTRO_A/verifica_ponte_filtro.py
+The original runner retains 434 checks; total across the two independent suites: 971.
+
+INTEGRITY & FREEZE
+-------------------
+STATUS: FEATURE FREEZE, THEORETICAL TRACK (P12), 2026-09-08
+SCOPE: the theoretical programme opened after 2.25, phases 2.26 to 2.30. Phase 2.27 is sealed
+       within its declared scope, all five steps it set itself executed. Phases 2.26, 2.28, 2.29 and 2.30
+       each carry the limit their own scripts recorded, quoted above and in the front matter. This pre-publication revision includes the 2.26-2.30 bridge by explicit author mandate.
+       It preserves the original phase statuses and records the bridge as a separate 537-check suite.
+PACKAGING: controlla_confezione_227.py; verifica_deposito_227.py --archivi;
+       verifica_deposito_227.py --programma (internal runner 434/434,
+       no source file touched in the temporary extraction; figures regenerated there). Archive and
+       root checksums below are computed, not asserted.
+SHA-256 (ninth archive, 661517 bytes):
+  1a401031c884e9d20510870f856b9b247732140a851c14abf049f69a7a5a77ea
+Full member and root manifests: INDICE_ARCHIVI_SHA256.json, SHA256SUMS.json, MANIFEST.md.
+PUBLICATION_PERFORMED: false
+
+CLOSING STRING
+--------------
+MM-2.27 :: TRACK=TRANSVERSE_VECTOR :: OBJECT=WINDING_CHARGE_FLUX(2.25_PHASE1) :: OBSTRUCTION=GAUGE_ORBIT
+:: MAXWELL=DERIVED(RATIONAL_RESIDUE_0) :: ALPHA_EQ_BETA=DERIVED(COVARIANCE+AUTONOMY) :: MASS=0(AIR)
+:: POLARIZATIONS_3+1=2(MEASURED) :: ACTION=PLAQUETTE(EULER_LAGRANGE_RESIDUE_0)
+:: ENERGY=EXACTLY_CONSERVED(DISCRETE_NOETHER) :: ANGULAR_LAW=|GRAD_CHI|*BETA*SIN(THETA)(EXACT)
+:: PHASE_2.26=NOT_SEALED :: PHASE_2.28=SEALED_AS_CALIBRATED_MODEL(30PC=INPUT)
+:: PHASE_2.29=ALGEBRA_SEALED_CONDITIONAL(PHYSICAL_SPIN_NOT_SELECTED) :: PHASE_2.30=MODULAR_SEALED(KERNEL_ONLY)
+:: ORIGINAL_CHECKS=434/434 :: BRIDGE_CHECKS=537/537 :: TOTAL_CHECKS=971/971 :: COUPLING=FREE :: DECOUPLING_FROM_F(Y)=UNCHANGED
+:: STATE=FROZEN, SEALED :: ARCHIVE_SHA256=1a401031c884e9d20510870f856b9b247732140a851c14abf049f69a7a5a77ea :: NEXT_ACTION=AWAITING_AUTHOR_PUBLISH

@@ -1,0 +1,66 @@
+# Mathematical Materiality 2.25 — L'esplorazione del descrittore: sintesi definitiva
+
+**Il punto più importante di questo archivio non è nessun singolo risultato tecnico — incluso il
+ponte fra tempo e massa dell'epilogo, il più concreto di tutti. È quello che i risultati, presi
+insieme, dimostrano dell'architettura fondativa di Mathematical Materiality: un conteggio puro
+su una matrice relazionale, senza nulla importato dalla fisica delle particelle, forza da solo
+una topologia di gauge, la quantizzazione della carica, la localizzazione della chiralità al
+bordo di una catena — struttura fisica reale, non solo la gravità che il resto del programma già
+copre. Il ponte fra tempo e massa ne è la prova più diretta, non lo scopo. Il resto di questo
+documento mette a verbale, fase per fase, cosa è forzato, cosa resta libero e dove la
+costruzione si ferma.**
+
+Questo documento sostituisce, come punto d'ingresso, la sintesi interlocutoria
+`ESPLORAZIONE_DESCRITTORE_2.25.md` scritta prima che le Fasi 6 e il suo epilogo esistessero.
+Copre l'intero arco — Fasi 1-6, l'ostruzione, il ponte temporale — con lo stesso standard di
+tre livelli usato nel resto del deposito: (1) algebra o identità verificata; (2) argomento
+strutturale coerente; (3) postulato dichiarato, non derivato.
+
+## Abstract
+
+Questo archivio verifica se elettromagnetismo, forza forte, Higgs, spettro delle masse e
+inerzia siano derivabili dal conteggio su una matrice relazionale discreta, anziché importati.
+Il conteggio puro forza una topologia di gauge U(1), la quantizzazione della carica come
+avvolgimento intero, la localizzazione della chiralità al bordo di una catena regolare. La
+stessa regolarità dimostra, per un'identità algebrica indipendente da ogni limite continuo —
+verificata in forma differenziale e su reticolo — che nessun tensore cinetico antisimmetrico
+può propagare: l'azione gravitazionale macroscopica resta priva di un termine per il settore di
+gauge. Un'unica via residua produce un risultato fisico: l'invariante scalare simmetrico dello
+stesso gradiente, sotto un'identificazione dichiarata con l'azione hamiltoniana-jacobiana,
+riproduce la frequenza di Compton — la massa come disallineamento locale di frequenza fra rete
+e osservatore — agganciata alla traccia del tensore energia-impulso per il canale metrico già
+esistente.
+
+## L'architettura del deposito
+
+| Blocco | Risultato inossidabile | Cosa resta dichiaratamente libero o non dimostrato |
+|---|---|---|
+| **Fasi 1-4** — ontologia e topologia | Simmetria di gauge U(1) e quantizzazione della carica dal conteggio su una catena; quantizzazione mod-N delle cariche di colore con invariante esatto protone−neutrone; localizzazione della chiralità al bordo via Nielsen-Ninomiya/Callan-Harvey-Kaplan; assenza algebrica di controtermine locale per una fase periodica; rapporto d'ampiezza q^(−N) su una catena discretizzata (clockwork), verificato per diagonalizzazione diretta. | La costante di struttura fine; il numero degli assi di colore (N=3); il coefficiente della corsa logaritmica dell'accoppiamento; la chiusura della catena di scala su cui la protezione dell'Higgs si regge; il raggio della relazione di Koide (l'indipendenza dalla fase è forzata, il suo valore no). |
+| **Fase 5** — l'azione e il posto vuoto | Scritta l'azione gravitazionale reale (AeST, condensato, cella ℓ_c); dimostrato che nessuno dei risultati di Fasi 1-4 fornisce un termine cinetico, una costante d'accoppiamento o un vertice inseribile in essa. Dimostrazione diretta del disaccoppiamento: nessuna sezione d'urto del Modello Standard può dipendere da f(Y), per costruzione dell'accoppiamento — non per un margine numerico. | — (risultato negativo completo, non parziale). |
+| **Fase 6** — l'ostruzione | Il commutatore delle due derivate (continue: identità di Schwarz; discrete: commutatività dei passi del reticolo, verificata numericamente a precisione di macchina) è identicamente nullo per qualunque grado di libertà ricavato come differenza di un conteggio scalare — con o senza un fattore di scala costante (ℓ_c) a moltiplicarlo, e anche usando l'Hessiana simmetrica che compare nella definizione reale di ℓ_c. Nessun tensore F_μν antisimmetrico e propagante è costruibile da questi ingredienti, in nessuna delle tre formulazioni tentate (continua, reticolare, a variabile di link). | Un campo vettoriale indipendente con parte trasversa non nulla risolverebbe l'ostruzione, ma non è né ℓ_c né alcuna sua funzione, e non è costruito in nessun documento di questo deposito. |
+| **Epilogo** — il ponte temporale | Sotto l'identificazione dichiarata φ ≡ S/ℏ, l'equazione di Hamilton-Jacobi relativistica collassa l'invariante scalare (simmetrico, non toccato dall'ostruzione di Fase 6) nel quadrato della massa; nel caso a spazio fermo questo dà esattamente ω = mc²/ℏ, la frequenza di Compton già citata nel volume di riferimento come battito interno della particella (Dirac 1928). La massa risultante si aggancia a T^μ_μ per il canale metrico già stabilito in Fase 5. | L'identificazione φ ≡ S/ℏ stessa: un postulato dichiarato, non una conseguenza delle fasi precedenti. |
+
+## L'esito epistemologico
+
+Il teorema del blocco impedisce che una costante dotata di misura nasca dal solo conteggio di
+relazioni pure: una misura è sempre un rapporto fra due capi comparabili, mai un dato isolato.
+L'ostruzione di Fase 6 non è un'eccezione a questa regola: è la sua stessa forma, applicata
+all'antisimmetria invece che a una costante dimensionale. Un tensore di curvatura richiede due
+indici antisimmetrici indipendenti; un conteggio scalare, per costruzione, ne fornisce solo la
+parte simmetrica — non per un limite del calcolo, ma perché è quello il tipo di oggetto che un
+conteggio puro può generare. **L'assenza di fotoni o bosoni di gauge propaganti è, in questo senso, lo stesso vincolo
+strutturale che nella prima fase forza la quantizzazione della carica e nella terza il
+raddoppiamento delle chiralità, qui applicato una terza volta con lo stesso esito. Tre
+applicazioni indipendenti della stessa regolarità, con lo stesso risultato, non sono tre
+coincidenze: sono la prova che il framework non cambia le proprie regole a seconda di cosa gli
+converrebbe ottenere.**
+
+La massa occupa, in questo quadro, una posizione strutturalmente diversa. Non richiede
+antisimmetria: richiede l'invariante simmetrico dello stesso oggetto che l'ostruzione lascia
+intatto. È per questo — non per un'eccezione concessa al risultato più desiderato — che la
+massa, sola fra tutte le grandezze qui esaminate, attraversa il confine fra la logica discreta
+del conteggio e il tensore energia-impulso dell'azione macroscopica. Il prezzo di questo
+attraversamento è nominato, non nascosto: un'identificazione fra la fase del conteggio e
+l'azione della meccanica, dichiarata come postulato e non come teorema. Resta l'unico punto di
+tutto il programma in cui la geometria discreta del nesso incontra un numero che la gravità
+macroscopica sa già leggere.

@@ -1,0 +1,518 @@
+{
+  "record": "https://zenodo.org/records/22239650",
+  "doi": "10.5281/zenodo.22239650",
+  "remote_files": 99,
+  "all_public_md5_verified": true,
+  "local_variants": [
+    "README.md",
+    "SCRIPTS.md",
+    "MANIFEST.md",
+    "verifica_tutto.py",
+    "LOG_VERIFICA.md",
+    "MM_gate_regionale_2.18.zip",
+    "EVALUATION_GUIDE.md",
+    "STATO_SVILUPPO_POST_2.16.md",
+    "requirements.txt",
+    "claims.json"
+  ],
+  "original_mirror_modified": false,
+  "public_location": "MM_base_pubblicata_2.18.zip!/base_2.18",
+  "local_variant_location": "MM_base_pubblicata_2.18.zip!/varianti_locali_non_pubblicate",
+  "public_files": [
+    {
+      "name": "circolarita.py",
+      "checksum": "md5:d989f9d242e1a27a5908d03fb00a1acc",
+      "bytes": 3680
+    },
+    {
+      "name": "claims_verifica.py",
+      "checksum": "md5:43a601fe525755c9d383617190e23abb",
+      "bytes": 6550
+    },
+    {
+      "name": "efe_solver.py",
+      "checksum": "md5:3124f8f31f0611438ac8c4cbe7fbdf87",
+      "bytes": 6972
+    },
+    {
+      "name": "README.md",
+      "checksum": "md5:5e537326450672977c1cec3cfe71c107",
+      "bytes": 136280
+    },
+    {
+      "name": "SCRIPTS.md",
+      "checksum": "md5:d589b3d00ad1e916adb2307f3bed6fe4",
+      "bytes": 33357
+    },
+    {
+      "name": "DISCARDED_HYPOTHESES.md",
+      "checksum": "md5:f84015cc5dce07dc7f06ea2f10e4e094",
+      "bytes": 12520
+    },
+    {
+      "name": "MANIFEST.md",
+      "checksum": "md5:7bc3a13ce46d78f7a530e5f03d36ae0d",
+      "bytes": 44205
+    },
+    {
+      "name": "MM_v5_addendum_22082026.zip",
+      "checksum": "md5:161d50571f6cf9da29faa7d86ffd2a5e",
+      "bytes": 118117
+    },
+    {
+      "name": "SCORECARD.md",
+      "checksum": "md5:e8c3c7d0b3a7ca842eb516bebd292899",
+      "bytes": 47710
+    },
+    {
+      "name": "tensore.py",
+      "checksum": "md5:162766aed4d5189673fe6276496582a5",
+      "bytes": 14584
+    },
+    {
+      "name": "algebra_longitudinale.py",
+      "checksum": "md5:a74720a6c1104ef2460e0498f2540429",
+      "bytes": 19765
+    },
+    {
+      "name": "detriti.py",
+      "checksum": "md5:2c9af6f324f67a2ec810e68f2e248fb9",
+      "bytes": 14174
+    },
+    {
+      "name": "SOLUZIONE_SFERICA_QP.md",
+      "checksum": "md5:5aaa4e38f6795019aca6c354e600a9e8",
+      "bytes": 10080
+    },
+    {
+      "name": "a0_normalizzazione.py",
+      "checksum": "md5:c062bc9533884177bd82a564136f7353",
+      "bytes": 4863
+    },
+    {
+      "name": "02_cassini_theorem.py",
+      "checksum": "md5:652b82ef0668b3a1c3d092eec77e94b6",
+      "bytes": 7243
+    },
+    {
+      "name": "f16_scala.py",
+      "checksum": "md5:5253ce0d88ff123146a38d5bd036e1db",
+      "bytes": 5735
+    },
+    {
+      "name": "sbloccare.py",
+      "checksum": "md5:832cc36b66bc8d8215d6515fb521d98c",
+      "bytes": 4999
+    },
+    {
+      "name": "MM_v8_addendum_26082026.zip",
+      "checksum": "md5:763427fbbd14cf987392a23810b7a690",
+      "bytes": 85126
+    },
+    {
+      "name": "verifica_tutto.py",
+      "checksum": "md5:330f88f5076146eb40ebfa556f84b596",
+      "bytes": 35139
+    },
+    {
+      "name": "FALSIFIERS.md",
+      "checksum": "md5:59b0fde4ecc05d356a8c5a38ea17f877",
+      "bytes": 30661
+    },
+    {
+      "name": "segno_e_dizionario.py",
+      "checksum": "md5:a43feee3d3b0f56807934264446c3048",
+      "bytes": 9547
+    },
+    {
+      "name": "TECHNICAL_EXTRACTS.md",
+      "checksum": "md5:59299ccca4da7742ee36fc62a37f4568",
+      "bytes": 33929
+    },
+    {
+      "name": "ORIGINALITA.md",
+      "checksum": "md5:65121ea9361fe01f024167dd0aad44c8",
+      "bytes": 32132
+    },
+    {
+      "name": "pavimento_a0.py",
+      "checksum": "md5:c2907e44fdf740229eb10edea70fc977",
+      "bytes": 8352
+    },
+    {
+      "name": "BILANCIO_BARIONI.md",
+      "checksum": "md5:f071621c4995fac944c5d179605055e5",
+      "bytes": 4356
+    },
+    {
+      "name": "LOG_VERIFICA.md",
+      "checksum": "md5:c47a4dd6441085d7c2d32a4c51c3e88a",
+      "bytes": 9393
+    },
+    {
+      "name": "bilancio_globale.py",
+      "checksum": "md5:407ef87b1e779fae562b62854db6a75d",
+      "bytes": 3966
+    },
+    {
+      "name": "f13_tetto.py",
+      "checksum": "md5:3db7ea772c4058671268f64f40077b00",
+      "bytes": 4675
+    },
+    {
+      "name": "barioni_bilancio.py",
+      "checksum": "md5:80db0cc20473ca4dc50d259f34201455",
+      "bytes": 2977
+    },
+    {
+      "name": "f13bis.py",
+      "checksum": "md5:32c439235b187534d8958df0be848920",
+      "bytes": 16121
+    },
+    {
+      "name": "verifica_dizionario_due_flussi.py",
+      "checksum": "md5:d2c64277ae9fda4f8136627f8fc23dc1",
+      "bytes": 1549
+    },
+    {
+      "name": "f13_ordinamento.py",
+      "checksum": "md5:89809452bc408c8dec46042b871ad3d5",
+      "bytes": 5875
+    },
+    {
+      "name": "01_stability_dossier.py",
+      "checksum": "md5:3eadce7888cde55ed1b79fdd62aef7a1",
+      "bytes": 7913
+    },
+    {
+      "name": "invariante.py",
+      "checksum": "md5:6def6ac764535277d015b3ba47268955",
+      "bytes": 5704
+    },
+    {
+      "name": "interruttore.py",
+      "checksum": "md5:6c9b987b0156e01b852df3366c11c349",
+      "bytes": 8340
+    },
+    {
+      "name": "transizione.py",
+      "checksum": "md5:dc1114d5d416438fce9209e2a123dd30",
+      "bytes": 8376
+    },
+    {
+      "name": "MM_gate_regionale_2.18.zip",
+      "checksum": "md5:345545ba983c5d9606261eddc87a5521",
+      "bytes": 214367
+    },
+    {
+      "name": "THETAP_MIRROR.md",
+      "checksum": "md5:13faad8a13bb416bf30b5d35257acfa3",
+      "bytes": 9355
+    },
+    {
+      "name": "gate_canonico.py",
+      "checksum": "md5:4ecdca4d00a5f3ea3bbc894e2e036e06",
+      "bytes": 12465
+    },
+    {
+      "name": "SCALAR_SECTOR.md",
+      "checksum": "md5:3147e163faa9547129e9f7d4ac5630ea",
+      "bytes": 6988
+    },
+    {
+      "name": "cardine_code.py",
+      "checksum": "md5:98576477bfc32f37c2bdbc522a3ab2d2",
+      "bytes": 7689
+    },
+    {
+      "name": "geometria.py",
+      "checksum": "md5:ef5c35984e58a5b0edfbf1fbe161103d",
+      "bytes": 3790
+    },
+    {
+      "name": "scalare.py",
+      "checksum": "md5:d2ac6e6cf61715c041408c0ce048ebbd",
+      "bytes": 9215
+    },
+    {
+      "name": "a4_ampiezza.py",
+      "checksum": "md5:2dcaffff529d1d095b58a720396050d6",
+      "bytes": 4647
+    },
+    {
+      "name": "efe_convergenza.py",
+      "checksum": "md5:88d0e05e78eb17fe20a840f00fc64589",
+      "bytes": 2791
+    },
+    {
+      "name": "CITATION.cff",
+      "checksum": "md5:b32103b768e773ee30420113213001b9",
+      "bytes": 4093
+    },
+    {
+      "name": "MM_revisione_2.16.zip",
+      "checksum": "md5:33bce283a1b44a2aa1c66a8fc835e6b0",
+      "bytes": 502501
+    },
+    {
+      "name": "GLOSSARY.md",
+      "checksum": "md5:96f3db4cd5feeef5af9c9f2d010e282a",
+      "bytes": 35078
+    },
+    {
+      "name": "AUDIT_DIZIONARIO.md",
+      "checksum": "md5:4fb39b34f6a21d252cabb4a386d30f01",
+      "bytes": 7286
+    },
+    {
+      "name": "THETAP_SWITCH.md",
+      "checksum": "md5:6f6916f005e3c0f8e12c73a1f794bf84",
+      "bytes": 15075
+    },
+    {
+      "name": "THETAP_THEOREM.md",
+      "checksum": "md5:f6384c7ac557b7a39ba4e21b3134532f",
+      "bytes": 31162
+    },
+    {
+      "name": "TRANSITION_RADIUS.md",
+      "checksum": "md5:05501fdd421b8c548dfb0fc428dbb024",
+      "bytes": 9693
+    },
+    {
+      "name": "grumi.py",
+      "checksum": "md5:a8ef5094fb6c9dfd0f4ff89c86f0688c",
+      "bytes": 4018
+    },
+    {
+      "name": "EVALUATION_GUIDE.md",
+      "checksum": "md5:b45412abe7bded9d8b31febdf85017b7",
+      "bytes": 36002
+    },
+    {
+      "name": "STATO_SVILUPPO_POST_2.16.md",
+      "checksum": "md5:c703e97036df39173a178b2e3d3fbd3f",
+      "bytes": 36220
+    },
+    {
+      "name": "esiste_per_chi.py",
+      "checksum": "md5:39226df02602e05d2b5392e4f424b976",
+      "bytes": 3092
+    },
+    {
+      "name": "AUDIT_LONGITUDINALE.md",
+      "checksum": "md5:c2b2c0e503a3183776506b772eca3ce3",
+      "bytes": 12181
+    },
+    {
+      "name": "MM_wide_binaries_v2.zip",
+      "checksum": "md5:31dd88be5df89b7d9f66b9a6ebb1eb99",
+      "bytes": 31448
+    },
+    {
+      "name": "STANDALONE_RESULTS.md",
+      "checksum": "md5:155c616fc10b4def9a67209fc048f71c",
+      "bytes": 9941
+    },
+    {
+      "name": "requirements.txt",
+      "checksum": "md5:95bd398a04e53c9ed8f4d764ee15e24c",
+      "bytes": 3938
+    },
+    {
+      "name": "QUANTUM_PLACEMENT.md",
+      "checksum": "md5:863007a1cee8d87485c2daeb938ccb35",
+      "bytes": 13236
+    },
+    {
+      "name": "gate_C2.py",
+      "checksum": "md5:16487b307d70c946f9b99a9f855cf853",
+      "bytes": 8665
+    },
+    {
+      "name": "step9_triage.py",
+      "checksum": "md5:f39dd4f2f5118bbf038c20eb677641ef",
+      "bytes": 6300
+    },
+    {
+      "name": "BLIND_PREDICTIONS.md",
+      "checksum": "md5:8a2ed419509e4ce40256825d06b8d28f",
+      "bytes": 35552
+    },
+    {
+      "name": "PREREGISTRAZIONE_RETROAZIONE_METRICA.md",
+      "checksum": "md5:6eaeedd1b77aa4ca0d1bf97eb470c1be",
+      "bytes": 16605
+    },
+    {
+      "name": "TWO_WALL_INVARIANT.md",
+      "checksum": "md5:fe24f4e78028469d037f36bba268cdbe",
+      "bytes": 5991
+    },
+    {
+      "name": "eta_detriti.py",
+      "checksum": "md5:7952178e660b923a52298264d888efb7",
+      "bytes": 8308
+    },
+    {
+      "name": "geometria_convergenza.py",
+      "checksum": "md5:7ae84d045db6b5efe664c873f9a0162c",
+      "bytes": 5322
+    },
+    {
+      "name": "COVARIANT_MODEL.md",
+      "checksum": "md5:b31eadc77cc9de3fd269c3e32b281382",
+      "bytes": 50712
+    },
+    {
+      "name": "orologi.py",
+      "checksum": "md5:bd5f1e7c2de2035b89665b43865c4429",
+      "bytes": 7108
+    },
+    {
+      "name": "F13_SECOND_CHANNEL.md",
+      "checksum": "md5:7f1260be3e482065cf679ff397b80e85",
+      "bytes": 10466
+    },
+    {
+      "name": "SOLAR_QUADRUPOLE.md",
+      "checksum": "md5:74f1c2996dacacbf08afd276f1301215",
+      "bytes": 22609
+    },
+    {
+      "name": "dizionario_cariche.py",
+      "checksum": "md5:8aa35beda5a8f330b97e9b2ce4144300",
+      "bytes": 8299
+    },
+    {
+      "name": "kb_mappa.py",
+      "checksum": "md5:8ea836c0d2bd493505bc4df6706cc386",
+      "bytes": 7608
+    },
+    {
+      "name": "lensing_scarto.py",
+      "checksum": "md5:7972dbc84712b331e2b6c8c9661bad1f",
+      "bytes": 3053
+    },
+    {
+      "name": "IPOTESI_FONDATIVE.md",
+      "checksum": "md5:5095fa72dfe043fccd93fdab1cac5a4f",
+      "bytes": 10382
+    },
+    {
+      "name": "dragonfly44.py",
+      "checksum": "md5:fd9f539f1726e1890c2d35971ba7a459",
+      "bytes": 14344
+    },
+    {
+      "name": "fase_condensato.py",
+      "checksum": "md5:849b9cedb72f00edc0c68c913a6343c8",
+      "bytes": 8817
+    },
+    {
+      "name": "MM_Zenodo_v2_COMPLETO.zip",
+      "checksum": "md5:4b5253a55820fa5a995e4624b26325b8",
+      "bytes": 257069
+    },
+    {
+      "name": "quadrupolo.py",
+      "checksum": "md5:37ce40da2a588c1984785183ab82437f",
+      "bytes": 25350
+    },
+    {
+      "name": "MM_v6_addendum_23082026.zip",
+      "checksum": "md5:b4c7f7636ddad5ff427c3b772d290993",
+      "bytes": 174023
+    },
+    {
+      "name": "claims.json",
+      "checksum": "md5:ec4dd67f280aad26af758701bb30798e",
+      "bytes": 11420
+    },
+    {
+      "name": "f13_separazione.py",
+      "checksum": "md5:fea5de4b761c2931fdf06d3a1ec0849e",
+      "bytes": 10786
+    },
+    {
+      "name": "STEP9_SPEC.md",
+      "checksum": "md5:3911a31c5e75718ab30a0528d1161bad",
+      "bytes": 20874
+    },
+    {
+      "name": "gate_S1.py",
+      "checksum": "md5:e9c22dd5705e879fdfbe64ce6d0042b0",
+      "bytes": 9320
+    },
+    {
+      "name": "STABILITA_WKB.md",
+      "checksum": "md5:540bb53213bd577926e6b6770601de96",
+      "bytes": 10752
+    },
+    {
+      "name": "STRUCTURAL_ORIGIN.md",
+      "checksum": "md5:29dca7ee18b7cd9da47dc3eaac580fd1",
+      "bytes": 20505
+    },
+    {
+      "name": "soffitto_scelta.py",
+      "checksum": "md5:cb0802f6369ad2bee57ad45f2af6f185",
+      "bytes": 4645
+    },
+    {
+      "name": "TENSOR_SECTOR.md",
+      "checksum": "md5:abfc4a54379751ab160d60ddf927d896",
+      "bytes": 10779
+    },
+    {
+      "name": "cassini_convergenza.py",
+      "checksum": "md5:437fd3a5a28fbbb45e2f9a46cd589a9b",
+      "bytes": 2918
+    },
+    {
+      "name": "verifica_algebra_sferica_qp.py",
+      "checksum": "md5:3cfdd377bc6179ea25b0b542f3c7b4c8",
+      "bytes": 2275
+    },
+    {
+      "name": "f15_scala.py",
+      "checksum": "md5:abecf34b4f302b80190802358798dab9",
+      "bytes": 5352
+    },
+    {
+      "name": "f5_gap.py",
+      "checksum": "md5:e0ef0069202ee985030a7ab3bcb9052d",
+      "bytes": 2224
+    },
+    {
+      "name": "lnu_punto_y.py",
+      "checksum": "md5:2e75157b040f4eb0f75a4fe80e18dfb1",
+      "bytes": 2981
+    },
+    {
+      "name": "soluzione_regionale.py",
+      "checksum": "md5:e4c441cd62998a85f2bac2774b5ea777",
+      "bytes": 10226
+    },
+    {
+      "name": "thetaP_senza_classe.py",
+      "checksum": "md5:9645b205b09be393b49b6a87c0a98e27",
+      "bytes": 5057
+    },
+    {
+      "name": "sorgente_eta.py",
+      "checksum": "md5:34e141dff78f8cd7a2b80b3fb7f2bcfb",
+      "bytes": 11570
+    },
+    {
+      "name": "tensore_fondo.py",
+      "checksum": "md5:68eaaa46f37577930cebdad4cbe8b3ad",
+      "bytes": 7613
+    },
+    {
+      "name": "tremaine_gunn.py",
+      "checksum": "md5:2f0fd64c687cccb80d19b5cb46da6237",
+      "bytes": 2984
+    }
+  ]
+}

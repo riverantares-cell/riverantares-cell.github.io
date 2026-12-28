@@ -1,0 +1,77 @@
+# Strumenti di verifica e riproduzione della 2.27
+
+| Comando | Risultato | Ambito |
+|---|---|---|
+| `python -B verifica_deposito_227.py --archivi` | Inventario, dimensioni e SHA-256 dei file di radice e dei membri del nono archivio (e del settimo e dell'ottavo, se presenti); gli otto archivi ereditati sono verificati se presenti nella cartella | Integrita' dei contenuti |
+| `python -B verifica_deposito_227.py --descrittore` | Estrae l'ottavo archivio (ereditato, 2.25; SKIP se non e' accanto allo script) e rilancia `verifica_descrittore_p11.py` | Riproducibilita' dell'algebra delle Fasi 1-6 e dell'epilogo della 2.25 (pochi secondi) |
+| `python -B verifica_deposito_227.py --programma` | Estrae il nono archivio in una copia temporanea e rilancia `verifica_programma.py`: **434 controlli** (61 dell'impalcatura 2.27 e 373 delle Fasi 2.26, 2.28, 2.29, 2.30), confrontati con il bilancio depositato; figure ed esiti vengono rigenerati nella copia | Riproducibilita' del programma originario post-2.25 (434; ponte escluso) (nessun dato esterno) |
+| `python -B verifica_deposito_227.py --replay` | I quattro replay P2/P9 sulla capsula congelata della 2.21, se `MM_validazione_P2_P9_2.20.zip` e' presente | Come nella 2.21 |
+| `python -B audit_programma_220.py` | Somme P5, totali diagonali P7, test TDG P6 e due verificatori EFT P8 | Invariato dalla 2.20 |
+
+I comandi non scrivono nel deposito. Dipendenze in `README_DIPENDENZE.txt`.
+
+## Gli script del settimo e dell'ottavo archivio (ereditati)
+
+Invariati dalla 2.23 e dalla 2.25 — vedi i rispettivi `SCRIPTS.md`, inclusi negli archivi stessi
+o nei record delle versioni precedenti.
+
+## Gli script del nono archivio (`MM_programma_post_225_2.27_20260908.zip`)
+
+Estrarre l'archivio. Dalla radice di `p12_programma_post_225/`, per il programma originario:
+
+```text
+python -B verifica_programma.py            # 434 controlli: 2.27 + Fasi 2.26, 2.28, 2.29, 2.30
+python -B verifica_programma.py --fasi     # solo le quattro fasi (373)
+python -B verifica_programma.py --227      # solo l'impalcatura A-K (61)
+```
+
+Scrive `BILANCIO_CONTROLLI_<data>.json` con controlli superati, stato dichiarato da ciascuna fase
+e SHA-256 degli script eseguiti. Uno stato `NOT_SEALED` o «conditional» e' un risultato
+registrato, non un errore.
+
+Per la sola impalcatura della 2.27, da `p12_programma_post_225/impalcatura/`:
+
+```text
+python -B esegui_tutto.py          # A–K, 61 controlli; scrive ESITO_IMPALCATURA_2.27_<data>.json nella cartella superiore
+python -B esegui_tutto.py GHI      # solo la seconda tornata (covarianza, massa nulla, 3+1)
+python -B esegui_tutto.py JK       # solo la chiusura (azione di placchetta, legge angolare)
+python -B A_hodge_flusso_reticolo.py   # ogni script si esegue anche da solo e stampa il proprio esito in JSON
+```
+
+| Script | Cosa verifica |
+|---|---|
+| `A_hodge_flusso_reticolo.py` | Hodge del flusso su reticolo 2D e 3D: ostruzione come identita' intera, contabilita', due cammini, singolo salto, difetto |
+| `B_onda_aggiornamento_ritardata.py` | Aggiornamento ritardato di una carica che trasla: fattorizzazione F = dτ∧ω, Bianchi, Maxwell, campo nullo, rango 2, decomposizione di B — in aritmetica razionale esatta; moto uniforme simbolico |
+| `C_lemma_elicita.py` | Lemma di elicita' e le sue uscite |
+| `D_linea3_commutatore_difetto.py` | Vortice, nucleo di taglia ℓ_c, dualita' 2+1, contabilita' 3+1, monopolo |
+| `E_linea2_cella_orientata.py` | Orientazione delle celle, direttore e tensore di 't Hooft, riccio |
+| `F_onda_aggiornamento_reticolo.py` | Onda di aggiornamento su reticolo 2+1: carica che trasla, anello cieco ai nodi; parametri (α, β); due figure |
+| `G_covarianza_alfa_beta.py` | Invarianti di Lorentz, autonomia del conteggio, Hodge = laplaciano, sette corse (α, β, dt) |
+| `H_massa_nulla_flusso.py` | Forme AIR-invarianti su toro 5³, simmetria O/O_h, limite continuo, periodicita' |
+| `I_reticolo_3piu1_polarizzazioni.py` | Spazio k sul toro 8³, dinamica 3+1 su L = 131 con due anelli, polarizzazioni; una figura |
+| `J_azione_placchetta_noether.py` | Azione di placchetta, Eulero-Lagrange, Noether discreto, gauge, energia in 2+1 e 3+1 |
+| `K_vincolo_angolare.py` | Leggi angolari esatte, tabella, verifica su reticolo |
+
+## Gli script delle quattro fasi
+
+| Cartella | Script | Controlli |
+|---|---|---|
+| `FASE_2.26/` | `test_azione_discreta.py`, `test_interferenza_cronologica.py`, `test_limite_macroscopico.py` | 26 + 15 + 51 = 92 |
+| `FASE_2.28/` | `test_frazionamento_proiettivo.py`, `test_ancoraggio_inerziale.py`, `test_saturazione_informazionale.py` | 25 + 31 + 24 = 80 |
+| `FASE_2.29/` | otto script `test_*.py` | 166 |
+| `FASE_2.30/` | `test_nucleo_modulare.py` | 35 |
+
+Nessun dato esterno, nessuna rete. I due documenti riportano i numeri attesi accanto a ogni
+affermazione; `esegui_tutto.py` li ricalcola indipendentemente e registra gli SHA-256 degli script
+eseguiti nell'esito.
+
+
+## Ponte 2.26–2.30: suite aggiuntiva
+
+Dalla radice estratta di `p12_programma_post_225/`:
+
+```text
+python -B PONTE_2.26_2.30_FILTRO_A/verifica_ponte_filtro.py
+```
+
+Esegue `test_gauge_e_bilancio.py` (387 controlli) e `test_saturazione_e_residui.py` (150), e scrive tre esiti JSON accanto agli script. Totale: **537/537**. Questo comando opera nella cartella estratta; non è incluso nel runner storico `verifica_programma.py` né in `verifica_deposito_227.py --programma`. Il totale delle due suite è 971.

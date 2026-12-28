@@ -1,0 +1,183 @@
+# Mathematical Materiality — quadro complessivo (2.27)
+
+Ugo Lanciano · 8 settembre 2026 · Evoluzione del rapporto pubblico 2.18, della 2.21, della 2.23 e della 2.25.
+
+## La proposta, prima dei singoli approfondimenti
+
+Mathematical Materiality propone una lettura relazionale delle grandezze
+fisiche: ciò che misuriamo viene descritto attraverso il rapporto fra sistema
+osservato, osservatore e contesto, anziché attribuire a questa lettura una
+nuova sostanza. Il programma traduce questa impostazione in ipotesi fisiche
+esplicite e calcoli verificabili. La 2.23 sviluppa il rapporto complessivo:
+**non è soltanto il resoconto di una simulazione e non sostituisce MM con
+l'indice regionale usato in quell'esperimento.**
+
+La base è la [2.18 pubblicata il 2 settembre 2026](https://zenodo.org/records/22239650).
+I suoi 99 file sono conservati integralmente nell'archivio di riferimento.
+In questa guida **B** indica `MM_base_pubblicata_2.18.zip!/base_2.18/`.
+Il [raccordo fra versioni](RACCORDO_VERSIONI_2.25_2.27.md) precisa quali
+risultati sono ereditati, quali sviluppati e quali tenuti separati.
+
+## 1. Fondamenti relazionali e traduzione fisica
+
+La costruzione distingue un livello pre-metrico di relazioni, una
+fattorizzazione formale e una traduzione verso quantità dimensionali:
+spazio, tempo, massa, energia e accelerazione. La decomposizione nei due
+termini esclusivi e nella parte condivisa appartiene alla costruzione
+formale; assegnarle significati gravitazionali, elettromagnetici o
+cosmologici è una successiva ipotesi interpretativa.
+
+Questa distinzione rende il lavoro valutabile a più livelli. Un lettore
+può esaminare le equazioni adottate e i confronti osservativi senza dover
+accettare prima l'ontologia relazionale. Reciprocamente, un accordo
+numerico nel modello adottato non dimostra da solo quella ontologia.
+La classificazione delle premesse è in B `IPOTESI_FONDATIVE.md`;
+l'argomentazione estesa è in B `STRUCTURAL_ORIGIN.md`.
+
+## 2. La scala di accelerazione come lettura di un orologio
+
+Un'ipotesi fisica caratterizzante collega a₀ alla lettura di un orologio
+del mezzo, con trasporto `A^mu nabla_mu tau = 1`. La costruzione di
+transizione locale-globale conduce a `r_t = sqrt(R_s R_H)` entro le
+premesse dichiarate; la scelta dell'orologio e del riferimento cosmologico
+resta parte del modello fisico.
+
+Con la legge di età trascorsa adottata nel rapporto pubblico, la predizione
+depositata è `a₀(z=2)/a₀(0) = 4,21`, confrontata lì con 3,03 per la variante
+di Milgrom considerata e 1,00 per a₀ costante. È un bersaglio condizionale
+del programma, **non una nuova misura ottenuta nella 2.21**. La
+normalizzazione locale a₀(0) rimane misurata. Gli approfondimenti alta-z
+della 2.21 lavorano sul confronto statistico e sui dati necessari.
+
+Riferimenti: B `TRANSITION_RADIUS.md`, B `orologi.py`,
+B `BLIND_PREDICTIONS.md`, B `a0_normalizzazione.py`; direzione 5 nella
+[mappa attuale](STATO_NOVE_PUNTI.md).
+
+## 3. La variabile fossile e il programma regionale
+
+La seconda ipotesi è Θ_P: un'informazione regionale legata alla formazione
+del sistema, che non viene identificata semplicemente con l'accelerazione
+presente o con un parametro libero di ogni curva di rotazione. L'obiettivo
+è derivarne la realizzazione fisica, la selezione e la persistenza.
+
+La 2.18 rendeva già espliciti i bilanci, il no-go a metrica fissa nel suo
+settore e le vie locali con retroazione metrica. La 2.20 aggiunge
+costruzioni di nuclei, attraversamenti regolari, dati raccordati e un
+esperimento temporale sui profili metrici; la 2.21 ne verifica la convergenza su
+quattro discretizzazioni e la riproducibilità cieca. Nel caso studiato lo scarto
+delle velocità diagnostiche diminuisce del **29,5 %** su Δt = 0,001, e i due rami
+differiscono anche nella massa di Misner-Sharp.
+
+Questo avanzamento riguarda una domanda concreta del quadro originario.
+L'indice operativo `Θ_fin = κ C_A/Q_shift` organizza l'esperimento ma non
+ridefinisce per decreto Θ_P. Lo stesso indice ammette profili diversi;
+la selezione dinamica dei dati aggiuntivi è il passo fisico da studiare.
+La continuità locale e la conservazione di una carica regionale restano
+distinte: quest'ultima dipende dal bilancio di flusso alla frontiera.
+
+Riferimenti: B `THETAP_THEOREM.md`, B `THETAP_SWITCH.md`,
+B `STATO_SVILUPPO_POST_2.16.md`; [modello regionale](MODELLO_E_LIMITI_2.27.md)
+e [risultati attuali](RISULTATI_2.27.md).
+
+## 4. Le equazioni adottate: AeST e fenomenologia MOND
+
+Il veicolo relativistico scelto è AeST, con metrica, vettore temporale
+unitario, scalare e materia. Non viene presentato come una derivazione
+automatica delle premesse relazionali. Le ipotesi MM sull'orologio e sullo
+stato regionale vanno distinte dalla teoria adottata e dalle eventuali
+modifiche delle funzioni dell'azione.
+
+Il patrimonio del rapporto comprende riduzioni quasistatiche, relazione
+fra dinamica e lensing, settore tensoriale, analisi di stabilità in
+sottosettori e calcoli MOND/QUMOND. Dove le previsioni coincidono con
+quelle ereditate, l'accordo non costituisce una discriminazione specifica
+di MM. La 2.21 porta la stabilità all'operatore sul fondo inomogeneo, il modulo
+cosmologico alla likelihood Planck e l'analisi EFT al matching a un loop, entro
+le rispettive approssimazioni; il raccordo in un unico modello globale
+con parametri fisici comuni è una fase successiva.
+
+Riferimenti: B `COVARIANT_MODEL.md`, B `TECHNICAL_EXTRACTS.md`,
+B `TENSOR_SECTOR.md`, B `STABILITA_WKB.md`, B `ORIGINALITA.md`;
+direzioni 3, 7 e 8 della mappa attuale, con i verbali 2.21 in `MM_controlli_2.21_20260906.zip` (nella versione 2.27, DOI 10.5281/zenodo.22667516). Le forme proposte dell'azione e
+i loro emendamenti sono mantenuti con le qualificazioni dei singoli gate.
+
+## 5. Il programma osservativo completo
+
+Curve di rotazione, accelerazione radiale, lensing, sistemi stellari,
+nane di marea, ammassi, Sistema Solare e cosmologia restano parte del
+programma. La 2.21 e la 2.23 approfondiscono alcuni di questi canali, senza ridurre
+il resto a materiale privo di rilevanza corrente.
+
+| Canale | Continuità e sviluppo nella 2.21 e nella 2.23 |
+|---|---|
+| Galassie, SPARC e regola di attivazione | Eredita la fenomenologia e introduce confronti condizionali con controlli di selezione e influenza. Il confronto controllato (132 galassie, nuisance integrate) non mostra un vantaggio della regola continua, che non è nemmeno derivabile dalla dinamica regionale: la regola esce dal programma come pista positiva. |
+| Lensing e alta-z | Eredita le domande sullo slip e su a₀(z); sviluppa likelihood e analisi condizionali. Risultati ottenuti con normalizzazioni e likelihood diverse non sono una sequenza omogenea di misure da sommare. |
+| Binarie larghe e sistemi stellari | Conserva i test preregistrati. La 2.23 calcola la previsione del ramo classico (γ_g = 1,84 nel regime EFE, in tensione con Gaia DR3) e quella della cella relazionale (γ_g − 1 = 3×10⁻⁵, compatibile); gli ammassi globulari esterni sono newtoniani nella cella e non nel ramo classico. |
+| Nane di marea | Test eta'-rapporto di massa su tre eventi indipendenti, non significativo; l'analisi di potenza fissa quanti eventi servirebbero (33 con la precisione attuale, 13 con σ = 0,25). |
+| Cosmologia | Modulo CAMB AeST con spettri e, dalla 2.21, likelihood Planck 2018 lite operativa con gate ΛCDM e limite freddo verificati; le catene sono la fase successiva. |
+| Ammassi e Sistema Solare | La 2.23 misura i confini del ramo classico: γ = 1 per struttura, ma il quadrupolo EFE supera il limite Cassini per ogni completamento UV di f(Y); negli ammassi il condensato con K₂ < 300 e' in regime dinamico oltre 1,1 Mpc (massa accumulata non calcolata). La cella relazionale scherma il sistema solare senza rinormalizzare G. Il deficit negli ammassi non e' risolto. |
+
+Per il registro ereditato: B `SCORECARD.md`, B `FALSIFIERS.md`,
+B `BLIND_PREDICTIONS.md`, B `DISCARDED_HYPOTHESES.md`,
+B `SOLAR_QUADRUPOLE.md`. Gli stati successivi sono nella
+[mappa delle dieci direzioni](STATO_NOVE_PUNTI.md).
+
+## 6. Il perimetro fondativo più ampio
+
+Il rapporto include anche l'identità `R_s λ_C = 2 ℓ_P²` e una proposta
+di collocazione del regime quantistico. L'identità è algebrica; non basta
+a derivare la dimensionalità dello spazio o una teoria quantistica
+completa. Questi materiali restano accessibili come componenti del
+programma fondativo, non come risultati nuovi del test regionale.
+Riferimenti: B `TWO_WALL_INVARIANT.md`, B `QUANTUM_PLACEMENT.md`.
+
+## La 2.23 in una riga
+
+La 2.23 porta il fondo inclinato alle curve di rotazione (il tilt e' invisibile, entra il
+condensato: K₂ < 300), misura i confini del ramo classico oltre SPARC (sistema solare, binarie,
+ammassi, globulari), esclude due vie di schermo (completamento UV, coerenza del condensato) e
+propone la cella relazionale, con il suo banco di prova osservativo. Vedi [RISULTATI_2.27.md](RISULTATI_2.27.md).
+
+## L'esplorazione del descrittore (2.25, separata)
+
+La 2.25 aggiunge un ottavo archivio, indipendente dal programma sopra: nove documenti
+che esplorano se elettromagnetismo, forza forte, meccanismo di Higgs, spettro delle masse
+e inerzia siano leggibili come conseguenze di conteggio sulla matrice relazionale del capitolo
+fondativo del libro, non della fisica quantistica standard importata. **Non e' un test
+osservativo e non e' una nuova direzione**: e' un'esplorazione teorica che la sua stessa
+ultima tappa conclude non potersi agganciare all'azione gravitazionale sopra descritta —
+nessun termine cinetico, nessuna costante d'accoppiamento derivati per nessuno dei campi
+di gauge. Il disaccoppiamento fra i due programmi e' quindi non una scelta editoriale ma
+un risultato di quell'esplorazione stessa. Dettagli, livelli di solidita' e cosa resta
+libero (la costante di struttura fine, il raggio della relazione di Koide, il numero dei
+colori) in [SINTESI_DEFINITIVA_DESCRITTORE_2.25.md](SINTESI_DEFINITIVA_DESCRITTORE_2.25.md).
+
+## L'orfanotrofio della luce (2.27, separato)
+
+La 2.27 aggiunge un nono archivio, indipendente dal programma sopra e in continuita' con
+l'ottavo (2.25): il cantiere sulla Fase 2.27 del programma post-2.25, l'emersione del vettore
+trasverso. La Fase 6 della 2.25 aveva nominato cio' che manca per un campo di gauge propagante:
+una variabile di collegamento assegnata a ogni lato, non differenza di un conteggio ai nodi, con
+parte trasversa non nulla. Il cantiere mostra che quell'oggetto e' il flusso J della carica di
+avvolgimento definito nella Fase 1 §1.6, ne deriva il potenziale ritardato, il tensore
+antisimmetrico F = dτ∧ω con due polarizzazioni e massa nulla, e ne riduce l'unica ipotesi
+(la covarianza del nucleo di aggiornamento) da dichiarazione a conseguenza della sola metrica
+importata. **Non e' un test osservativo e non e' una nuova direzione**: e' teoria, verificata
+con 61 controlli numerici ed esatti. Il disaccoppiamento della 2.25 fra settore di gauge e
+termine gravitazionale f(Y) resta: la dinamica derivata qui vive sul reticolo del descrittore e
+si aggancia alla metrica, non a χ o ad A^μ dell'azione AeST. Sintesi, livelli e cosa resta
+libero (la costante di accoppiamento, la velocita' c₀) in
+[ORFANOTROFIO_LUCE_2.27.md](ORFANOTROFIO_LUCE_2.27.md).
+
+## Come leggere la nuova versione
+
+Il percorso consigliato è: questa sintesi del quadro complessivo;
+[raccordo con la 2.21](RACCORDO_VERSIONI_2.25_2.27.md);
+[risultati e passi successivi nelle dieci direzioni](STATO_NOVE_PUNTI.md);
+equazioni, dati e verificatori dei temi scelti. La numerazione delle prime nove
+direzioni segue il Word 2.20; la decima e' aggiunta dalla 2.23.
+
+La 2.27 è quindi una versione cumulativa, che include due archivi teorici separati del medesimo rapporto: preserva
+le fondamenta e il programma di test, sviluppa strumenti e risultati,
+e precisa dove una costruzione locale apre una nuova domanda fisica.
+

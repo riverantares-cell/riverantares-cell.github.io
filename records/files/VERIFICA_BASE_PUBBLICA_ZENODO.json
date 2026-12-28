@@ -1,0 +1,890 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-09-05T14:59:31.494903+00:00",
+  "record_id": 22239650,
+  "version": "2.18",
+  "publication_date": "2026-09-02",
+  "title": "Mathematical Materiality: a status report",
+  "doi": "10.5281/zenodo.22239650",
+  "concept_doi": "10.5281/zenodo.21802475",
+  "public_record_state": "done",
+  "submitted": true,
+  "latest_record_id": 22239650,
+  "latest_endpoint": "https://zenodo.org/api/records/22239650/versions/latest",
+  "concept_resolution_url": "https://zenodo.org/records/22239650",
+  "raw_record_sha256": "7fe550e156987347b49ea7861b05b024724077f99b6ec58678b5e6567bb86962",
+  "raw_record_location": "VERIFICA_ZENODO/record_pubblico_22239650.json in the delivery kit",
+  "file_count": 99,
+  "file_bytes": 2670100,
+  "files": [
+    {
+      "name": "01_stability_dossier.py",
+      "bytes": 7913,
+      "md5": "3eadce7888cde55ed1b79fdd62aef7a1",
+      "sha256": "08be79493cfd7523a33831ecd0fb5d4c798330e5b7fb54cb2d86bfaf8adf1c5c",
+      "url": "https://zenodo.org/api/records/22239650/files/01_stability_dossier.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "02_cassini_theorem.py",
+      "bytes": 7243,
+      "md5": "652b82ef0668b3a1c3d092eec77e94b6",
+      "sha256": "15dbd6507a75d3e19734c60fea625f7cd635cbb877555e6a6ede131e7ed95933",
+      "url": "https://zenodo.org/api/records/22239650/files/02_cassini_theorem.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "AUDIT_DIZIONARIO.md",
+      "bytes": 7286,
+      "md5": "4fb39b34f6a21d252cabb4a386d30f01",
+      "sha256": "d0684ce4a591f915acbf6caf9abad26b347fc9362f7e9438dc50ce0e7ec9ac48",
+      "url": "https://zenodo.org/api/records/22239650/files/AUDIT_DIZIONARIO.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "AUDIT_LONGITUDINALE.md",
+      "bytes": 12181,
+      "md5": "c2b2c0e503a3183776506b772eca3ce3",
+      "sha256": "55393002759e7906e6580a95357b21a67de8418a3bc8f922ab61d652405dc85a",
+      "url": "https://zenodo.org/api/records/22239650/files/AUDIT_LONGITUDINALE.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "BILANCIO_BARIONI.md",
+      "bytes": 4356,
+      "md5": "f071621c4995fac944c5d179605055e5",
+      "sha256": "b24c075208931d6bab84f02ed796cd42a72ce15aff877f03fc9e75af878d761c",
+      "url": "https://zenodo.org/api/records/22239650/files/BILANCIO_BARIONI.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "BLIND_PREDICTIONS.md",
+      "bytes": 35552,
+      "md5": "8a2ed419509e4ce40256825d06b8d28f",
+      "sha256": "e3b123eb3779c24f5231d0b45bf94fb5aa66f8026eca10c9116cbb230b8ce4ab",
+      "url": "https://zenodo.org/api/records/22239650/files/BLIND_PREDICTIONS.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "CITATION.cff",
+      "bytes": 4093,
+      "md5": "b32103b768e773ee30420113213001b9",
+      "sha256": "ae064b08d4e780fde6ee4dd81278a00dfa9b0df58b55f12c2241a8336874ad4a",
+      "url": "https://zenodo.org/api/records/22239650/files/CITATION.cff/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "COVARIANT_MODEL.md",
+      "bytes": 50712,
+      "md5": "b31eadc77cc9de3fd269c3e32b281382",
+      "sha256": "724aebae6ab3d0ed9c3bdf91288b4b75cda65cb238fecdc404888539cbd24c77",
+      "url": "https://zenodo.org/api/records/22239650/files/COVARIANT_MODEL.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "DISCARDED_HYPOTHESES.md",
+      "bytes": 12520,
+      "md5": "f84015cc5dce07dc7f06ea2f10e4e094",
+      "sha256": "afe26e54e59c8f369385b9ffc5b57171c221b7a3ba867e1016767bd7f955075d",
+      "url": "https://zenodo.org/api/records/22239650/files/DISCARDED_HYPOTHESES.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "EVALUATION_GUIDE.md",
+      "bytes": 36002,
+      "md5": "b45412abe7bded9d8b31febdf85017b7",
+      "sha256": "1dfdd075bf01860c7c4defcf0fdb5a8a0cce165902e72876d22cfadb117d9d5e",
+      "url": "https://zenodo.org/api/records/22239650/files/EVALUATION_GUIDE.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "F13_SECOND_CHANNEL.md",
+      "bytes": 10466,
+      "md5": "7f1260be3e482065cf679ff397b80e85",
+      "sha256": "7176721719ee337c2e84ef3a9c4d3cfa67679b4b0dcc4883c68f5a8ccc13b4dc",
+      "url": "https://zenodo.org/api/records/22239650/files/F13_SECOND_CHANNEL.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "FALSIFIERS.md",
+      "bytes": 30661,
+      "md5": "59b0fde4ecc05d356a8c5a38ea17f877",
+      "sha256": "c4c10590f080eab4b917f9ddf6e7d8e9e7174930adbbdb8e29690ddc8ea410a4",
+      "url": "https://zenodo.org/api/records/22239650/files/FALSIFIERS.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "GLOSSARY.md",
+      "bytes": 35078,
+      "md5": "96f3db4cd5feeef5af9c9f2d010e282a",
+      "sha256": "ba3c2e6070232692ce5817ecee7044c934712ac4e52b0631e3d8da02092e751c",
+      "url": "https://zenodo.org/api/records/22239650/files/GLOSSARY.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "IPOTESI_FONDATIVE.md",
+      "bytes": 10382,
+      "md5": "5095fa72dfe043fccd93fdab1cac5a4f",
+      "sha256": "6ded28611059eb158e4a9f611afeb9deb4d05ff95f447d7fd7603e287256cdf1",
+      "url": "https://zenodo.org/api/records/22239650/files/IPOTESI_FONDATIVE.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "LOG_VERIFICA.md",
+      "bytes": 9393,
+      "md5": "c47a4dd6441085d7c2d32a4c51c3e88a",
+      "sha256": "07adfbc29d79df370ee0a733256b5c8763d7694e5770d607fe1922e121f8480e",
+      "url": "https://zenodo.org/api/records/22239650/files/LOG_VERIFICA.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "MANIFEST.md",
+      "bytes": 44205,
+      "md5": "7bc3a13ce46d78f7a530e5f03d36ae0d",
+      "sha256": "3e8058bb1be0c98324658c3f041685a9f6784ba6e7170d9380777463a3e5ffdf",
+      "url": "https://zenodo.org/api/records/22239650/files/MANIFEST.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "MM_Zenodo_v2_COMPLETO.zip",
+      "bytes": 257069,
+      "md5": "4b5253a55820fa5a995e4624b26325b8",
+      "sha256": "22b78211dab6821bacecbdfa2d42fc233c193c4771d2238124880cfc6130005d",
+      "url": "https://zenodo.org/api/records/22239650/files/MM_Zenodo_v2_COMPLETO.zip/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "MM_gate_regionale_2.18.zip",
+      "bytes": 214367,
+      "md5": "345545ba983c5d9606261eddc87a5521",
+      "sha256": "53c9304b7d91a6f5ee36e733e940f2fef948ed2112dd84137a089b206cfc8793",
+      "url": "https://zenodo.org/api/records/22239650/files/MM_gate_regionale_2.18.zip/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "MM_revisione_2.16.zip",
+      "bytes": 502501,
+      "md5": "33bce283a1b44a2aa1c66a8fc835e6b0",
+      "sha256": "d049adc763665e7a1aac1e785c6a51dd561475a6565100af0dbfb919ce179d79",
+      "url": "https://zenodo.org/api/records/22239650/files/MM_revisione_2.16.zip/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "MM_v5_addendum_22082026.zip",
+      "bytes": 118117,
+      "md5": "161d50571f6cf9da29faa7d86ffd2a5e",
+      "sha256": "1918fa4628b8b99f402a6976f62f1121f458a899883d50e9a932caa6ee6abf88",
+      "url": "https://zenodo.org/api/records/22239650/files/MM_v5_addendum_22082026.zip/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "MM_v6_addendum_23082026.zip",
+      "bytes": 174023,
+      "md5": "b4c7f7636ddad5ff427c3b772d290993",
+      "sha256": "2558e605798ca887e76df800d77ddf0c95e91d7380608870e8127531b4e44d19",
+      "url": "https://zenodo.org/api/records/22239650/files/MM_v6_addendum_23082026.zip/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "MM_v8_addendum_26082026.zip",
+      "bytes": 85126,
+      "md5": "763427fbbd14cf987392a23810b7a690",
+      "sha256": "e0582d6c49986452e0d0143bca65e4cae5622dcea1122bd73b397ac8010fcc8e",
+      "url": "https://zenodo.org/api/records/22239650/files/MM_v8_addendum_26082026.zip/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "MM_wide_binaries_v2.zip",
+      "bytes": 31448,
+      "md5": "31dd88be5df89b7d9f66b9a6ebb1eb99",
+      "sha256": "6920411e24c0552da6ae31b46292cbb51d04b0ea7c8c75dff384b1b931aac49f",
+      "url": "https://zenodo.org/api/records/22239650/files/MM_wide_binaries_v2.zip/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "ORIGINALITA.md",
+      "bytes": 32132,
+      "md5": "65121ea9361fe01f024167dd0aad44c8",
+      "sha256": "3e0ff63a6d18d504d43aded3ced1d6edf1924aa5f912ca1206886bbc42374042",
+      "url": "https://zenodo.org/api/records/22239650/files/ORIGINALITA.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "PREREGISTRAZIONE_RETROAZIONE_METRICA.md",
+      "bytes": 16605,
+      "md5": "6eaeedd1b77aa4ca0d1bf97eb470c1be",
+      "sha256": "3a4ffa15241394565c2adf5eb04eae55e9046cd7919ca4f5789d683831791e90",
+      "url": "https://zenodo.org/api/records/22239650/files/PREREGISTRAZIONE_RETROAZIONE_METRICA.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "QUANTUM_PLACEMENT.md",
+      "bytes": 13236,
+      "md5": "863007a1cee8d87485c2daeb938ccb35",
+      "sha256": "f0686c28b689876584b6d1d0a01a8dc72934e4d24104ce81d880485bfbd28b1c",
+      "url": "https://zenodo.org/api/records/22239650/files/QUANTUM_PLACEMENT.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "README.md",
+      "bytes": 136280,
+      "md5": "5e537326450672977c1cec3cfe71c107",
+      "sha256": "138a2176669a915bf1709585ef616e1c00ba362f58749065cad506113c1495ba",
+      "url": "https://zenodo.org/api/records/22239650/files/README.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "SCALAR_SECTOR.md",
+      "bytes": 6988,
+      "md5": "3147e163faa9547129e9f7d4ac5630ea",
+      "sha256": "c92c952f283611d97a1abd4f8db08fbe330913a5daecbe071f180970e1707585",
+      "url": "https://zenodo.org/api/records/22239650/files/SCALAR_SECTOR.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "SCORECARD.md",
+      "bytes": 47710,
+      "md5": "e8c3c7d0b3a7ca842eb516bebd292899",
+      "sha256": "6ea51a34fff20fcc56ba9353f95e69a6410a2fff61f0bfd212a7334ad745070f",
+      "url": "https://zenodo.org/api/records/22239650/files/SCORECARD.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "SCRIPTS.md",
+      "bytes": 33357,
+      "md5": "d589b3d00ad1e916adb2307f3bed6fe4",
+      "sha256": "3afe25c9cf642447014dce2777994f609bcd6b038d4b1b929ee6137a05c2b9d4",
+      "url": "https://zenodo.org/api/records/22239650/files/SCRIPTS.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "SOLAR_QUADRUPOLE.md",
+      "bytes": 22609,
+      "md5": "74f1c2996dacacbf08afd276f1301215",
+      "sha256": "d6bb5c241c9c3a97068656107e80c2219c024498ff3e4a5f2acc709563e36219",
+      "url": "https://zenodo.org/api/records/22239650/files/SOLAR_QUADRUPOLE.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "SOLUZIONE_SFERICA_QP.md",
+      "bytes": 10080,
+      "md5": "5aaa4e38f6795019aca6c354e600a9e8",
+      "sha256": "d2be672b4e92126ca0cd8381ded9b0691171291adc6c629c733ff5cb1dcdda91",
+      "url": "https://zenodo.org/api/records/22239650/files/SOLUZIONE_SFERICA_QP.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "STABILITA_WKB.md",
+      "bytes": 10752,
+      "md5": "540bb53213bd577926e6b6770601de96",
+      "sha256": "827421fb478843cc45868f2205d2db92dc589405e2bbfd0a22096a74875fe034",
+      "url": "https://zenodo.org/api/records/22239650/files/STABILITA_WKB.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "STANDALONE_RESULTS.md",
+      "bytes": 9941,
+      "md5": "155c616fc10b4def9a67209fc048f71c",
+      "sha256": "eb54ab85fb84dc698fcc09ec434983fbd8ba027538e3ec8e6d2e87a2202748a6",
+      "url": "https://zenodo.org/api/records/22239650/files/STANDALONE_RESULTS.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "STATO_SVILUPPO_POST_2.16.md",
+      "bytes": 36220,
+      "md5": "c703e97036df39173a178b2e3d3fbd3f",
+      "sha256": "3e7dd471488337e94017943c66ae5ddee38f099aee01a100235e0e392eddc8f1",
+      "url": "https://zenodo.org/api/records/22239650/files/STATO_SVILUPPO_POST_2.16.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "STEP9_SPEC.md",
+      "bytes": 20874,
+      "md5": "3911a31c5e75718ab30a0528d1161bad",
+      "sha256": "9e46beb613d9ecba5a4344a40272a9947ec8926efbc4576dc598f5dcf973b5eb",
+      "url": "https://zenodo.org/api/records/22239650/files/STEP9_SPEC.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "STRUCTURAL_ORIGIN.md",
+      "bytes": 20505,
+      "md5": "29dca7ee18b7cd9da47dc3eaac580fd1",
+      "sha256": "a69f012969dad686e0c1411534fec8db62a74d522bc91759ad5a3c19fc65c56d",
+      "url": "https://zenodo.org/api/records/22239650/files/STRUCTURAL_ORIGIN.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "TECHNICAL_EXTRACTS.md",
+      "bytes": 33929,
+      "md5": "59299ccca4da7742ee36fc62a37f4568",
+      "sha256": "c2d6e5b7c8a0157ba8a1123674604080b34b624873f91835a27e65ba9650c3e4",
+      "url": "https://zenodo.org/api/records/22239650/files/TECHNICAL_EXTRACTS.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "TENSOR_SECTOR.md",
+      "bytes": 10779,
+      "md5": "abfc4a54379751ab160d60ddf927d896",
+      "sha256": "d3d671a0c607097f717b41a51172e5b2416ee8decd5eec68231bc3e114245527",
+      "url": "https://zenodo.org/api/records/22239650/files/TENSOR_SECTOR.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "THETAP_MIRROR.md",
+      "bytes": 9355,
+      "md5": "13faad8a13bb416bf30b5d35257acfa3",
+      "sha256": "11b84bcbea57ae5b68a649c110e6af3614c2c6fb3bd66f1b53f763ad50dc502f",
+      "url": "https://zenodo.org/api/records/22239650/files/THETAP_MIRROR.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "THETAP_SWITCH.md",
+      "bytes": 15075,
+      "md5": "6f6916f005e3c0f8e12c73a1f794bf84",
+      "sha256": "217b93812a59d14a2e2fff17cee12e625e21e3b19659eab77cc198bd3e10d419",
+      "url": "https://zenodo.org/api/records/22239650/files/THETAP_SWITCH.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "THETAP_THEOREM.md",
+      "bytes": 31162,
+      "md5": "f6384c7ac557b7a39ba4e21b3134532f",
+      "sha256": "cae0883fef13392baeb8f520e3667f69ee2365d7aff83e1d37627d031c7109b3",
+      "url": "https://zenodo.org/api/records/22239650/files/THETAP_THEOREM.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "TRANSITION_RADIUS.md",
+      "bytes": 9693,
+      "md5": "05501fdd421b8c548dfb0fc428dbb024",
+      "sha256": "dbdc8760384c4520a0150c86f68dd2005b1e2a8f2ec3d698212dbf123316ed01",
+      "url": "https://zenodo.org/api/records/22239650/files/TRANSITION_RADIUS.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "TWO_WALL_INVARIANT.md",
+      "bytes": 5991,
+      "md5": "fe24f4e78028469d037f36bba268cdbe",
+      "sha256": "62578698c451a7a94db623d01a4d6967b89b832ffa711fb060d97e6e2f47e504",
+      "url": "https://zenodo.org/api/records/22239650/files/TWO_WALL_INVARIANT.md/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "a0_normalizzazione.py",
+      "bytes": 4863,
+      "md5": "c062bc9533884177bd82a564136f7353",
+      "sha256": "af1dd9df25ff99d4476cf6e6e4c0cc938646590502ea9f85284784486a386105",
+      "url": "https://zenodo.org/api/records/22239650/files/a0_normalizzazione.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "a4_ampiezza.py",
+      "bytes": 4647,
+      "md5": "2dcaffff529d1d095b58a720396050d6",
+      "sha256": "a0fc865e5fd3051ff5b2e5b26e34630cdba977c108a24671ece9f685ba4d9a07",
+      "url": "https://zenodo.org/api/records/22239650/files/a4_ampiezza.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "algebra_longitudinale.py",
+      "bytes": 19765,
+      "md5": "a74720a6c1104ef2460e0498f2540429",
+      "sha256": "a1bbbab7b9a55ccf51122b12897fc7559c0648473ebd7af566b979281df991ed",
+      "url": "https://zenodo.org/api/records/22239650/files/algebra_longitudinale.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "barioni_bilancio.py",
+      "bytes": 2977,
+      "md5": "80db0cc20473ca4dc50d259f34201455",
+      "sha256": "b3636f42ee5a2be70688c69dc9ceb504c4689390a1e544f4d07c5be05f09f644",
+      "url": "https://zenodo.org/api/records/22239650/files/barioni_bilancio.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "bilancio_globale.py",
+      "bytes": 3966,
+      "md5": "407ef87b1e779fae562b62854db6a75d",
+      "sha256": "e8b32b11288bd2fe8fba51ffad08dc53d01bdfd3972efb8d3694af3f70659372",
+      "url": "https://zenodo.org/api/records/22239650/files/bilancio_globale.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "cardine_code.py",
+      "bytes": 7689,
+      "md5": "98576477bfc32f37c2bdbc522a3ab2d2",
+      "sha256": "e3b8fbbcc0bd65b680bc93c445f1c6abbf69a3f7bd0bbefb7677b9e02c72a1f7",
+      "url": "https://zenodo.org/api/records/22239650/files/cardine_code.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "cassini_convergenza.py",
+      "bytes": 2918,
+      "md5": "437fd3a5a28fbbb45e2f9a46cd589a9b",
+      "sha256": "9a4d036166007d0a3e14bd269ee831ceaaba5c35a47fde5423899ed9a77e18e7",
+      "url": "https://zenodo.org/api/records/22239650/files/cassini_convergenza.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "circolarita.py",
+      "bytes": 3680,
+      "md5": "d989f9d242e1a27a5908d03fb00a1acc",
+      "sha256": "efedb7fb0ab1a4a5c07214d77bef87433323e00df845797163c9fccc40654e5d",
+      "url": "https://zenodo.org/api/records/22239650/files/circolarita.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "claims.json",
+      "bytes": 11420,
+      "md5": "ec4dd67f280aad26af758701bb30798e",
+      "sha256": "7b1fdc5d422e500a07f65ee893bf21fbf423cca053b5f94ce847b50a8f0875d3",
+      "url": "https://zenodo.org/api/records/22239650/files/claims.json/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "claims_verifica.py",
+      "bytes": 6550,
+      "md5": "43a601fe525755c9d383617190e23abb",
+      "sha256": "d233eabe568d4d588418e5fa5e231ddc3c196871b2cbb75495737c34cd9568ec",
+      "url": "https://zenodo.org/api/records/22239650/files/claims_verifica.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "detriti.py",
+      "bytes": 14174,
+      "md5": "2c9af6f324f67a2ec810e68f2e248fb9",
+      "sha256": "00233ac47fd6a1cdcca70aafa3ac763ae56fe9aa452396aab3518923cb960e72",
+      "url": "https://zenodo.org/api/records/22239650/files/detriti.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "dizionario_cariche.py",
+      "bytes": 8299,
+      "md5": "8aa35beda5a8f330b97e9b2ce4144300",
+      "sha256": "7e753960f2a7aeca516e16d5e5cef251b6110ce8bb68649b704449df6835b3d1",
+      "url": "https://zenodo.org/api/records/22239650/files/dizionario_cariche.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "dragonfly44.py",
+      "bytes": 14344,
+      "md5": "fd9f539f1726e1890c2d35971ba7a459",
+      "sha256": "4d3d2974f03d799e1c9ff78e89c3fc558fcce566f21a9b82ffecefdbc30a6a8c",
+      "url": "https://zenodo.org/api/records/22239650/files/dragonfly44.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "efe_convergenza.py",
+      "bytes": 2791,
+      "md5": "88d0e05e78eb17fe20a840f00fc64589",
+      "sha256": "07be110b6d407f15a415381b2ed2e7f874bcaadce700c5271e6f3aed298e12a6",
+      "url": "https://zenodo.org/api/records/22239650/files/efe_convergenza.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "efe_solver.py",
+      "bytes": 6972,
+      "md5": "3124f8f31f0611438ac8c4cbe7fbdf87",
+      "sha256": "0a90d239e540643153f70edcd9a7be8671ff596e97b1e0d7986fb1efa60bdac4",
+      "url": "https://zenodo.org/api/records/22239650/files/efe_solver.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "esiste_per_chi.py",
+      "bytes": 3092,
+      "md5": "39226df02602e05d2b5392e4f424b976",
+      "sha256": "7c66a95bcc7aff1f543b01e3283758b6046ccd33fa203ca5e25d58b1d1e9434a",
+      "url": "https://zenodo.org/api/records/22239650/files/esiste_per_chi.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "eta_detriti.py",
+      "bytes": 8308,
+      "md5": "7952178e660b923a52298264d888efb7",
+      "sha256": "b775423a52178dcc3003e5de8f401d9e8aff0c80efd7a466fc8e7a89843d4793",
+      "url": "https://zenodo.org/api/records/22239650/files/eta_detriti.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "f13_ordinamento.py",
+      "bytes": 5875,
+      "md5": "89809452bc408c8dec46042b871ad3d5",
+      "sha256": "92036378301bbf1354ed07030ba510d2042f09f431b115d2a7486ac041d81c8c",
+      "url": "https://zenodo.org/api/records/22239650/files/f13_ordinamento.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "f13_separazione.py",
+      "bytes": 10786,
+      "md5": "fea5de4b761c2931fdf06d3a1ec0849e",
+      "sha256": "346d058443df2eeb55862bd8c3e334dce9f7ef1f0df439d58b388cbb1b52c07d",
+      "url": "https://zenodo.org/api/records/22239650/files/f13_separazione.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "f13_tetto.py",
+      "bytes": 4675,
+      "md5": "3db7ea772c4058671268f64f40077b00",
+      "sha256": "7a245ce8a565298df56cf98231b91ee74e0d6445f4b775c204f30ab8c1c333c6",
+      "url": "https://zenodo.org/api/records/22239650/files/f13_tetto.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "f13bis.py",
+      "bytes": 16121,
+      "md5": "32c439235b187534d8958df0be848920",
+      "sha256": "1c1f28e9c605e8047efe95a14d5168f91d1fab91e322ec447b22a88550996bc5",
+      "url": "https://zenodo.org/api/records/22239650/files/f13bis.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "f15_scala.py",
+      "bytes": 5352,
+      "md5": "abecf34b4f302b80190802358798dab9",
+      "sha256": "c0faee16e8653ca3e75ce8a7069ba6407cdc7f65b5b6e23023d97b7ef9de6b07",
+      "url": "https://zenodo.org/api/records/22239650/files/f15_scala.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "f16_scala.py",
+      "bytes": 5735,
+      "md5": "5253ce0d88ff123146a38d5bd036e1db",
+      "sha256": "7ff1e1a78ffa44b2b8d4ea1458b6e233285a6c6232b31d70a78888963802f6da",
+      "url": "https://zenodo.org/api/records/22239650/files/f16_scala.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "f5_gap.py",
+      "bytes": 2224,
+      "md5": "e0ef0069202ee985030a7ab3bcb9052d",
+      "sha256": "a569a9a4e92c998ec4efe61314627dfc4ec4b1008789c3b26387418f8170a0e4",
+      "url": "https://zenodo.org/api/records/22239650/files/f5_gap.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "fase_condensato.py",
+      "bytes": 8817,
+      "md5": "849b9cedb72f00edc0c68c913a6343c8",
+      "sha256": "5dcdcf3ba4a5fba10b1b630956f02e311d38e8124fdd05d43d9536a959083e8f",
+      "url": "https://zenodo.org/api/records/22239650/files/fase_condensato.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "gate_C2.py",
+      "bytes": 8665,
+      "md5": "16487b307d70c946f9b99a9f855cf853",
+      "sha256": "999c612e3a0578114750ab4020a8f6a3dbad118dc3cbd5ba51cd4658da94919f",
+      "url": "https://zenodo.org/api/records/22239650/files/gate_C2.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "gate_S1.py",
+      "bytes": 9320,
+      "md5": "e9c22dd5705e879fdfbe64ce6d0042b0",
+      "sha256": "d45875ddd15223033ab76450ebec87cc43bfa8904cc88fae24eac12eefb9857b",
+      "url": "https://zenodo.org/api/records/22239650/files/gate_S1.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "gate_canonico.py",
+      "bytes": 12465,
+      "md5": "4ecdca4d00a5f3ea3bbc894e2e036e06",
+      "sha256": "130091c84b19962206b9c3a834a0803d21b0cbbc5e7505475f04d3744317bc2d",
+      "url": "https://zenodo.org/api/records/22239650/files/gate_canonico.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "geometria.py",
+      "bytes": 3790,
+      "md5": "ef5c35984e58a5b0edfbf1fbe161103d",
+      "sha256": "3434c03f1e6285bdb1cb1c18f779be03526370fbd4611d70ea47fa78491bc59a",
+      "url": "https://zenodo.org/api/records/22239650/files/geometria.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "geometria_convergenza.py",
+      "bytes": 5322,
+      "md5": "7ae84d045db6b5efe664c873f9a0162c",
+      "sha256": "80fca14d31e81de11c57f96c03cea5be9f35693a76bf9861c1d5c969b031aa62",
+      "url": "https://zenodo.org/api/records/22239650/files/geometria_convergenza.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "grumi.py",
+      "bytes": 4018,
+      "md5": "a8ef5094fb6c9dfd0f4ff89c86f0688c",
+      "sha256": "85bf0601823bc9878f8fe309d31535599594e3ee9b0908ef6fbafc35d7d05cc3",
+      "url": "https://zenodo.org/api/records/22239650/files/grumi.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "interruttore.py",
+      "bytes": 8340,
+      "md5": "6c9b987b0156e01b852df3366c11c349",
+      "sha256": "c6f329c1154a00a1824e175c9d189b5e7a75a99c49245eddc9cfdec9a8179775",
+      "url": "https://zenodo.org/api/records/22239650/files/interruttore.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "invariante.py",
+      "bytes": 5704,
+      "md5": "6def6ac764535277d015b3ba47268955",
+      "sha256": "eba31848c74bf676efd22ed0c6e336eb731d3091f3059824da1d4337d7106e18",
+      "url": "https://zenodo.org/api/records/22239650/files/invariante.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "kb_mappa.py",
+      "bytes": 7608,
+      "md5": "8ea836c0d2bd493505bc4df6706cc386",
+      "sha256": "1800113bcff194371c5a8731414d32fdbb72e5fdda3b781cf273bcbc1f971524",
+      "url": "https://zenodo.org/api/records/22239650/files/kb_mappa.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "lensing_scarto.py",
+      "bytes": 3053,
+      "md5": "7972dbc84712b331e2b6c8c9661bad1f",
+      "sha256": "a4585c750d4b2d5733d332265c9b5aa4e1b3e2e4fea8c92bc17aed201f2b0079",
+      "url": "https://zenodo.org/api/records/22239650/files/lensing_scarto.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "lnu_punto_y.py",
+      "bytes": 2981,
+      "md5": "2e75157b040f4eb0f75a4fe80e18dfb1",
+      "sha256": "a7e3e6bf237fa676744ba36f80a23ea0a02d643263a4cb6707bed72fd31d4146",
+      "url": "https://zenodo.org/api/records/22239650/files/lnu_punto_y.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "orologi.py",
+      "bytes": 7108,
+      "md5": "bd5f1e7c2de2035b89665b43865c4429",
+      "sha256": "1ed60be622fed2735b657f50e757c03be6812c7008d722bd5c3d4038b58a3045",
+      "url": "https://zenodo.org/api/records/22239650/files/orologi.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "pavimento_a0.py",
+      "bytes": 8352,
+      "md5": "c2907e44fdf740229eb10edea70fc977",
+      "sha256": "fb8debe01e064f121a17889a3f45d6cfb46ac37c48fb495f16f69bfd22a80dde",
+      "url": "https://zenodo.org/api/records/22239650/files/pavimento_a0.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "quadrupolo.py",
+      "bytes": 25350,
+      "md5": "37ce40da2a588c1984785183ab82437f",
+      "sha256": "d2cc3ed7610ca70ccc40df6ffbd0d4b1a0b5d93f9988b76e175682889c14af50",
+      "url": "https://zenodo.org/api/records/22239650/files/quadrupolo.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 3938,
+      "md5": "95bd398a04e53c9ed8f4d764ee15e24c",
+      "sha256": "5b6c40ddbf296cc0bff8548795ba0cf32789fddde2e1bac110570aeb5d4e83c3",
+      "url": "https://zenodo.org/api/records/22239650/files/requirements.txt/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "sbloccare.py",
+      "bytes": 4999,
+      "md5": "832cc36b66bc8d8215d6515fb521d98c",
+      "sha256": "92db662f4ebef15535e29f2ea8151ee2f231ab6227ffd5e3f09ad2172940d6fb",
+      "url": "https://zenodo.org/api/records/22239650/files/sbloccare.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "scalare.py",
+      "bytes": 9215,
+      "md5": "d2ac6e6cf61715c041408c0ce048ebbd",
+      "sha256": "9c0ef2c94e22f9920759d05177bcf5687d79929015782c6319c1f378211336d9",
+      "url": "https://zenodo.org/api/records/22239650/files/scalare.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "segno_e_dizionario.py",
+      "bytes": 9547,
+      "md5": "a43feee3d3b0f56807934264446c3048",
+      "sha256": "54155f3318ee2959e5905b8ce23c56704f4836521bb585aaaf2cdcecdc43eebb",
+      "url": "https://zenodo.org/api/records/22239650/files/segno_e_dizionario.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "soffitto_scelta.py",
+      "bytes": 4645,
+      "md5": "cb0802f6369ad2bee57ad45f2af6f185",
+      "sha256": "57ac3203b0218aafbf264b26d9c2f376a367ed8828b01bfe0451253de5d88567",
+      "url": "https://zenodo.org/api/records/22239650/files/soffitto_scelta.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "soluzione_regionale.py",
+      "bytes": 10226,
+      "md5": "e4c441cd62998a85f2bac2774b5ea777",
+      "sha256": "d02f542fc59ef35bdc0c9dc52ed93a859d6bd9cfc0481cc1b69f2980262fd859",
+      "url": "https://zenodo.org/api/records/22239650/files/soluzione_regionale.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "sorgente_eta.py",
+      "bytes": 11570,
+      "md5": "34e141dff78f8cd7a2b80b3fb7f2bcfb",
+      "sha256": "4d3195ffbbb8a32db8f7ba7ff9eb0dff28559167b38ad69861fdb71a58ba5665",
+      "url": "https://zenodo.org/api/records/22239650/files/sorgente_eta.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "step9_triage.py",
+      "bytes": 6300,
+      "md5": "f39dd4f2f5118bbf038c20eb677641ef",
+      "sha256": "d861e2a8e81c794c823c0b79f0beb7a2ee17d9184cc87610045c34f5f8d57df4",
+      "url": "https://zenodo.org/api/records/22239650/files/step9_triage.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "tensore.py",
+      "bytes": 14584,
+      "md5": "162766aed4d5189673fe6276496582a5",
+      "sha256": "f26105a5a7683f66334594e6811def95150f8d6ef343e87c0a2a46036d9305e5",
+      "url": "https://zenodo.org/api/records/22239650/files/tensore.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "tensore_fondo.py",
+      "bytes": 7613,
+      "md5": "68eaaa46f37577930cebdad4cbe8b3ad",
+      "sha256": "ba16590f810043c13e4222ad2316afcab07f25b6b6d44c66c2d90fa17ed72b60",
+      "url": "https://zenodo.org/api/records/22239650/files/tensore_fondo.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "thetaP_senza_classe.py",
+      "bytes": 5057,
+      "md5": "9645b205b09be393b49b6a87c0a98e27",
+      "sha256": "c55c96ad878cc304c705e504ec5000b763126eb63fdad6b9a9e831c56a01bae3",
+      "url": "https://zenodo.org/api/records/22239650/files/thetaP_senza_classe.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "transizione.py",
+      "bytes": 8376,
+      "md5": "dc1114d5d416438fce9209e2a123dd30",
+      "sha256": "002589b31c184c9bafbbc66e32aab6404b37bf4c64e80c13d8ce6e065dc4553d",
+      "url": "https://zenodo.org/api/records/22239650/files/transizione.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "tremaine_gunn.py",
+      "bytes": 2984,
+      "md5": "2f0fd64c687cccb80d19b5cb46da6237",
+      "sha256": "537d485280fb458a94dabfaed0b7451965189be8ce819a93737f0faa26780145",
+      "url": "https://zenodo.org/api/records/22239650/files/tremaine_gunn.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "verifica_algebra_sferica_qp.py",
+      "bytes": 2275,
+      "md5": "3cfdd377bc6179ea25b0b542f3c7b4c8",
+      "sha256": "0d386e5fa645d5e273086c91b7d389823767ef3a750c8534fd13818ce6cb51c6",
+      "url": "https://zenodo.org/api/records/22239650/files/verifica_algebra_sferica_qp.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "verifica_dizionario_due_flussi.py",
+      "bytes": 1549,
+      "md5": "d2c64277ae9fda4f8136627f8fc23dc1",
+      "sha256": "c61e4022059fae08aa3bab7923c4315e60b132cf4c4afc0312c0a21e332cb900",
+      "url": "https://zenodo.org/api/records/22239650/files/verifica_dizionario_due_flussi.py/content",
+      "embedded_copy_identical": true
+    },
+    {
+      "name": "verifica_tutto.py",
+      "bytes": 35139,
+      "md5": "330f88f5076146eb40ebfa556f84b596",
+      "sha256": "a1077b94fb5f05a31a18b11d6602e4d7a6ece07c4aa28a9da5d68ff3f8c2d698",
+      "url": "https://zenodo.org/api/records/22239650/files/verifica_tutto.py/content",
+      "embedded_copy_identical": true
+    }
+  ],
+  "method": "Fresh public downloads checked against API MD5 and byte-for-byte against base_2.18/ in MM_base_pubblicata_2.18.zip.",
+  "public_writes": false,
+  "base_archive_changed": false,
+  "scientific_scope": "Identity and reproduction checks do not validate all scientific interpretations.",
+  "inherited_harness": {
+    "command": "python -B verifica_tutto.py",
+    "exit_code": 0,
+    "seconds": 362.92008499999065,
+    "summary": "218 marker checks run on 64 scripts: 64 PASS, 0 FAIL, 0 SKIPPED",
+    "source_hashes_unchanged": true,
+    "log_sha256": "d42b15988dfdbd87b205d2b3210ee728e49d61f86cfdfec068e142bb8ba3af4d",
+    "log_location": "VERIFICA_ZENODO/LOG_RILANCIO_BASE_PUBBLICA_2.18.txt in delivery kit",
+    "log_text": "verifica_tutto.py -- mode: quick -- 64 scripts\ninterpreter: C:\\Users\\Utente\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\nenvironment : Python 3.13.13 on Windows AMD64\n              numpy 2.4.6, scipy 1.18.0, sympy 1.14.0   (see requirements.txt)\n\nscript                                        seconds  result\n------------------------------------------------------------------------------------------------------------\ntransizione.py                                    0.5  PASS  (3 checks)\norologi.py                                        5.2  PASS  (3 checks)\ninvariante.py                                     0.2  PASS  (3 checks)\ngeometria.py                                      4.4  PASS  (3 checks)\ntensore_fondo.py                                 13.4  PASS  (4 checks)\nkb_mappa.py                                       2.0  PASS  (3 checks)\npavimento_a0.py                                   1.1  PASS  (5 checks)\ndragonfly44.py                                    0.5  PASS  (4 checks)\neta_detriti.py                                    0.5  PASS  (4 checks)\ncardine_code.py                                   0.5  PASS  (4 checks)\nsegno_e_dizionario.py                             0.5  PASS  (5 checks)\ngate_C2.py                                        0.4  PASS  (5 checks)\ngate_S1.py                                        2.0  PASS  (4 checks)\nfase_condensato.py                                1.8  PASS  (3 checks)\nsorgente_eta.py                                   2.3  PASS  (5 checks)\ngate_canonico.py                                  4.5  PASS  (6 checks)\nverifica_algebra_sferica_qp.py                    1.9  PASS  (1 checks)\nsferica_qp/verifica_soluzione_sferica_regionale_qp.py  [in MM_revisione_2.16.zip]      0.3  PASS  (2 checks)\nsferica_qp/soluzione_sferica_regionale_qp.py  [in MM_revisione_2.16.zip]      0.5  PASS  (1 checks)\nsoluzione_regionale.py                            0.7  PASS  (4 checks)\ndizionario_cariche.py                             2.0  PASS  (6 checks)\nverifica_dizionario_due_flussi.py                 0.1  PASS  (3 checks)\nalgebra_longitudinale.py                         13.8  PASS  (6 checks)\ninterruttore.py                                   2.5  PASS  (5 checks)\ndetriti.py                                        0.4  PASS  (5 checks)\nf5_gap.py                                         0.5  PASS  (2 checks)\nf16_scala.py                                      0.1  PASS  (2 checks)\nf15_scala.py                                      0.1  PASS  (2 checks)\nf13_tetto.py                                      0.1  PASS  (2 checks)\nf13_nullo/f13_pareto.py  [in MM_revisione_2.16.zip]      3.3  PASS  (2 checks)\nprogramma/verifica_gate_retroazione_metrica.py  [in MM_gate_regionale_2.18.zip]      0.2  PASS  (4 checks)\nprogramma/verifica_indipendente_claude_gate.py  [in MM_gate_regionale_2.18.zip]      3.0  PASS  (4 checks)\nprogramma/verifica_naturalita_k2_corretto.py  [in MM_gate_regionale_2.18.zip]      0.2  PASS  (4 checks)\nprogramma/verifica_likelihood_p7.py  [in MM_gate_regionale_2.18.zip]      0.1  PASS  (9 checks)\nprogramma/verifica_indipendente_claude_trasporto.py  [in MM_gate_regionale_2.18.zip]      2.5  PASS  (3 checks)\nprogramma/verifica_indipendente_claude_vincolo_inclinato.py  [in MM_gate_regionale_2.18.zip]      3.3  PASS  (4 checks)\nprogramma/verifica_giunzione_mobile_p1.py  [in MM_gate_regionale_2.18.zip]      0.1  PASS  (5 checks)\nprogramma/verifica_selezione_fondamentale_p2.py  [in MM_gate_regionale_2.18.zip]      0.2  PASS  (3 checks)\nclaims_verifica.py                                0.3  PASS  (2 checks)\nstep9_triage.py                                   0.5  PASS  (5 checks)\nlensing_scarto.py                                 0.4  PASS  (2 checks)\nsbloccare.py                                      0.4  PASS  (3 checks)\nf13_ordinamento.py                               84.1  PASS  (4 checks)\nf13_nullo/f13_nullo.py  [in MM_revisione_2.16.zip]      2.9  PASS  (3 checks)\ncassini_convergenza.py                            9.1  PASS  (2 checks)\nlnu_punto_y.py                                    0.4  PASS  (2 checks)\nthetaP_senza_classe.py                            0.5  PASS  (3 checks)\na0_normalizzazione.py                             0.4  PASS  (3 checks)\nbilancio_globale.py                               0.5  PASS  (2 checks)\nsoffitto_scelta.py                                0.5  PASS  (3 checks)\na4_ampiezza.py                                    0.5  PASS  (2 checks)\nefe_convergenza.py                                4.4  PASS  (3 checks)\ngeometria_convergenza.py                         77.2  PASS  (4 checks)\ncircolarita.py                                    0.5  PASS  (3 checks)\nbarioni_bilancio.py                               0.6  PASS  (3 checks)\nesiste_per_chi.py                                 0.6  PASS  (3 checks)\ngrumi.py                                         74.9  PASS  (2 checks)\ntremaine_gunn.py                                  0.6  PASS  (3 checks)\n01_stability_dossier.py                           1.1  PASS  (3 checks)\n02_cassini_theorem.py                             2.5  PASS  (3 checks)\ntensore.py                                        8.5  PASS  (3 checks)\nscalare.py                                        7.2  PASS  (3 checks)\ncode/sec2_1_sparc/verifica_nu_function_SPARC.py  [in MM_v5_addendum_22082026.zip]      0.6  PASS  (3 checks)\n01_lensing_KiDS_sez2.2/verifica_lensing_KiDS.py  [in MM_v6_addendum_23082026.zip]      3.9  PASS  (3 checks)\n------------------------------------------------------------------------------------------------------------\n218 marker checks run on 64 scripts: 64 PASS, 0 FAIL, 0 SKIPPED.\n\nSTDERR\n"
+  },
+  "observed_public_metadata": {
+    "title": "Mathematical Materiality: a status report",
+    "version": "2.18",
+    "publication_date": "2026-09-02",
+    "creators": [
+      {
+        "name": "Lanciano, Ugo",
+        "affiliation": "Independent researcher, Locri, Italy",
+        "orcid": "0009-0008-7618-9635"
+      }
+    ],
+    "resource_type": {
+      "title": "Report",
+      "type": "publication",
+      "subtype": "report"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "description": "<p>A relational framework: physical quantities are proposed to be read at a translator interface rather than carried by substances, and the missing mass is treated not as a substance still to be found but as the far end of a relation whose near end is already being measured. Deposited with the code that reproduces the numbers derived in it. In the regime this record tests against data, the proposal reduces to modified-gravity phenomenology in the MOND family &mdash; see <strong>STRUCTURAL_ORIGIN.md</strong> and <strong>IPOTESI_FONDATIVE.md</strong> for the relational layer itself, kept separable from every number below.</p>\n<p><strong>The structural commitment.</strong> Galaxies rotate faster than their visible matter accounts for. &Lambda;CDM adds an undetected particle in halos fitted per galaxy; MOND adds no particle and changes the force law below an acceleration scale a₀, treated as a constant of nature. This framework adds nothing and re-reads a quantity already being measured: a₀ is not a free constant but the reading of a clock carried by the medium, so it must evolve with redshift along one curve with no adjustable coefficient. That is what makes it killable in a way the other two are not. <strong>At z = 2 this framework predicts a₀(z)/a₀(0) = 4.21, Milgrom's own varying-a₀ variant predicts 3.03, and classical MOND predicts 1.00.</strong> MOND survives whichever the data pick; this framework survives only one.</p>\n<p><strong>The nearest dated falsifier.</strong> For wide-binary anisotropy this framework predicts exactly zero where MOND predicts +0.00716 dex. Gaia DR4, expected in 2026 (exact date unconfirmed), decides it, and a confirmed positive signal falsifies the conservation law the framework rests on. The regional programme adds three further point-7 results not yet reflected above: a slip measurement &eta; = 0.916, a fourfold gain in precision from settling which of two candidate normalisations holds; a costed test at z &asymp; 2; and a residual correlation with rotation velocity located in the slow galaxies rather than removed.</p>\n<p><strong>The second variable, and its present status.</strong> The framework proposes a per-system fossil state &Theta;_P, read as a boundary flux rather than a fitted label, which is the one structural difference from MOND. Local continuity is exact, but <strong>conservation of the regional charge requires the boundary flux to vanish or be controlled</strong>, which is precisely what the regional sector leaves open. <strong>Whether it is a genuine degree of freedom is not demonstrated, and version 2.16 sharpens the problem against the framework's own interest</strong>: in the fixed-metric, quadratic, stationary and spherically symmetric sector, regularity forces one of the two flux data to vanish, the regional dictionary reduces to charge proportional to drainage, and <strong>a regular solution carrying nonzero charge without drainage does not exist there</strong>. This is an analytic no-go, not an unsuccessful numerical search. What survives is a route through metric back-reaction, which the record has now pursued: a positive local gate, the tilted background, the no-leak charge spectrum, the moving-frontier junction, and advection derived in the adiabatic limit, with part of the stability question checked &mdash; but not yet a global solution.. Positively, 2.16 establishes WKB stability of the charge on the <em>cosmological</em> background; the stability the mechanism actually needs, on the charged regional background, is not shown, and a canonical bridge attempted in this version was withdrawn after an external audit. Version 2.18 opens the preregistered attack on this no-go from the regional programme; <strong>IPOTESI_FONDATIVE.md</strong> classifies what it closes and what it still only narrows.</p>\n<p><strong>What is inherited, labelled rather than blurred.</strong> The transition function is Milgrom's (1983); a₀ and the radial acceleration relation are McGaugh, Lelli &amp; Schombert's (2016); QUMOND and the external field effect are Bekenstein &amp; Milgrom's; letting a₀ vary is Milgrom's own (2015); the relativistic foundation is AeST as developed by Skordis &amp; Złośnik (2021). ORIGINALITA.md names each dependency and states plainly that every empirical success of the phenomenology here is MOND's &mdash; the relational reading above is a separate, further claim, and is not needed to credit any of it correctly.</p>\n<p><strong>What fails.</strong> Clusters, as in MOND generally: the visible baryons fall short by &times;2.0 to &times;4.1. Fourteen escape routes are recorded &mdash; thirteen evaluated, of which eight are closed against their own quantitative criterion and five remain blocked or undecided, and a fourteenth, found in the literature, <strong>not evaluated here</strong>. The most promising cluster scaling still misses the required amplitude by roughly 4.5 orders of magnitude. The Solar-System quadrupole result depends on a stated premise the record has not derived. The cosmological Boltzmann calculation is specified in advance and has not been executed. No MCMC posterior or Bayesian evidence comparison with &Lambda;CDM has been performed.</p>\n<p><strong>How to check it.</strong> Download the files and run python verifica_tutto.py: it checks 218 named numerical and algebraic markers across 64 scripts in about three minutes, thirteen of them executed from inside the deposited archives, whose internal paths the run prints. Published measurements and explicitly identified external-data calculations are not represented as outputs of this command. EVALUATION_GUIDE.md is the shortest critical route through the theory and names the measurements that would kill it; SCORECARD.md lists every observable with its status, failures included; MANIFEST.md gives the path and checksum of every deposited item, including the 240 inside the archives. The complete chronology, retractions and superseded results included, is in CHANGELOG.md inside MM_revisione_2.16.zip.</p>\n<p><strong>This deposit is not peer-reviewed</strong> and does not present the framework as an established theory. What it offers instead is that <strong>218 named numbers across 64 scripts are re-derived by one command</strong>, that retractions sit in the same files as the results, and that two independent external audits are deposited loose alongside them. It presents a falsifiable research programme: a distinctive redshift prediction, an explicit regional no-go, a limited positive stability result, reproducible calculations, and a documented list of the derivations still required &mdash; and a separable relational reading, in <strong>STRUCTURAL_ORIGIN.md</strong> and <strong>IPOTESI_FONDATIVE.md</strong>, that none of the numbers above depend on accepting.</p>",
+    "related_identifiers": [
+      {
+        "identifier": "10.1051/0004-6361/200913297",
+        "relation": "references",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1051/0004-6361/201424033",
+        "relation": "references",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "arXiv:2007.00082",
+        "relation": "cites",
+        "resource_type": "publication-article",
+        "scheme": "arxiv"
+      },
+      {
+        "identifier": "arXiv:2304.05134",
+        "relation": "cites",
+        "resource_type": "publication-preprint",
+        "scheme": "arxiv"
+      },
+      {
+        "identifier": "10.1093/mnras/stae955",
+        "relation": "cites",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "arXiv:1412.4344",
+        "relation": "cites",
+        "resource_type": "publication-article",
+        "scheme": "arxiv"
+      },
+      {
+        "identifier": "arXiv:2608.24556",
+        "relation": "cites",
+        "resource_type": "publication-preprint",
+        "scheme": "arxiv"
+      }
+    ]
+  }
+}

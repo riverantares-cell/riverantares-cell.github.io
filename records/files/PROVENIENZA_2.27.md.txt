@@ -1,0 +1,50 @@
+# Provenienza e organizzazione del deposito 2.27
+
+## Base
+
+La 2.25 (record 22649040, DOI 10.5281/zenodo.22649040, pubblicata il 7 settembre 2026) e' la
+base. La nuova versione eredita i suoi otto archivi senza ricaricarli; i loro SHA-256 sono in
+`ARCHIVI_EREDITATI_2.25.json`. Nessun file pubblicato e nessun archivio sigillato e' stato
+modificato. I due documenti d'ingresso dell'ottavo archivio
+(`SINTESI_DEFINITIVA_DESCRITTORE_2.25.md`, `README_ABSTRACT_v2.25.md`) sono ricaricati invariati
+perche' il nono archivio costruisce su di essi.
+
+## Il nono archivio
+
+`MM_programma_post_225_2.27_20260908.zip` raccoglie l'intero programma teorico successivo alla 2.25,
+cioe' le Fasi 2.26-2.30 del *Programma di ricerca fondamentale dopo 2.25*. **Attenzione alla
+numerazione:** 2.26, 2.28, 2.29 e 2.30 sono numeri di *fase del programma*, non di versione del
+deposito; la versione del deposito e' 2.27 e non ne esistono altre con quei numeri.
+
+| cartella | contenuto |
+|---|---|
+| `p12_programma_post_225/` | `ANALISI_ORFANOTROFIO_LUCE_2.27_20260908.md` (le tre linee del mandato, la scelta, la prima impalcatura), `DERIVAZIONE_ALFA_BETA_MASSA_NULLA_3PIU1_2.27_20260908.md` (covarianza, massa nulla, reticolo 3+1), `CHIUSURA_AZIONE_E_ANGOLO_2.27_20260908.md` (azione di placchetta, Noether discreto, legge angolare), `README_2.27.md`, `ESITO_IMPALCATURA_2.27_20260908.json` (61 controlli, esiti e SHA-256 degli script) |
+| `p12_programma_post_225/FASE_2.26/` | fondazione quantistica: tre documenti, tre script, tre esiti, indice di chiusura (92 controlli, NON sigillata) |
+| `p12_programma_post_225/FASE_2.28/` | gerarchia delle scale: quattro documenti, tre script, tre esiti (80 controlli, sigillata come modello calibrato) |
+| `p12_programma_post_225/FASE_2.29/` | spin: nove documenti, otto script, otto esiti (166 controlli, architettura algebrica condizionata) |
+| `p12_programma_post_225/FASE_2.30/` | assemblaggio: due documenti, uno script, un esito (35 controlli, sigillo modulare) |
+| `p12_programma_post_225/verifica_programma.py` | il verificatore unico: esegue tutto e scrive `BILANCIO_CONTROLLI_20260908.json` |
+| `p12_programma_post_225/impalcatura/` | undici script indipendenti `A`–`K`, `esegui_tutto.py` che li esegue e scrive l'esito, il registro `esegui_tutto_out.txt`, tre figure (`F_placchetta_carica.png`, `F_placchetta_anello.png`, `I_polarizzazioni_3d.png`) |
+
+Nessun dato osservativo esterno e' usato in questo archivio: e' interamente algebra (verifiche
+simboliche e in aritmetica razionale esatta) e reticoli generati dagli script stessi, eseguibili
+senza rete e senza cataloghi.
+
+## Ambienti
+
+Python 3.13 con NumPy, SciPy, SymPy e Matplotlib (gia' dipendenze del deposito,
+`README_DIPENDENZE.txt`). Il comando `verifica_deposito_227.py --programma` estrae il nono
+archivio in una copia temporanea e rilancia `verifica_programma.py`, che riproduce tutti i 434
+controlli; nessuna scrittura nel deposito; figure ed esiti vengono rigenerati nella copia.
+
+## Cosa non e' redistribuito
+
+Nulla di nuovo rispetto alla 2.25: vedi `PROVENIENZA_BASE_2.18.json` e le note ereditate.
+
+## Sessioni
+
+I tre documenti della Fase 2.27 e gli undici script dell'impalcatura sono stati scritti nella
+sessione principale con l'autore, in tre mandati consecutivi, l'8 settembre 2026. Le Fasi 2.26,
+2.28, 2.29 e 2.30 sono state svolte lo stesso giorno in una sessione parallela con un secondo
+assistente, e i loro script sono stati rieseguiti e verificati nella sessione principale prima
+della confezione. Nessuna delle due e' una revisione esterna, e non vengono presentate come tali.

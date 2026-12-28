@@ -1,0 +1,49 @@
+# Raccordo 2.25 → 2.27
+
+## Cosa e' invariato
+
+L'intero programma osservativo della 2.23 — AeST, condensato (K₂ < 300), cella relazionale
+(ℓ_c = 30 pc), le dieci direzioni di `STATO_NOVE_PUNTI.md` — non e' toccato. L'esplorazione del
+descrittore della 2.25 (ottavo archivio: topologia di gauge, quantizzazione della carica,
+ostruzione, ponte della massa) non e' toccata. Nessun numero, nessuna tabella e nessun verdetto
+di quelle versioni e' stato modificato. Gli otto archivi precedenti sono ereditati senza
+ricaricarli (`ARCHIVI_EREDITATI_2.25.json`); i due documenti d'ingresso dell'ottavo sono
+ricaricati invariati.
+
+## Cosa aggiunge la 2.27
+
+Un nono archivio, `MM_programma_post_225_2.27_20260908.zip`, separato per costruzione dal
+programma osservativo e in continuita' diretta con l'ottavo: **l'intero programma teorico aperto
+dopo la 2.25**, cioe' le Fasi 2.26, 2.27, 2.28, 2.29 e 2.30 del *Programma di ricerca fondamentale
+dopo 2.25*, per 434 controlli riprodotti da un comando. La Fase 2.27 e' l'unica sigillata senza
+condizioni; le altre portano ciascuna il proprio limite, dichiarato dagli script stessi e non solo
+dai testi. Sintesi in
+[ORFANOTROFIO_LUCE_2.27.md](ORFANOTROFIO_LUCE_2.27.md), elenco completo in
+[COSA_AGGIUNGE_2.27_RISPETTO_A_2.25.md](COSA_AGGIUNGE_2.27_RISPETTO_A_2.25.md).
+
+## Perche' e' separato, non integrato
+
+Il materiale e' della stessa natura dell'ottavo archivio: teoria verificata numericamente, non un
+confronto con dati osservativi. La sua relazione con la 2.25 e' precisa: la Fase 6 della 2.25
+aveva dimostrato che nessun tensore antisimmetrico propagante nasce da un conteggio scalare e
+aveva nominato l'oggetto che servirebbe — una variabile di link non ricavata dai nodi, con parte
+trasversa non nulla; la 2.27 mostra che quell'oggetto e' il flusso della carica di avvolgimento
+gia' definito nella Fase 1 della 2.25, e ne deriva la dinamica. L'ostruzione non e' rimossa: e'
+identificata come l'orbita di gauge della variabile di link. Integrarlo in `STATO_NOVE_PUNTI.md`
+come un'undicesima direzione avrebbe implicato uno status osservativo che non ha: quella tabella
+resta il programma validato, invariato.
+
+## Cosa cambia di status fra 2.25 e 2.27, e cosa no
+
+- La frase della 2.25, «un campo vettoriale indipendente con parte trasversa non nulla
+  risolverebbe l'ostruzione, ma non e' costruito in nessun documento di questo deposito», ha ora
+  la sua costruzione, con un'ipotesi dichiarata (la covarianza del nucleo di aggiornamento) ridotta
+  alla metrica importata: Livello 2, non 3.
+- Il disaccoppiamento esatto del settore di gauge da f(Y) (Fase 5 della 2.25) resta: la dinamica
+  derivata vive sul reticolo del descrittore e si aggancia alla metrica, non a χ o ad A^μ
+  dell'azione AeST.
+- La costante di struttura fine resta libera (2.25); la 2.27 aggiunge che anche la velocita' del
+  nucleo di aggiornamento e' del traduttore, non derivata.
+- Il banco Planck resta calibrato a K₂ = 7,5×10³, da rilanciare a K₂ = 300 (invariato dalla
+  2.23). L'ampiezza classica dell'EFE per le nane diffuse resta l'unico difetto aperto del ramo
+  classico (invariato). Nessun nuovo dato osservativo e' stato analizzato in questa versione.

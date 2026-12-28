@@ -1,0 +1,169 @@
+# Mathematical Materiality 2.27 — i risultati
+
+Ugo Lanciano · 8 settembre 2026. Contenuti scientifici del 7-8 settembre; base: la
+[2.25 pubblicata](https://doi.org/10.5281/zenodo.22649040) (record 22649040).
+
+La 2.27 eredita per intero i risultati della 2.25 (sezioni 1-6 sotto, invariate) e aggiunge un
+nono archivio, separato dal programma osservativo e in continuita' con l'ottavo: il cantiere
+sull'emersione del vettore trasverso (sezione 7). Ogni numero e' riportato con il suo perimetro.
+
+## 1. Curve di rotazione dal fondo inclinato: il tilt non entra, il condensato si'
+
+Velocita' circolare dalla metrica statica, v² = r c² n₀′, sul fondo di NGC 5055 (SPARC, 28
+raggi, M/L 0,5). Nell'equazione del lapse il tilt aggiunge δn₀′ = +qζ₀ e la conservazione del
+flusso scalare impone χ′ → χ′ − qζ₀: i due termini si cancellano esattamente, e il numerico li
+conferma a 8×10⁻⁴. **Il tilt dell'etere e' invisibile nelle curve di rotazione.** La forma
+chiusa del fondo e' v² = V_bar² + V_bar√(a₀r), cioe' ν = 1 + y^{−1/2}.
+
+Entra invece la risposta del condensato al lapse: E_n contiene −2K₁q r², con
+K₁ = −K₂q(n₀ + n₀^∞), che agisce come densita' efficace ρ_eff = c²q²K₂|n₀ + n₀^∞|/(4πGd), la
+risposta idrostatica di un fluido con c_s² = 4πGdρ̄/(q²K₂). Con K₂ = 7,5×10³ (banco del Punto 7)
+e il raccordo di Einstein–Straus (n₀^∞ = −1,2×10⁻⁶) il bordo di NGC 5055 sale del 19,5 %
+rispetto allo scalare puro e la pendenza esterna si capovolge (+4,9 % contro −14 % dei dati). Il
+fondo del Task 1.1 sta nel gauge n₀^∞ = 0 e contiene gia' il condensato locale.
+
+## 2. SPARC marginalizzato: K₂ < 300
+
+Sul catalogo intero (171 galassie con ≥ 5 punti; 132 nel campione del Lavoro 8) con D e i
+liberi sui prior gaussiani e M/L a 0,1 dex, il guadagno di un K₂ per galassia scende da
+Δχ² = 4021 (D, i fissi) a 1086 sulle 132; mediana K₂ = 119. NGC 5055 e NGC 3198 escludono
+K₂ > 0 a 2σ: K₂ < 3×10² ⇒ c_s ≳ 31 km/s, λ_J ≳ 4,5 Mpc.
+
+## 3. Il ramo classico oltre SPARC
+
+Binarie larghe (γ_g = 1,84, in tensione con Gaia DR3), ammassi (ordine giusto, numero non
+stabilito oltre 1,1 Mpc), Sistema Solare (γ = 1 per struttura, precessione violata senza
+completamento UV), completamento UV (precessione a posto, quadrupolo EFE ×8–114 contro
+Cassini), coerenza del condensato (screening richiede G_N ≥ 2 G_bare, escluso da BBN). Nessuna
+via di mitigazione classica regge.
+
+## 4. Struttura quantistica e verifica cosmologica del taglio
+
+Il floor di Hartree, Y_q = ℓ_P²Λ⁴/(2π√(K₂f₁)), da' al condensato cosmologico una velocita' del
+suono che agisce come Z₀ efficace: con K₂ = 300 il vincolo Planck diventa Λ_UV < 4,6×10⁻⁵ eV.
+BBN, modi CMB ed energia oscura restano intatti.
+
+## 5. La cella relazionale: una proposta e il suo banco di prova
+
+Y_ℓ = Y + ℓ_c²|∇∇χ|², ℓ_c = 30 pc, 𝒩 = (ℓ_c/ℓ_rel)²: tre fasi. Superata su globulari compatti,
+binarie e galassie; l'ampiezza EFE delle nane piu' diffuse resta corta di un fattore 1,7–3,8,
+l'unico difetto aperto, separato dal parametro ℓ_c (l'anatomia dell'EFE dai principi primi da'
+L = 1 esatto, ⟨ε⟩ = π/(4μ_e), confermato all'1,4 % dalla soluzione non lineare completa).
+
+## 6. L'esplorazione del descrittore (2.25, ereditata)
+
+Nove documenti, l'ottavo archivio, nessun dato osservativo. Forzato dal conteggio puro: la
+topologia della carica elettrica come avvolgimento intero (Fase 1); un invariante esatto sulle
+cariche dei nucleoni (Fase 2); l'assenza strutturale di un controtermine quadratico per una fase
+periodica (Fase 3); il rapporto d'ampiezza q^(−N) sulla catena di clockwork (Fase 4); il
+disaccoppiamento esatto del settore di gauge da f(Y) (Fase 5); l'ostruzione — nessun tensore
+antisimmetrico propagante da un conteggio scalare, in tre formulazioni (Fase 6); la massa come
+frequenza di Compton sotto il postulato φ ≡ S/ℏ (epilogo). Dichiarati liberi: la costante di
+struttura fine, il raggio della relazione di Koide, il numero degli assi interni. Sintesi in
+[SINTESI_DEFINITIVA_DESCRITTORE_2.25.md](SINTESI_DEFINITIVA_DESCRITTORE_2.25.md).
+
+## 7. Il programma teorico post-2.25 (nono archivio, separato)
+
+Il nono archivio raccoglie l'intero programma teorico aperto dopo la 2.25: la Fase 2.27 e le Fasi
+2.26, 2.28, 2.29 e 2.30. Nessun dato osservativo; **434 controlli esatti e numerici**, tutti
+superati, riprodotti da un comando (`verifica_programma.py`, bilancio in
+`BILANCIO_CONTROLLI_20260908.json`).
+
+| Fase | Controlli | Stato registrato |
+|---|---|---|
+| **2.27** — il vettore trasverso | 61/61 | **Sigillata.** Maxwell, due polarizzazioni, massa nulla, azione di placchetta variazionale, legge angolare esatta. |
+| **2.26** — fondazione quantistica | 92/92 | **NON sigillata** per la derivazione completa: la selezione necessaria della minima azione non e' derivata. |
+| **2.28** — gerarchia delle scale | 80/80 | **Sigillata come modello calibrato** al plateau postulato di 30 pc: il valore e' un ingresso, non una previsione. |
+| **2.29** — spin | 166/166 | **Architettura algebrica sigillata, condizionata ai postulati adottati**; la selezione fisica dello spin non e' coperta. |
+| **2.30** — assemblaggio | 35/35 | **Sigillo modulare** per il solo nucleo combinatorio; tre interfacce restano aperte. |
+
+**Attenzione alla numerazione:** 2.26, 2.28, 2.29 e 2.30 sono fasi del programma di ricerca, non
+versioni del deposito. La versione del deposito e' 2.27.
+
+### 7.1 Fase 2.27 — il vettore trasverso (61 controlli)
+
+- **L'oggetto.** La variabile di link con parte trasversa che la Fase 6 chiede e' il flusso J
+  della carica di avvolgimento della Fase 1 §1.6. Hodge: C¹ = im d0 (differenze di conteggio =
+  ostruzione = orbita di gauge) ⊕ im d1ᵀ (circolazioni di placchetta) ⊕ H¹ (olonomie dei difetti).
+  Su 8×8: 49 dimensioni cieche ai nodi; un singolo salto e' cieco ai nodi al 49 %.
+- **L'aggiornamento ritardato.** A^μ = q u^μ/(u·R), F = dτ_ret∧ω: Bianchi, Maxwell fuori linea,
+  parte irradiata nulla e trasversa in 1/ρ, rango 2, B = ∇χ×β + χ∇τ×β̇, tutto a residuo
+  **esattamente 0** in aritmetica razionale; l'aggiornamento scalare da' F_ij ≡ 0. Lemma di
+  elicita': nessun operatore locale lineare covariante porta elicita' 0 in ±1. Su reticolo 2+1 la
+  placchetta dei nodi resta a 10⁻¹⁹, quella dei lati propaga a 0,994; un anello con ρ ≡ 0 irradia.
+- **L'unica ipotesi, ridotta.** Invarianti di Lorentz su un vettore: nessuno al primo ordine, due
+  al secondo (a□ + b∂∂); l'autonomia del nucleo del conteggio toglie b; Hodge sui lati = laplaciano
+  componente per componente ⇒ α = β = c₀². Sette corse: F indipendente da β (10⁻¹⁴), Gauss
+  conservata sse β = c₀², cono √α a qualunque β. L'ipotesi passa da Livello 3 a Livello 2 (la sola
+  metrica importata).
+- **Massa nulla.** Toro 5³: 13 forme locali AIR-invarianti, tutte a gap 0; con O_h due forme
+  pari (ω² = c|k|², esponente 2,000) fra cui d1ᵀd1, una dispari di elicita' senza controparte
+  covariante; Σ A² viola AIR; l'unico A² AIR-invariante e' l'accoppiamento con la fase di lettura
+  (perimetro Meissner).
+- **3+1.** Due modi di placchetta propaganti per vettore d'onda (511 su toro 8³); su L = 131 due
+  anelli irradiano le due polarizzazioni: B ⊥ n̂, B ∥ m − (n̂·m)n̂ (cos ≥ 0,992), ampiezza ∝ |m_⊥|
+  entro 0,09, √(U_E/U_B) = 0,97–1,00, 1/r² entro ±4 %.
+- **Azione e conservazione.** L'aggiornamento ritardato e' l'equazione di Eulero-Lagrange
+  dell'azione di placchetta S = Σdt[½|Δ_tA|² − ½|d1A|² − ½|d0ᵀA|² + ⟨J,A⟩] (residuo simbolico 0);
+  la carica di Noether della traslazione temporale discreta soddisfa
+  E^{n+1/2} − E^{n−1/2} = ⟨J, A^{n+1} − A^{n−1}⟩/2 come identita' (residuo 0), e l'energia e'
+  esattamente conservata: deriva 3,0×10⁻¹⁵ in 2+1 e 5,7×10⁻¹⁶ in 3+1, contro il 2 % dell'energia
+  ingenua. Nessun termine A² e' ammissibile sui lati: e' la massa nulla, letta dentro l'azione.
+- **Legge angolare.** Per moto uniforme A = χβ esattamente, quindi |B| = |∇χ| β sin θ con θ
+  l'angolo fra gradiente del conteggio e velocita'; forme chiuse |B| = qγβρ/D³, E = qγ(X,y,z)/D³,
+  |B|/|E| = β sin ψ, tan θ = tan ψ/γ², limite di Biot-Savart. La parte trasversa si annulla
+  esattamente e solo sull'asse del moto. Per l'onda di compensazione |E_rad| = q|a| sin θ_a/ρ nel
+  riferimento di quiete e la formula relativistica per β qualunque, residuo esatto 0, con
+  l'accelerazione radiale come nucleo. Sul reticolo la legge del seno a 1,6×10⁻¹⁵.
+- **Libero, invariato.** La costante di accoppiamento e la velocita' del nucleo; il
+  disaccoppiamento da f(Y) della 2.25. Sintesi in [ORFANOTROFIO_LUCE_2.27.md](ORFANOTROFIO_LUCE_2.27.md).
+
+### 7.2 Le altre quattro fasi, con il loro limite dichiarato
+
+- **2.26, fondazione quantistica (92 controlli).** Validati l'azione come conteggio intero sul
+  grafo e l'equazione del costo minimo, compresa l'enumerazione esaustiva dei 64 grafi aciclici su
+  quattro vertici ordinati; l'interferenza ordinata, con la cancellazione di due cammini minimi di
+  due passi e la sopravvivenza di un cammino di quattro; il limite macroscopico, con frazione non
+  appaiata ≤ 2⁻ᵐ verificata fino a m = 16 (3,3×10⁻¹⁰). **Non derivata** la selezione necessaria
+  della minima azione: la chiusura resta condizionata al filtro dell'osservatore, e l'unita' di
+  azione resta empirica.
+- **2.28, gerarchia delle scale (80 controlli).** Operatore di risoluzione privo di metrica
+  spaziale; legge relativa esatta per frazionamento uniforme; ancoraggio inerziale con la Compton
+  ridotta; saturazione a capacita' finita, con le tre funzioni di saturazione che condividono lo
+  stesso asintoto, verificato simbolicamente. **Il plateau di 30 pc e' un ingresso calibrato**, non
+  una previsione: l'esito lo registra come `plateau_30_pc_derived_from_finiteness_alone: false`.
+- **2.29, spin (166 controlli).** Costruzione di Clifford sul grafo, rappresentazione di spin 1/2,
+  segno a 2π, fattorizzazione oggetto-riferimento, superselezione e selezione del settore dispari.
+  **Il sigillo copre l'algebra, non la selezione fisica dello spin**: otto esiti registrano
+  `NOT_SEALED`, `NO_FULL_SEAL`, `PHYSICAL_PHASE_NOT_SEALED`, e restano nell'archivio come
+  controesempi, compreso quello che dichiara falso l'entanglement inevitabile richiesto dal
+  mandato.
+- **2.30, assemblaggio (35 controlli).** Nucleo combinatorio adimensionale: conteggio dei tic,
+  trasporto spinoriale, media delle fibre, taglio a capacita' finita, senza nuovi coefficienti
+  continui regolabili. **Sigillo modulare**: il Filtro A e la capacita' dell'osservatore sono dati
+  del modello, non risultati, e restano aperte le interfacce trasversa, dinamica e metrologica.
+
+Il documento che prepara la lettura di tutto questo, con la chiave dei tre livelli e i modi per
+mettere alla prova il quadro, e' [MANIFESTO_EPISTEMOLOGICO_2.27.md](MANIFESTO_EPISTEMOLOGICO_2.27.md).
+
+## 8. Le altre direzioni
+
+Invariate dalla 2.23: motore regionale (Punto 2), Punto 1 chiuso, Punto 4 chiuso, Punto 6
+congelato, riproduzione cieca (Punto 9). Il Punto 7 conserva Z₀ ≲ 2×10⁻⁷ Mpc⁻¹ a K₂ = 7,5×10³;
+il Punto 8 conserva il matching a un loop.
+
+## Riproduzione
+
+Dalla cartella estratta del deposito:
+
+```text
+python -B verifica_deposito_227.py --archivi
+python -B verifica_deposito_227.py --descrittore
+python -B verifica_deposito_227.py --programma
+python -B audit_programma_220.py
+```
+
+Il collaudo dell'ottavo archivio richiede l'archivio ereditato accanto allo script; quello del
+nono (circa 13 minuti) non richiede dati esterni. I numeri osservativi della 2.23 si riproducono
+dal record di quella versione (`verifica_deposito_223.py --collaudo`, dati SPARC inclusi nel
+settimo archivio). Il lavoro non e' sottoposto a revisione paritaria.

@@ -1,0 +1,88 @@
+# Mathematical Materiality 2.27 — L'orfanotrofio della luce: la Fase 2.27 del nono archivio
+
+> Questo documento riguarda la **Fase 2.27**. Il nono archivio contiene anche le Fasi 2.26, 2.28,
+> 2.29 e 2.30, ciascuna con il proprio stato dichiarato: il quadro completo, con la chiave di
+> lettura e i parametri liberi, e' in
+> [MANIFESTO_EPISTEMOLOGICO_2.27.md](MANIFESTO_EPISTEMOLOGICO_2.27.md).
+
+**Il punto di questo archivio è uno solo, e si lascia verificare: l'oggetto che la Fase 6 della
+2.25 aveva nominato come mancante per un campo di gauge propagante — «una variabile di
+collegamento assegnata indipendentemente a ogni lato del reticolo, non ricavata come differenza
+di un conteggio preesistente ai nodi», con «parte trasversa non nulla» — era già nel deposito,
+due documenti prima: è il flusso J della carica di avvolgimento definito nella Fase 1 §1.6.
+Un flusso è un dato di lato. La continuità ne fissa la sola divergenza; il resto, E − V + 1
+componenti su un reticolo, è cieco a ogni conteggio ai nodi. Da qui, con una sola ipotesi
+ridotta alla metrica importata, seguono le equazioni di Maxwell, due polarizzazioni e la massa
+nulla del fronte, verificate con 61 controlli esatti e numerici. Il resto di questo documento
+mette a verbale cosa è stabilito, a quale livello, e cosa resta libero.**
+
+Marcatura a tre livelli, identica al resto del deposito: (1) algebra o identità verificata;
+(2) argomento strutturale coerente; (3) dichiarazione, non derivazione. I tre documenti
+dell'archivio (`p12_programma_post_225/`) sono `ANALISI_ORFANOTROFIO_LUCE_2.27_20260908.md`
+(la valutazione delle tre linee del mandato e la scelta),
+`DERIVAZIONE_ALFA_BETA_MASSA_NULLA_3PIU1_2.27_20260908.md` (covarianza, massa nulla, 3+1) e
+`CHIUSURA_AZIONE_E_ANGOLO_2.27_20260908.md` (azione di placchetta, Noether discreto, legge
+angolare); gli undici script `impalcatura/A–K` con `esegui_tutto.py` riproducono ogni numero
+senza dati esterni (`ESITO_IMPALCATURA_2.27_20260908.json`).
+
+## Abstract
+
+Questo archivio prende in carico l'ostruzione della 2.25: nessun tensore antisimmetrico
+propagante da un conteggio scalare. Mostra che la variabile di link con parte trasversa che
+l'ostruzione chiede è il flusso della carica di avvolgimento della Fase 1, e ne fa la
+decomposizione di Hodge: differenze di conteggio ai nodi (l'ostruzione, cioè l'orbita di gauge)
+⊕ circolazioni di placchetta (la sede del campo) ⊕ olonomie dei difetti (il residuo intero della
+Fase 6). Con il flusso aggiornato dallo stesso nucleo ritardato del conteggio, il potenziale di
+una carica che trasla è un quadrivettore A^μ = q u^μ/(u·R); il tensore F = dτ_ret ∧ ω è il
+prodotto esterno del gradiente dell'etichetta di aggiornamento con una 1-forma trasportata lungo
+il fronte, non il commutatore di derivate di uno scalare; soddisfa Bianchi e Maxwell a residuo
+razionale esatto zero; la sua parte irradiata è nulla e trasversa, in 1/r, con rango 2. L'unica
+ipotesi, la covarianza del nucleo di aggiornamento, è ridotta alla sola metrica importata: gli
+invarianti di Lorentz del secondo ordine su un vettore sono due (a□ + b∂∂), l'autonomia del
+nucleo del conteggio dell'epilogo 2.25 toglie b, e il laplaciano di Hodge sui lati coincide con
+il laplaciano del reticolo componente per componente; il coefficiente dell'orbita di gauge è
+invisibile in F ed è fissato dalla legge di Gauss, il cono trasverso fissa l'altro. La massa
+nulla del fronte segue da indifferenza relazionale e periodicità: ogni forma quadratica locale
+AIR-invariante su reticolo cubico periodico ha gap nullo, e le forme pari per riflessione si
+riducono nel continuo al termine di Maxwell. Sul reticolo cubico 3+1 i modi di placchetta
+propaganti sono esattamente due per vettore d'onda, e due anelli di corrente a densità di
+carica nulla irradiano le due polarizzazioni con la legge angolare del dipolo magnetico.
+
+## L'architettura dell'archivio
+
+| Blocco | Risultato | Livello | Cosa resta libero o dichiarato |
+|---|---|---|---|
+| **Lemma di elicità** (script C) | Nessun operatore locale, lineare e covariante porta l'elicità 0 di uno scalare in ±1; in Fourier l'identità di Schwarz è k∧k = 0. Uscite: un vettore della sorgente (la velocità della carica) o forme bilineari fuori dal guscio di massa nulla. | 1 | — |
+| **Linea 3, il difetto** (script D) | Il gradiente di una fase avvolta è puramente trasverso (divergenza nulla, potenziale vettore −w ln r); in 2+1 la dualità è esatta: □θ = 0 è l'identità di Bianchi, il commutatore di Schwarz sul difetto è la legge di Gauss, il vortice è la carica. In 3+1 il duale ha un solo grado di libertà e il difetto puntiforme è un monopolo statico. | 1 | Fornisce la sorgente conservata, non le polarizzazioni. |
+| **Linea 2, la cella** (script E) | L'orientazione delle 2-celle è ciò che rende F antisimmetrico, ed è una convenzione; un direttore dà il tensore di 't Hooft, bilineare: nessun fotone lineare; il riccio è il monopolo. | 1 | Ricompare nella linea 1 come condizione ∇χ ∦ β. |
+| **Linea 1, discreta** (script A) | Su 8×8: d1·d0 = 0 come identità intera; E = (V−1) + P + b₁; 49 dimensioni cieche ai nodi; un singolo salto è cieco ai nodi al 49 %; due cammini con la stessa storia ai nodi differiscono per una circolazione con placchetta non nulla su 24 celle; con una cella rimossa compare l'olonomia intera della Fase 6 come componente armonica. | 1 | — |
+| **Linea 1, continua 3+1** (script B) | F = dτ∧ω, dF = 0, ∂F = 0 fuori linea, parte di compensazione nulla e trasversa in 1/ρ, rango 2 con nucleo lungo la linea di vista, B = ∇χ×β + χ∇τ×β̇: residuo **esattamente 0** in aritmetica razionale su quattro punti della superficie dei vincoli; moto uniforme in forma chiusa simbolica; l'aggiornamento scalare dà F_ij ≡ 0. | 1, data l'ipotesi | L'ipotesi: il flusso si aggiorna con lo stesso nucleo ritardato del conteggio. |
+| **Linea 1, reticolo 2+1** (script F) | Placchetta del settore dei nodi 10⁻¹⁹ a tutti i tempi; F = d1A nullo prima della partenza, fronte a 0,994, causale; un anello con ρ ≡ 0 irradia. | 1 | — |
+| **Covarianza α = β** (script G) | Invarianti di Lorentz su un vettore: nessuno al primo ordine, due al secondo; b = 0 dall'autonomia del conteggio; Hodge = −Δ componente per componente ⇒ α = β = c₀². Sette corse 2+1: F indipendente da β (10⁻¹⁴); Gauss conservata sse β = c₀² (residuo 0,08 → 0,05 con dt/2 a β = 1; 1,6–1,8 a β = 0,3); il cono è √α a qualunque β (0,712 = √0,5). | 1, data la covarianza (2) | L'ipotesi scende a Livello 2: poggia sulla sola metrica importata dal traduttore, come la connessione della Fase 1. |
+| **Massa nulla** (script H) | Su toro 5³: 13 forme quadratiche locali AIR-invarianti, tutte con M(0) = 0 (10⁻¹⁴); con O_h due forme pari, ω² = c\|k\|² isotropo (esponente 2,000), fra cui d1ᵀd1; una forma dispari di elicità (esponente 1,000) senza controparte covariante; Σ A² viola AIR e ha gap 1; l'unico A² AIR-invariante è −(q²/2)cos(θ_B − θ_A)A², dall'accoppiamento con la fase di lettura. | 1 | Perimetro nominato: l'effetto Meissner dove una fase di lettura definita e allineata esiste; nel vuoto di copie l'operatore non c'è. |
+| **Reticolo cubico 3+1** (script I) | Per ogni k ≠ 0 su toro 8³: rango d1(k) = 2, rango d2(k) = 1: due modi propaganti; autovalori {α\|κ\|², α\|κ\|², β\|κ\|²} a 10⁻¹⁵; su L = 131 due anelli a ρ ≡ 0: B ⊥ n̂, B ∥ m − (n̂·m)n̂ (cos ≥ 0,992), ampiezza ∝ \|m_⊥\| entro 0,09, campo elettrico nullo-coniugato (√(U_E/U_B) = 0,97–1,00), 1/r² entro ±4 %. | 1 | — |
+| **Azione di placchetta e Noether** (script J) | S = Σ dt[½\|Δ_tA\|² − ½\|d1A\|² − ½\|d0ᵀA\|² + ⟨J,A⟩]: l'equazione di Eulero-Lagrange è l'aggiornamento ritardato (residuo simbolico 0); la carica di Noether della traslazione temporale discreta soddisfa E^{n+1/2} − E^{n−1/2} = ⟨J, A^{n+1} − A^{n−1}⟩/2 come identità (residuo 0), e l'energia è esattamente conservata (3,0×10⁻¹⁵ in 2+1, 5,7×10⁻¹⁶ in 3+1) contro una deriva del 2 % dell'energia ingenua. | 1 | Il termine di placchetta è l'unico invariante di gauge; il termine di Lorenz è il fissaggio. |
+| **Legge angolare** (script K) | A = χβ esattamente, quindi \|B\| = \|∇χ\|β sin θ; forme chiuse \|B\| = qγβρ/D³, E = qγ(X,y,z)/D³, \|B\|/\|E\| = β sin ψ, tan θ = tan ψ/γ²; zero esatto e solo sull'asse; per la compensazione \|E_rad\| = q\|a\| sin θ_a/ρ e la formula relativistica, residuo esatto 0; sul reticolo la legge del seno a 1,6×10⁻¹⁵. | 1 | Il vincolo ∇χ ∦ β è quantificato: l'ampiezza va come il seno, e si spegne solo dove i due vettori sono paralleli. |
+
+## L'esito, nei termini del deposito
+
+L'ostruzione della 2.25 resta intatta e acquista un nome: è l'affermazione che il settore dei
+conteggi ai nodi è l'orbita di gauge della variabile di link. La stessa identità dd = 0, letta sul
+tensore duale della carica, è la conservazione della corrente della Fase 1; letta sul potenziale,
+è la metà omogenea di Maxwell. La regolarità che chiude il settore scalare conserva la sorgente
+del settore vettoriale. La luce, in questa costruzione, non è un'entità aggiunta: è
+l'aggiornamento, sulla griglia dell'osservatore, della parte del flusso che nessun conteggio ai
+nodi può ricostruire.
+
+**Cosa non è toccato.** La costante di accoppiamento (la normalizzazione del flusso rispetto al
+conteggio) resta libera, per lo stesso argomento della Fase 1 sulla costante di struttura fine; la
+velocità del nucleo di aggiornamento è quella del traduttore, non derivata. L'inerzia
+dell'epilogo 2.25 resta: il conteggio ai nodi è fisico come potenziale scalare; è la sua
+differenza a essere gauge. La dinamica derivata qui vive sul reticolo del descrittore e si
+aggancia alla metrica: il disaccoppiamento esatto del settore di gauge da f(Y), dimostrato nella
+2.25, non cambia. Nessun dato osservativo è analizzato in questa versione.
+
+**Prossimi passi, nominati.** I cinque passi che il cantiere si era dati sono eseguiti; nessuno
+resta aperto. Fuori da questa versione, e nominati: derivare la covarianza del nucleo dal
+traduttore stesso (Livello 2 → 1) e l'accoppiamento con la fase di lettura come perimetro
+(l'effetto Meissner del termine di massa).

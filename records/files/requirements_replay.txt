@@ -1,0 +1,6 @@
+# Frozen environment for the documented read-only commands, not all producers.
+numpy==2.4.6
+scipy==1.18.0
+sympy==1.14.0
+mpmath==1.3.0
+matplotlib==3.11.1   # solo per --programma (le tre figure rigenerate)

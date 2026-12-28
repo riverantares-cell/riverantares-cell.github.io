@@ -1,0 +1,26 @@
+# Sources for ERRATA_MM
+
+Every entry in _ERRATA_MM_EN.md_ and _ERRATA_MM_IT.md_ is taken from text already
+published by the author on Zenodo. The record descriptions were read through the
+Zenodo API on 15 November 2026 and again, for version errata-2, on 22 November 2026;
+the file lists of the versions named come from the same API. Nothing is inferred from
+unpublished notes.
+
+| Entry | Taken from |
+|---|---|
+| 1. a₀ 9.3 per cent low on discs | description of versions 2.11–2.15: "Version 2.11 retracts the second result of version 2.10: a0 calibrated on discs measured 9.3 per cent low", with the file names it gives. The same figure, "a0 calibrated on discs is underestimated by 9.3 per cent", is in the descriptions of versions 2.5 to 2.10. File lists: _RETRACTION_geometria.md_ in 2.11–2.15, _geometria_convergenza.py_ in 2.11–2.18 |
+| 2. "derives a₀" | description of versions 2.12–2.15: "an earlier draft of this version argued the framework derives a0 rather than borrowing it … withdrawn within hours". Current figures from the common introduction of 2.27 and from record 2.46.1 |
+| 3. clusters and aperture | description of versions 2.5–2.15: "the apparent independence … is an aperture artefact, delta-M correlating with r0 at 5.4 sigma" |
+| 4. canonical bridge in 2.16 | descriptions of 2.16 and 2.18: "a canonical bridge attempted in this version was withdrawn after an external audit" |
+| 5. Palomar 14, Palomar 4, NGC 2419 | description of 2.23: "The statement that Palomar 14, Palomar 4 and NGC 2419 are Newtonian as measured is withdrawn." |
+| 6. clusters, "right order of magnitude" | description of 2.23: "For galaxy clusters, 'right order of magnitude' is withdrawn: the condensate mass gathered in Coma has not been computed." |
+| 7. relational cell 30 pc | record 10.5281/zenodo.23058945, its title and its files; it applies to 2.23, 2.25 and 2.27 |
+| 8. Bell | descriptions of 2.48, 2.48.1 and 2.48.2: "Five statements in versions 2.7–2.27 … withdrawn"; and 2.27 on the texts inside MM_base_pubblicata_2.18.zip |
+| 9. "not a reproduction" | description of versions 2.12–2.15: "0.9184 against a published 0.876 for lensing, the last of which is close enough, 0.12 sigma on fifteen bins, that a declared not a reproduction is withdrawn as too severe". The declaration "this is not a reproduction" is in the descriptions of versions 2.5 to 2.11 |
+| 10. MANIFEST.md | description of versions 2.10–2.15: "MANIFEST.md had listed README.md at 15 KB with a checksum that did not match the 20 KB file actually deposited in version 2.9 … the manifest is now generated from the deposited files themselves rather than typed" |
+| 11. a₀ ∝ H(z) in 2.27 | description of 2.27 since 22 November 2026: "The scale a₀ = cH₀/6 is read as constant in time: in 2.42.2, rotation curves at redshift 1–2 show no residual change at fixed density (+0.002 ± 0.028), where the law a₀ ∝ H(z) registered in 2.44 would give about +0.084"; until that day the same description read "the working law is a₀ ∝ H(z)". Description of record 2.42.2: "the coefficient of redshift in the weighted regression adopted is +0.002 ± 0.028 — no significant residual linear component. A simulation of the whole procedure returns about +0.084 for a law a0 ∝ H(z)". Description of record 2.44: "H(z) has the lowest χ² … not uniquely selected; registered for future data" |
+
+## What this list does not cover
+
+Results that were declared as not having come out are not errata and are not listed
+here: they are stated in the records themselves, where the computation is.

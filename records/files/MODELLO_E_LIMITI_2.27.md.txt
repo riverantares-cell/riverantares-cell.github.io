@@ -1,0 +1,138 @@
+# Modello regionale e percorso di interpretazione fisica
+
+Il settore regionale descritto qui è una componente del
+[quadro complessivo MM](QUADRO_COMPLESSIVO_MM_2.27.md): non sostituisce
+i fondamenti, l'ipotesi sull'orologio/a₀ o il resto del programma fisico
+preservato dalla 2.18.
+
+Mathematical Materiality propone di studiare la risposta gravitazionale anche
+in relazione alla storia di formazione del sistema. La variabile Θ_P esprime
+l'ipotesi di un'impronta fossile regionale. La 2.20, la 2.21 e la 2.23 sviluppano gli strumenti
+matematici e numerici con cui cercarne una realizzazione e misurarne le
+conseguenze.
+
+## Il riferimento covariante
+
+Il riferimento è l'azione AeST descritta nella base pubblicata 2.18, con
+etere unitario, scalare e materia accoppiata alla metrica. Le convenzioni sono
+in `MM_base_pubblicata_2.18.zip!/base_2.18/COVARIANT_MODEL.md` e nei gate
+dei singoli prototipi. Il programma distingue il quadro AeST ereditato
+dalle ipotesi regionali aggiuntive di MM.
+
+Le riduzioni regionali, galattiche e cosmologiche consentono di affrontare
+domande complementari. Il loro raccordo in un unico modello globale con
+parametri fisici comuni costituisce una direzione del lavoro successivo;
+non è presupposto dalla sola disponibilità dei diversi calcoli.
+
+## Cariche e indice regionale
+
+Le grandezze impiegate hanno ruoli definiti:
+
+- **Q_shift** integra la corrente della simmetria shift sulla regione.
+  Il bilancio esatto ne lega la variazione al flusso attraverso la frontiera.
+  La conservazione regionale richiede quindi condizioni appropriate al bordo.
+- **C_A** descrive la quantità/proiezione canonica sulla shell. Nelle
+  convenzioni del prototipo Q_alpha = −2 C_A; segni e fattori angolari
+  vanno mantenuti nel confronto fra formulazioni.
+- **Θ_P** è la variabile fossile proposta da MM. Le cariche e le costruzioni
+  regionali forniscono candidati e criteri per cercarne l'identificazione
+  fisica e il meccanismo di selezione.
+
+Per organizzare l'esperimento a tempo finito si usa
+
+    Θ_fin = κ C_A / Q_shift,    κ = 22.4988393.
+
+La relazione è definita sul ramo Q_shift non nullo e con una normalizzazione
+fenomenologica fissata sul riferimento. Offre un indice operativo con cui
+confrontare configurazioni diverse. La coppia studiata ha lo stesso indice e
+profili metrici differenti, ma questo non è un fatto dinamico sorprendente:
+è una conseguenza della costruzione. C_A scala come r_s² e Q_shift come r_s³,
+quindi a raggio della regione r_s fissato Θ_fin non vede al primo ordine una
+deformazione compatta come quella usata per la coppia (fase avversariale del
+test cieco, 6 settembre). Una scansione più ampia della famiglia di dati
+raccordati conferma che Θ_fin dipende da r_s cinquanta volte più che dalla
+velocità barionica esterna v_bar,out, e non ammette una relazione monotona con
+essa (Direzione 4, `p4_regola_dinamica/`): il dato regionale da solo non
+determina la risposta gravitazionale, ma la ragione è oggi identificata
+nella scala della regione, non in un residuo indeterminato.
+
+Questo risultato delimita una domanda concreta: quali dati fisici, oltre a
+r_s, la dinamica e le condizioni esterne selezionano? L'identificazione di
+Θ_fin con il Θ_P originario, e un valore universale della normalizzazione,
+non sono assunti come conseguenze già derivate.
+
+## Dalla metrica alla risposta diagnostica
+
+Nella carta del prototipo F=N²−beta² e X=R_r. Si confronta
+
+    v²/c² = R F_r / (2 F X).
+
+La formula costruisce una diagnostica circolare dalla metrica congelata.
+Permette di quantificare differenze e avvicinamenti fra i profili salvati;
+nell'esperimento lo scarto si riduce del 29,5 % su Δt = 0,001, e la riduzione
+non dipende dalla discretizzazione (convergenza 2.21). Un confronto sull'invariante
+di Misner-Sharp, nella stessa sincronizzazione, conferma che i due rami
+differiscono anche geometricamente.
+
+Per trasformare questa diagnostica in predizioni galattiche occorrono la
+calibrazione fisica, la geometria barionica, le condizioni esterne e il
+controllo delle orbite nel fondo evolutivo. Non si identifica perciò
+automaticamente la curva diagnostica con una curva osservata o con un'orbita
+stabile.
+
+## La cella relazionale (2.23)
+
+La 2.23 aggiunge al settore scalare una proposta con un parametro: l'invariante di
+gradiente Y viene sostituito dalla sua media su una cella di scala ℓ_c = 30 pc,
+Y_ℓ = Y + ℓ_c²|∇∇χ|², e il parametro d'ordine 𝒩 = (ℓ_c/ℓ_rel)² separa il regime
+relazionale (galassie, nane diffuse) da quello frammentato (sistema solare, binarie,
+ammassi globulari compatti). E' un postulato vincolato, non una derivazione; il suo
+perimetro e i suoi falsificatori sono in [MANIFESTO_2.27.md](MANIFESTO_2.27.md) e
+nella direzione 10 di [STATO_NOVE_PUNTI.md](STATO_NOVE_PUNTI.md).
+
+## Programma di sviluppo
+
+I confronti di risoluzione sono fatti (2.21); la continuazione temporale, il
+controllo del bordo e l'analisi perturbativa sul fondo raccordato — di cui la 2.21
+fornisce l'operatore — permetteranno di cercare una selezione stabile e
+distinguere memoria persistente e transitorio. Sono problemi
+dinamici: una ridefinizione regolare dell'orologio, da sola, non annulla
+un flusso non nullo.
+
+I risultati disponibili sostengono la prosecuzione di questi test come
+problemi espliciti e riproducibili. La plausibilità fisica dell'impronta
+fossile sarà valutata attraverso tali verifiche e il confronto osservativo,
+mantenendo distinta l'ipotesi fondativa dalla sua realizzazione matematica.
+
+
+## L'esplorazione del descrittore (2.25, separata)
+
+La 2.25 aggiunge un ottavo archivio, indipendente dal programma sopra: nove documenti
+che esplorano se elettromagnetismo, forza forte, meccanismo di Higgs, spettro delle masse
+e inerzia siano leggibili come conseguenze di conteggio sulla matrice relazionale del capitolo
+fondativo del libro, non della fisica quantistica standard importata. **Non e' un test
+osservativo e non e' una nuova direzione**: e' un'esplorazione teorica che la sua stessa
+ultima tappa conclude non potersi agganciare all'azione gravitazionale sopra descritta —
+nessun termine cinetico, nessuna costante d'accoppiamento derivati per nessuno dei campi
+di gauge. Il disaccoppiamento fra i due programmi e' quindi non una scelta editoriale ma
+un risultato di quell'esplorazione stessa. Dettagli, livelli di solidita' e cosa resta
+libero (la costante di struttura fine, il raggio della relazione di Koide, il numero dei
+colori) in [SINTESI_DEFINITIVA_DESCRITTORE_2.25.md](SINTESI_DEFINITIVA_DESCRITTORE_2.25.md).
+
+
+## L'orfanotrofio della luce (2.27, separato)
+
+La 2.27 aggiunge un nono archivio, indipendente dal programma sopra e in continuita' con
+l'ottavo (2.25): il cantiere sulla Fase 2.27 del programma post-2.25, l'emersione del vettore
+trasverso. La Fase 6 della 2.25 aveva nominato cio' che manca per un campo di gauge propagante:
+una variabile di collegamento assegnata a ogni lato, non differenza di un conteggio ai nodi, con
+parte trasversa non nulla. Il cantiere mostra che quell'oggetto e' il flusso J della carica di
+avvolgimento definito nella Fase 1 §1.6, ne deriva il potenziale ritardato, il tensore
+antisimmetrico F = dτ∧ω con due polarizzazioni e massa nulla, e ne riduce l'unica ipotesi
+(la covarianza del nucleo di aggiornamento) da dichiarazione a conseguenza della sola metrica
+importata. **Non e' un test osservativo e non e' una nuova direzione**: e' teoria, verificata
+con 61 controlli numerici ed esatti. Il disaccoppiamento della 2.25 fra settore di gauge e
+termine gravitazionale f(Y) resta: la dinamica derivata qui vive sul reticolo del descrittore e
+si aggancia alla metrica, non a χ o ad A^μ dell'azione AeST. Sintesi, livelli e cosa resta
+libero (la costante di accoppiamento, la velocita' c₀) in
+[ORFANOTROFIO_LUCE_2.27.md](ORFANOTROFIO_LUCE_2.27.md).
