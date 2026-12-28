@@ -1,3 +1,5 @@
 User-agent: *
+Disallow: /records/pdf/
+Disallow: /records/files/
 Allow: /
 Sitemap: https://riverantares-cell.github.io/sitemap.xml
